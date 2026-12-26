@@ -1,0 +1,1657 @@
+{
+ "collected_at": "2026-12-26T15:42:24+06:00",
+ "currency": "BDT",
+ "method": "BazarPlan cheapest supershop listed prices, 2026-12-26 page; TCB latest 2026-12-24 (already published); DAM values unchanged from 2026-12-25, not re-dated; estimates excluded",
+ "items": {
+  "fine-rice-miniket": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 59,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "wheat-flour-atta-loose": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 52,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "wheat-flour-atta-packaged": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 52,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "chira-flattened-rice": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 150,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "fine-rice-nazirshail": [
+   {
+    "shop": "Unimart",
+    "price_per_unit": 98,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "aromatic-polao-rice-packaged": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 149,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "basmati-rice": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 300,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "red-brown-rice": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 110,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "whole-wheat-lal-atta": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 68,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "maida-refined-flour-loose": [
+   {
+    "shop": "Unimart",
+    "price_per_unit": 71,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "maida-refined-flour-packaged": [
+   {
+    "shop": "Unimart",
+    "price_per_unit": 71,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "semolina-suji": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 80,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "vermicelli-semai": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 175,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "muri-puffed-rice": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 130,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "oats": [
+   {
+    "shop": "Unimart",
+    "price_per_unit": 722,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "corn-flakes": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 800,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "noodles-egg-stick": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 139,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "pasta": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 170,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "rice-flour": [
+   {
+    "shop": "Unimart",
+    "price_per_unit": 110,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "corn-flour": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 400,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "mung-dal": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 185,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "chickpeas": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 114,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "anchor-dal-split-yellow-peas": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 100,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "khesari-dal": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 85,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "kabuli-chickpeas": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 480,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "kidney-beans-rajma": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 300,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "dried-peas-dabli": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 100,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "tofu": [
+   {
+    "shop": "Unimart",
+    "price_per_unit": 825,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "soybean-oil-1-litre-bottle": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 200,
+    "unit": "litre",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "iodised-salt-packaged": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 37,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "sugar": [
+   {
+    "shop": "Unimart",
+    "price_per_unit": 108,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "chilli-powder": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 625,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "cumin-powder": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 1100,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "coriander-powder": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 400,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "garam-masala-powder": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 1660,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "mustard-oil": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 280,
+    "unit": "litre",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "rice-bran-oil-5-litre-bottle": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 220,
+    "unit": "litre",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "sunflower-oil": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 420,
+    "unit": "litre",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "olive-oil": [
+   {
+    "shop": "Unimart",
+    "price_per_unit": 1367,
+    "unit": "litre",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "ghee": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 1600,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "butter": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 1400,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "cinnamon": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 900,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "green-cardamom-small": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 7480,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "cloves": [
+   {
+    "shop": "Unimart",
+    "price_per_unit": 3102,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "black-pepper": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 2000,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "mustard-seed": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 330,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "poppy-seed-posto": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 3350,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "biryani-masala": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 1500,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "kebab-bbq-masala": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 2000,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "tamarind": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 340,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "oregano-mixed-herbs": [
+   {
+    "shop": "Unimart",
+    "price_per_unit": 5455,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "chilli-flakes": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 1750,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "soy-sauce": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 290,
+    "unit": "litre",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "oyster-sauce": [
+   {
+    "shop": "Unimart",
+    "price_per_unit": 790,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "fish-sauce": [
+   {
+    "shop": "Unimart",
+    "price_per_unit": 1700,
+    "unit": "litre",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "tomato-ketchup": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 260,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "chilli-sauce": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 290,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "mayonnaise": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 550,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "vinegar": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 85,
+    "unit": "litre",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "kasundi-mustard-sauce": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 217,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "coconut-milk": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 738,
+    "unit": "litre",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "yeast": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 1320,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "baking-powder": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 491,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "honey": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 654,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "peanut-butter": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 1342,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "canned-tuna": [
+   {
+    "shop": "Unimart",
+    "price_per_unit": 1486,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "chicken-sausage": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 740,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "burger-bun": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 22,
+    "unit": "piece",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "cocoa-powder": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 2300,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "tea-leaves": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 500,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "coffee": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 1071,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "green-tea": [
+   {
+    "shop": "Unimart",
+    "price_per_unit": 1040,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "toast-biscuit": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 171,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "liquid-milk": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 99,
+    "unit": "litre",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "milk-powder": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 710,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "tok-doi": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 260,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "misti-doi": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 300,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "paneer-ponir": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 840,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "mozzarella-cheese": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 960,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "cheese-slices": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 1320,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "cooking-cream": [
+   {
+    "shop": "Unimart",
+    "price_per_unit": 990,
+    "unit": "litre",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "condensed-milk": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 262,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "farm-eggs": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 44,
+    "unit": "hali (4 pieces)",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "broiler-chicken": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 280,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "sonali-chicken": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 665,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "beef": [
+   {
+    "shop": "Unimart",
+    "price_per_unit": 1233,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "rohu-rui-fish": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 377,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "pangas-fish": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 205,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "hilsa": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 2375,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "small-fish-mola-kachki": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 430,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "chicken-breast-boneless": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 489,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "chicken-keema": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 499,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "chicken-liver-gizzard": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 290,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "duck-meat": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 499,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "boneless-beef": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 1245,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "beef-keema": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 1269,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "beef-tripe-vuri": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 530,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "katla-fish": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 350,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "mrigel-fish": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 839,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "pabda-fish": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 390,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "koi-fish": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 360,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "shing-fish": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 520,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "boal-fish": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 680,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "ayre-fish": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 1050,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "rupchanda-fish": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 1550,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "koral-sea-bass": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 839,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "fresh-loitta-bombay-duck": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 360,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "shol-snakehead": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 324,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "taki-fish": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 350,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "bata-fish": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 520,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "bagda-golda-prawn": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 890,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "potato": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 19,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "onion-local": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 45,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "garlic-local": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 150,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "ginger-local": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 160,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "green-chilli": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 100,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "brinjal-aubergine": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 155,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "pointed-gourd-potol": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 120,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "bottle-gourd-lau": [
+   {
+    "shop": "Unimart",
+    "price_per_unit": 110,
+    "unit": "piece",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "green-papaya": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 39,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "cauliflower": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 70,
+    "unit": "piece",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "lemon": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 40,
+    "unit": "hali (4 pieces)",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "sweet-pumpkin": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 58,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "ash-gourd-chal-kumra": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 64,
+    "unit": "piece",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "bitter-gourd-korola": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 140,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "ridge-gourd-jhinga": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 140,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "taro-kochu-mukhi": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 120,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "taro-stolon-kochur-loti": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 120,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "snake-gourd-chichinga": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 110,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "sponge-gourd-dhundol": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 120,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "turnip-shalgom": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 70,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "radish-mula": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 55,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "cucumber": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 68,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "yardlong-bean-borboti": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 140,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "cabbage": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 52,
+    "unit": "piece",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "green-banana-kacha-kola": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 12,
+    "unit": "piece",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "green-peas": [
+   {
+    "shop": "Unimart",
+    "price_per_unit": 299,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "mushroom": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 306,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "capsicum": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 180,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "coriander-leaves": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 88,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "mint-leaves": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 160,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "lettuce": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 300,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "sweet-corn": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 294,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "baby-corn": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 282,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "sweet-potato": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 140,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "banana-sagor": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 24,
+    "unit": "hali (4 pieces)",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "apple": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 388,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "malta-orange": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 289,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "guava": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 105,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "ripe-papaya": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 126,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "pineapple": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 65,
+    "unit": "piece",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "pomegranate": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 460,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "grapes": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 520,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "dragon-fruit": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 230,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "coconut": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 155,
+    "unit": "piece",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "dates-ordinary-grade": [
+   {
+    "shop": "Daily Shopping",
+    "price_per_unit": 600,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "peanuts": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 550,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "almonds": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 2100,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "cashew-nuts": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 2640,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "walnuts": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 3000,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "pistachio": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 6188,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "raisins": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 1300,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "chia-seeds": [
+   {
+    "shop": "Meena Bazar",
+    "price_per_unit": 1000,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "sesame-seeds": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 650,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ],
+  "pumpkin-seeds": [
+   {
+    "shop": "Shwapno",
+    "price_per_unit": 1370,
+    "unit": "kg",
+    "pack": "BazarPlan republication (cheapest supershop)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "date": "2026-12-26"
+   }
+  ]
+ }
+}

@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-25T15:41:03+06:00",
- "source": "TCB (tcb.gov.bd) + DAM + supershop (Shwapno/Meena Bazar/Unimart/Daily Shopping via BazarPlan)",
+ "updated_at": "2026-12-26T15:42:24+06:00",
+ "source": "TCB (tcb.gov.bd, 2026-12-24 list) + DAM + supershop (Shwapno/Meena Bazar/Unimart/Daily Shopping via BazarPlan, Agora)",
  "source_url": "https://tcb.gov.bd/pages/daily-rmps",
- "data_date": "2026-12-25",
+ "data_date": "2026-12-26",
  "items": [
   {
    "slug": "aromatic-polao-rice-loose",
@@ -66,7 +66,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "পোলাওর চাল (চিনিগুঁড়া)"
     }
    ]
@@ -93,7 +93,7 @@
     "shop": "Unimart",
     "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "নাজিরশাইল চাল"
    },
    "price_kind": "bazar",
@@ -105,7 +105,7 @@
      "shop": "Unimart",
      "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "নাজিরশাইল চাল"
     }
    ]
@@ -132,7 +132,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "মিনিকেট চাল"
    },
    "price_kind": "bazar",
@@ -144,7 +144,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "মিনিকেট চাল"
     },
     {
@@ -230,7 +230,7 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Atta (wheat flour)"
    },
    "shops": [
@@ -241,7 +241,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Atta (wheat flour)"
     }
    ]
@@ -268,7 +268,7 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "আটা"
    },
    "price_kind": "bazar",
@@ -280,7 +280,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "আটা"
     },
     {
@@ -318,7 +318,7 @@
     "shop": "Unimart",
     "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Maida (white flour)"
    },
    "shops": [
@@ -329,7 +329,7 @@
      "shop": "Unimart",
      "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Maida (white flour)"
     }
    ]
@@ -356,7 +356,7 @@
     "shop": "Unimart",
     "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "ময়দা"
    },
    "price_kind": "bazar",
@@ -368,7 +368,7 @@
      "shop": "Unimart",
      "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "ময়দা"
     },
     {
@@ -502,7 +502,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "সয়াবিন তেল"
     }
    ]
@@ -561,7 +561,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Rice bran oil"
    },
    "shops": [
@@ -572,7 +572,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Rice bran oil"
     }
    ]
@@ -671,7 +671,7 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "মুগ ডাল"
    },
    "price_kind": "bazar",
@@ -683,7 +683,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "মুগ ডাল"
     }
    ]
@@ -710,7 +710,7 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "অ্যাংকর ডাল"
    },
    "price_kind": "bazar",
@@ -722,7 +722,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "অ্যাংকর ডাল"
     }
    ]
@@ -749,7 +749,7 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "ছোলা"
    },
    "price_kind": "bazar",
@@ -761,7 +761,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "ছোলা"
     }
    ]
@@ -788,7 +788,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "আলু"
    },
    "price_kind": "bazar",
@@ -800,7 +800,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "আলু"
     },
     {
@@ -838,7 +838,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "পেঁয়াজ (দেশি)"
    },
    "price_kind": "bazar",
@@ -850,7 +850,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "পেঁয়াজ (দেশি)"
     },
     {
@@ -901,6 +901,16 @@
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
      "source_date": "2026-12-25",
+     "source_item": "রসুন (দেশি)"
+    },
+    {
+     "price_low": 150,
+     "price_high": 150,
+     "unit": "kg",
+     "shop": "Shwapno",
+     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
+     "source_url": "https://bazarplan.vercel.app/en/prices/",
+     "source_date": "2026-12-26",
      "source_item": "রসুন (দেশি)"
     },
     {
@@ -1013,6 +1023,16 @@
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "shops": [
     {
+     "price_low": 160,
+     "price_high": 160,
+     "unit": "kg",
+     "shop": "Meena Bazar",
+     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
+     "source_url": "https://bazarplan.vercel.app/en/prices/",
+     "source_date": "2026-12-26",
+     "source_item": "আদা (দেশি)"
+    },
+    {
      "price_low": 300,
      "price_high": 300,
      "unit": "kg",
@@ -1025,15 +1045,14 @@
     }
    ],
    "supershop": {
-    "price_low": 300,
-    "price_high": 300,
+    "price_low": 160,
+    "price_high": 160,
     "unit": "kg",
-    "shop": "Agora",
-    "source": "সুপারশপ/অনলাইন দর — Agora (তালিকাভুক্ত দর)",
-    "source_url": "https://agorasuperstores.com/products/vegetables",
-    "source_date": "2026-12-25",
-    "source_item": "আদা (দেশি)",
-    "pack": "Ginger local loose 500gm ৳150"
+    "shop": "Meena Bazar",
+    "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
+    "source_url": "https://bazarplan.vercel.app/en/prices/",
+    "source_date": "2026-12-26",
+    "source_item": "আদা (দেশি)"
    }
   },
   {
@@ -1090,7 +1109,7 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "দারুচিনি"
    },
    "price_kind": "bazar",
@@ -1102,7 +1121,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "দারুচিনি"
     }
    ]
@@ -1143,6 +1162,16 @@
      "source_url": "https://bazarplan.vercel.app/en/prices/",
      "source_date": "2026-12-25",
      "source_item": "লবঙ্গ"
+    },
+    {
+     "price_low": 3102,
+     "price_high": 3102,
+     "unit": "kg",
+     "shop": "Unimart",
+     "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
+     "source_url": "https://bazarplan.vercel.app/en/prices/",
+     "source_date": "2026-12-26",
+     "source_item": "লবঙ্গ"
     }
    ]
   },
@@ -1168,7 +1197,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "এলাচ"
    },
    "price_kind": "bazar",
@@ -1180,7 +1209,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "এলাচ"
     }
    ]
@@ -1263,7 +1292,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "রুই মাছ"
     }
    ]
@@ -1290,7 +1319,7 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "ইলিশ মাছ"
    },
    "shops": [
@@ -1301,7 +1330,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "ইলিশ মাছ"
     },
     {
@@ -1363,7 +1392,7 @@
      "shop": "Unimart",
      "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "গরুর মাংস"
     }
    ]
@@ -1454,7 +1483,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "ব্রয়লার মুরগি"
     }
    ]
@@ -1521,7 +1550,7 @@
      "shop": "Unimart",
      "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "চিনি"
     }
    ]
@@ -1572,7 +1601,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "খেজুর"
     }
    ]
@@ -1599,7 +1628,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "লবণ"
    },
    "price_kind": "bazar",
@@ -1611,7 +1640,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "লবণ"
     },
     {
@@ -1649,7 +1678,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "লেবু"
    },
    "price_kind": "bazar",
@@ -1661,7 +1690,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "লেবু"
     },
     {
@@ -1699,7 +1728,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "কাঁচা মরিচ"
    },
    "price_kind": "bazar",
@@ -1711,7 +1740,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "কাঁচা মরিচ"
     },
     {
@@ -1767,13 +1796,13 @@
      "pack": "Brinjal Black per kg ৳100"
     },
     {
-     "price_low": 145,
-     "price_high": 145,
+     "price_low": 155,
+     "price_high": 155,
      "unit": "kg",
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "বেগুন"
     }
    ]
@@ -1800,7 +1829,7 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "শসা"
    },
    "price_kind": "bazar",
@@ -1812,7 +1841,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "শসা"
     },
     {
@@ -1850,7 +1879,7 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "ডিম (ফার্ম)"
    },
    "price_kind": "bazar",
@@ -1862,7 +1891,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "ডিম (ফার্ম)"
     },
     {
@@ -1916,7 +1945,7 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "খেসারি ডাল"
    },
    "price_kind": "bazar",
@@ -1928,7 +1957,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "খেসারি ডাল"
     }
    ]
@@ -1955,7 +1984,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "পাঙ্গাস মাছ"
    },
    "price_kind": "bazar",
@@ -1967,7 +1996,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "পাঙ্গাস মাছ"
     },
     {
@@ -2097,7 +2126,7 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "পটল"
    },
    "price_kind": "bazar",
@@ -2109,7 +2138,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "পটল"
     }
    ]
@@ -2136,7 +2165,7 @@
     "shop": "Unimart",
     "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "লাউ"
    },
    "price_kind": "bazar",
@@ -2148,7 +2177,7 @@
      "shop": "Unimart",
      "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "লাউ"
     }
    ]
@@ -2175,7 +2204,7 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "কাঁচা পেঁপে"
    },
    "price_kind": "bazar",
@@ -2187,7 +2216,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "কাঁচা পেঁপে"
     }
    ]
@@ -2259,25 +2288,25 @@
    "source_date": "2026-12-25",
    "note": "Wet-market lowest-highest range (DAM via BazarPlan)",
    "supershop": {
-    "price_low": 120,
-    "price_high": 120,
+    "price_low": 140,
+    "price_high": 140,
     "unit": "kg",
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "করলা"
    },
    "price_kind": "bazar",
    "shops": [
     {
-     "price_low": 120,
-     "price_high": 120,
+     "price_low": 140,
+     "price_high": 140,
      "unit": "kg",
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "করলা"
     }
    ]
@@ -2304,7 +2333,7 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "ঝিঙা"
    },
    "price_kind": "bazar",
@@ -2316,7 +2345,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "ঝিঙা"
     }
    ]
@@ -2337,25 +2366,25 @@
    "source_date": "2026-12-25",
    "note": "Wet-market lowest-highest range (DAM via BazarPlan)",
    "supershop": {
-    "price_low": 60,
-    "price_high": 60,
+    "price_low": 55,
+    "price_high": 55,
     "unit": "kg",
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "মুলা"
    },
    "price_kind": "bazar",
    "shops": [
     {
-     "price_low": 60,
-     "price_high": 60,
+     "price_low": 55,
+     "price_high": 55,
      "unit": "kg",
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "মুলা"
     }
    ]
@@ -2398,7 +2427,7 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "বরবটি"
    },
    "price_kind": "bazar",
@@ -2410,7 +2439,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "বরবটি"
     }
    ]
@@ -2455,13 +2484,13 @@
      "pack": "Cabbage-Badha small per pc ৳45"
     },
     {
-     "price_low": 55,
-     "price_high": 55,
+     "price_low": 52,
+     "price_high": 52,
      "unit": "piece",
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "বাঁধাকপি"
     }
    ]
@@ -2476,11 +2505,11 @@
    "price_high": 99,
    "change_percent": 0.0,
    "previous_price": 99,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 99,
@@ -2489,7 +2518,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "তরল দুধ"
    },
    "shops": [
@@ -2500,7 +2529,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "তরল দুধ"
     },
     {
@@ -2526,11 +2555,11 @@
    "price_high": 710,
    "change_percent": 0.0,
    "previous_price": 710,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 710,
@@ -2539,7 +2568,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "গুঁড়া দুধ"
    },
    "shops": [
@@ -2550,7 +2579,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "গুঁড়া দুধ"
     }
    ]
@@ -2565,11 +2594,11 @@
    "price_high": 260,
    "change_percent": 0.0,
    "previous_price": 260,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 260,
@@ -2578,7 +2607,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "টক দই"
    },
    "shops": [
@@ -2589,7 +2618,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "টক দই"
     }
    ]
@@ -2604,11 +2633,11 @@
    "price_high": 300,
    "change_percent": 0.0,
    "previous_price": 300,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 300,
@@ -2617,7 +2646,7 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "মিষ্টি দই"
    },
    "shops": [
@@ -2628,7 +2657,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "মিষ্টি দই"
     }
    ]
@@ -2643,11 +2672,11 @@
    "price_high": 24,
    "change_percent": 0.0,
    "previous_price": 24,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। সুপারশপে প্রতি পিস ৳৬, হালি হিসেবে ৳২৪। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 24,
@@ -2656,7 +2685,7 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "কলা (সাগর)"
    },
    "shops": [
@@ -2667,7 +2696,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "কলা (সাগর)"
     },
     {
@@ -2693,11 +2722,11 @@
    "price_high": 388,
    "change_percent": 0.0,
    "previous_price": 388,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 365,
@@ -2729,7 +2758,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "আপেল"
     }
    ]
@@ -2744,11 +2773,11 @@
    "price_high": 289,
    "change_percent": 0.0,
    "previous_price": 289,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 289,
@@ -2757,7 +2786,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "মাল্টা/কমলা"
    },
    "shops": [
@@ -2768,7 +2797,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "মাল্টা/কমলা"
     }
    ]
@@ -2781,13 +2810,13 @@
    "unit": "kg",
    "price_low": 105,
    "price_high": 105,
-   "change_percent": -4.5,
-   "previous_price": 110,
-   "previous_date": "2026-12-24",
+   "change_percent": 0.0,
+   "previous_price": 105,
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 105,
@@ -2796,7 +2825,7 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "পেয়ারা"
    },
    "shops": [
@@ -2807,7 +2836,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "পেয়ারা"
     }
    ]
@@ -2822,11 +2851,11 @@
    "price_high": 126,
    "change_percent": 0.0,
    "previous_price": 126,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 126,
@@ -2835,7 +2864,7 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "পাকা পেঁপে"
    },
    "shops": [
@@ -2846,7 +2875,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "পাকা পেঁপে"
     }
    ]
@@ -2861,11 +2890,11 @@
    "price_high": 65,
    "change_percent": 0.0,
    "previous_price": 65,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 65,
@@ -2874,7 +2903,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "আনারস"
    },
    "shops": [
@@ -2885,7 +2914,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "আনারস"
     }
    ]
@@ -2896,35 +2925,35 @@
    "name_en": "Pomegranate",
    "category": "fol",
    "unit": "kg",
-   "price_low": 450,
-   "price_high": 450,
-   "change_percent": 0.0,
+   "price_low": 460,
+   "price_high": 460,
+   "change_percent": 2.2,
    "previous_price": 450,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
-    "price_low": 450,
-    "price_high": 450,
+    "price_low": 460,
+    "price_high": 460,
     "unit": "kg",
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "ডালিম"
    },
    "shops": [
     {
-     "price_low": 450,
-     "price_high": 450,
+     "price_low": 460,
+     "price_high": 460,
      "unit": "kg",
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "ডালিম"
     }
    ]
@@ -2939,11 +2968,11 @@
    "price_high": 520,
    "change_percent": 0.0,
    "previous_price": 520,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 520,
@@ -2952,7 +2981,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "আঙুর"
    },
    "shops": [
@@ -2963,7 +2992,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "আঙুর"
     }
    ]
@@ -2978,11 +3007,11 @@
    "price_high": 350,
    "change_percent": 0.0,
    "previous_price": 350,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 350,
@@ -2991,7 +3020,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "কাতলা মাছ"
    },
    "shops": [
@@ -3002,7 +3031,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "কাতলা মাছ"
     }
    ]
@@ -3017,11 +3046,11 @@
    "price_high": 520,
    "change_percent": 0.0,
    "previous_price": 520,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 520,
@@ -3030,7 +3059,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "শিং মাছ"
    },
    "shops": [
@@ -3041,7 +3070,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "শিং মাছ"
     }
    ]
@@ -3056,11 +3085,11 @@
    "price_high": 360,
    "change_percent": 0.0,
    "previous_price": 360,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 360,
@@ -3069,7 +3098,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "কই মাছ"
    },
    "shops": [
@@ -3080,7 +3109,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "কই মাছ"
     }
    ]
@@ -3093,13 +3122,13 @@
    "unit": "kg",
    "price_low": 390,
    "price_high": 390,
-   "change_percent": -2.5,
-   "previous_price": 400,
-   "previous_date": "2026-12-24",
+   "change_percent": 0.0,
+   "previous_price": 390,
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 390,
@@ -3108,7 +3137,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "পাবদা মাছ"
    },
    "shops": [
@@ -3119,7 +3148,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "পাবদা মাছ"
     }
    ]
@@ -3132,13 +3161,13 @@
    "unit": "kg",
    "price_low": 890,
    "price_high": 890,
-   "change_percent": 4.7,
-   "previous_price": 850,
-   "previous_date": "2026-12-24",
+   "change_percent": 0.0,
+   "previous_price": 890,
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 890,
@@ -3147,7 +3176,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "বাগদা/গলদা চিংড়ি"
    },
    "shops": [
@@ -3158,7 +3187,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "বাগদা/গলদা চিংড়ি"
     }
    ]
@@ -3173,11 +3202,11 @@
    "price_high": 1550,
    "change_percent": 0.0,
    "previous_price": 1550,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 1550,
@@ -3186,7 +3215,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "রূপচাঁদা মাছ"
    },
    "shops": [
@@ -3197,7 +3226,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "রূপচাঁদা মাছ"
     }
    ]
@@ -3212,11 +3241,11 @@
    "price_high": 430,
    "change_percent": 0.0,
    "previous_price": 430,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 430,
@@ -3225,7 +3254,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "ছোট মাছ (মলা/কাচকি)"
    },
    "shops": [
@@ -3236,7 +3265,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "ছোট মাছ (মলা/কাচকি)"
     }
    ]
@@ -3251,11 +3280,11 @@
    "price_high": 665,
    "change_percent": 0.0,
    "previous_price": 665,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 665,
@@ -3264,7 +3293,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "সোনালি মুরগি"
    },
    "shops": [
@@ -3275,7 +3304,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "সোনালি মুরগি"
     }
    ]
@@ -3288,13 +3317,13 @@
    "unit": "piece",
    "price_low": 70,
    "price_high": 70,
-   "change_percent": 7.7,
-   "previous_price": 65,
-   "previous_date": "2026-12-24",
+   "change_percent": 0.0,
+   "previous_price": 70,
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
-   "source": "Meena Bazar supershop online price (via BazarPlan republication)",
+   "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 60,
@@ -3328,6 +3357,16 @@
      "source_url": "https://bazarplan.vercel.app/en/prices/",
      "source_date": "2026-12-25",
      "source_item": "ফুলকপি"
+    },
+    {
+     "price_low": 70,
+     "price_high": 70,
+     "unit": "piece",
+     "shop": "Shwapno",
+     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
+     "source_url": "https://bazarplan.vercel.app/en/prices/",
+     "source_date": "2026-12-26",
+     "source_item": "ফুলকপি"
     }
    ]
   },
@@ -3341,11 +3380,11 @@
    "price_high": 58,
    "change_percent": 0.0,
    "previous_price": 58,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 58,
@@ -3354,7 +3393,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "মিষ্টি কুমড়া"
    },
    "shops": [
@@ -3365,7 +3404,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "মিষ্টি কুমড়া"
     }
    ]
@@ -3376,35 +3415,35 @@
    "name_en": "Snake gourd (chichinga)",
    "category": "sobji",
    "unit": "kg",
-   "price_low": 85,
-   "price_high": 85,
-   "change_percent": 0.0,
+   "price_low": 110,
+   "price_high": 110,
+   "change_percent": 29.4,
    "previous_price": 85,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
-    "price_low": 85,
-    "price_high": 85,
+    "price_low": 110,
+    "price_high": 110,
     "unit": "kg",
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "চিচিঙ্গা"
    },
    "shops": [
     {
-     "price_low": 85,
-     "price_high": 85,
+     "price_low": 110,
+     "price_high": 110,
      "unit": "kg",
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "চিচিঙ্গা"
     }
    ]
@@ -3419,11 +3458,11 @@
    "price_high": 120,
    "change_percent": 0.0,
    "previous_price": 120,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 120,
@@ -3432,7 +3471,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "ধুন্দল"
    },
    "shops": [
@@ -3443,7 +3482,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "ধুন্দল"
     }
    ]
@@ -3458,11 +3497,11 @@
    "price_high": 280,
    "change_percent": 0.0,
    "previous_price": 280,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 280,
@@ -3471,7 +3510,7 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "সরিষার তেল"
    },
    "shops": [
@@ -3482,7 +3521,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "সরিষার তেল"
     },
     {
@@ -3508,11 +3547,11 @@
    "price_high": 150,
    "change_percent": 0.0,
    "previous_price": 150,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 150,
@@ -3521,7 +3560,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "চিড়া"
    },
    "shops": [
@@ -3532,7 +3571,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "চিড়া"
     }
    ]
@@ -3547,11 +3586,11 @@
    "price_high": 130,
    "change_percent": 0.0,
    "previous_price": 130,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 130,
@@ -3560,7 +3599,7 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "মুড়ি"
    },
    "shops": [
@@ -3571,7 +3610,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "মুড়ি"
     }
    ]
@@ -3586,11 +3625,11 @@
    "price_high": 500,
    "change_percent": 0.0,
    "previous_price": 500,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "ঢাকার বাজার (TCB/DAM) দর আজ পাওয়া যায়নি — মূল দরটি ঢাকার সুপারশপের অনলাইন দর, বাজারের দর নয়। বিভাগীয় বাজার দর (DAM) থাকলে নিচের বিভাগভিত্তিক তালিকায় আছে।",
    "supershop": {
     "price_low": 500,
@@ -3599,7 +3638,7 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "চা পাতা"
    },
    "shops": [
@@ -3610,7 +3649,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "চা পাতা"
     },
     {
@@ -3638,7 +3677,7 @@
    "price_kind": "supershop",
    "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 300,
@@ -3647,11 +3686,11 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Basmati rice"
    },
    "previous_price": 300,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 300,
@@ -3660,7 +3699,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Basmati rice"
     }
    ]
@@ -3677,7 +3716,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 110,
@@ -3686,11 +3725,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Red/brown rice"
    },
    "previous_price": 110,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 110,
@@ -3699,7 +3738,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Red/brown rice"
     }
    ]
@@ -3716,7 +3755,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 68,
@@ -3725,11 +3764,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Whole-wheat (lal) atta"
    },
    "previous_price": 68,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 68,
@@ -3738,7 +3777,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Whole-wheat (lal) atta"
     }
    ]
@@ -3755,7 +3794,7 @@
    "price_kind": "supershop",
    "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 80,
@@ -3764,11 +3803,11 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Semolina (suji)"
    },
    "previous_price": 80,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 80,
@@ -3777,7 +3816,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Semolina (suji)"
     }
    ]
@@ -3794,7 +3833,7 @@
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 175,
@@ -3803,11 +3842,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Vermicelli (semai)"
    },
    "previous_price": 175,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 175,
@@ -3816,7 +3855,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Vermicelli (semai)"
     }
    ]
@@ -3833,7 +3872,7 @@
    "price_kind": "supershop",
    "source": "Unimart supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 722,
@@ -3842,11 +3881,11 @@
     "shop": "Unimart",
     "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Oats"
    },
    "previous_price": 722,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 722,
@@ -3855,7 +3894,7 @@
      "shop": "Unimart",
      "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Oats"
     }
    ]
@@ -3872,7 +3911,7 @@
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 800,
@@ -3881,11 +3920,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Corn flakes"
    },
    "previous_price": 800,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 800,
@@ -3894,7 +3933,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Corn flakes"
     }
    ]
@@ -3911,7 +3950,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 139,
@@ -3920,11 +3959,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Noodles (egg/stick)"
    },
    "previous_price": 139,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 139,
@@ -3933,7 +3972,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Noodles (egg/stick)"
     }
    ]
@@ -3950,7 +3989,7 @@
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 170,
@@ -3959,11 +3998,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Pasta"
    },
    "previous_price": 170,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 170,
@@ -3972,7 +4011,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Pasta"
     }
    ]
@@ -3989,7 +4028,7 @@
    "price_kind": "supershop",
    "source": "Unimart supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 110,
@@ -3998,11 +4037,11 @@
     "shop": "Unimart",
     "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Rice flour"
    },
    "previous_price": 110,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 110,
@@ -4011,7 +4050,7 @@
      "shop": "Unimart",
      "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Rice flour"
     }
    ]
@@ -4028,7 +4067,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 400,
@@ -4037,11 +4076,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Corn flour"
    },
    "previous_price": 400,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 400,
@@ -4050,7 +4089,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Corn flour"
     }
    ]
@@ -4067,7 +4106,7 @@
    "price_kind": "supershop",
    "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 480,
@@ -4076,11 +4115,11 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Kabuli chickpeas"
    },
    "previous_price": 480,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 480,
@@ -4089,7 +4128,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Kabuli chickpeas"
     }
    ]
@@ -4106,7 +4145,7 @@
    "price_kind": "supershop",
    "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 300,
@@ -4115,11 +4154,11 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Kidney beans (rajma)"
    },
    "previous_price": 300,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 300,
@@ -4128,7 +4167,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Kidney beans (rajma)"
     }
    ]
@@ -4145,7 +4184,7 @@
    "price_kind": "supershop",
    "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 100,
@@ -4154,11 +4193,11 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Dried peas (dabli)"
    },
    "previous_price": 100,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 100,
@@ -4167,7 +4206,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Dried peas (dabli)"
     }
    ]
@@ -4184,7 +4223,7 @@
    "price_kind": "supershop",
    "source": "Unimart supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 825,
@@ -4193,11 +4232,11 @@
     "shop": "Unimart",
     "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Tofu"
    },
    "previous_price": 825,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 825,
@@ -4206,7 +4245,7 @@
      "shop": "Unimart",
      "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Tofu"
     }
    ]
@@ -4223,7 +4262,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 625,
@@ -4232,11 +4271,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Chili powder"
    },
    "previous_price": 625,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 625,
@@ -4245,7 +4284,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Chili powder"
     }
    ]
@@ -4262,7 +4301,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1100,
@@ -4271,11 +4310,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Cumin powder"
    },
    "previous_price": 1100,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1100,
@@ -4284,7 +4323,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Cumin powder"
     }
    ]
@@ -4301,7 +4340,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 400,
@@ -4310,11 +4349,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Coriander powder"
    },
    "previous_price": 400,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 400,
@@ -4323,7 +4362,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Coriander powder"
     }
    ]
@@ -4340,7 +4379,7 @@
    "price_kind": "supershop",
    "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1660,
@@ -4349,11 +4388,11 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Garam masala"
    },
    "previous_price": 1660,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1660,
@@ -4362,7 +4401,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Garam masala"
     }
    ]
@@ -4379,7 +4418,7 @@
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 420,
@@ -4388,11 +4427,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Sunflower oil"
    },
    "previous_price": 420,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 420,
@@ -4401,7 +4440,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Sunflower oil"
     }
    ]
@@ -4418,7 +4457,7 @@
    "price_kind": "supershop",
    "source": "Unimart supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1367,
@@ -4427,11 +4466,11 @@
     "shop": "Unimart",
     "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Olive oil"
    },
    "previous_price": 1367,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1367,
@@ -4440,7 +4479,7 @@
      "shop": "Unimart",
      "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Olive oil"
     }
    ]
@@ -4451,13 +4490,13 @@
    "name_en": "Ghee",
    "category": "dim-dudh",
    "unit": "kg",
-   "price_low": 1312,
-   "price_high": 1312,
-   "change_percent": 0.0,
+   "price_low": 1600,
+   "price_high": 1600,
+   "change_percent": 22.0,
    "price_kind": "supershop",
-   "source": "Daily Shopping supershop online price (via BazarPlan republication)",
+   "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1312,
@@ -4470,7 +4509,7 @@
     "source_item": "Ghee"
    },
    "previous_price": 1312,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1312,
@@ -4481,6 +4520,16 @@
      "source_url": "https://bazarplan.vercel.app/en/prices/",
      "source_date": "2026-12-25",
      "source_item": "Ghee"
+    },
+    {
+     "price_low": 1600,
+     "price_high": 1600,
+     "unit": "kg",
+     "shop": "Meena Bazar",
+     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
+     "source_url": "https://bazarplan.vercel.app/en/prices/",
+     "source_date": "2026-12-26",
+     "source_item": "ঘি"
     },
     {
      "price_low": 1611,
@@ -4507,7 +4556,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1400,
@@ -4516,11 +4565,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Butter"
    },
    "previous_price": 1400,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1400,
@@ -4529,7 +4578,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Butter"
     }
    ]
@@ -4546,7 +4595,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 2000,
@@ -4555,11 +4604,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Black pepper"
    },
    "previous_price": 2000,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 2000,
@@ -4568,7 +4617,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Black pepper"
     }
    ]
@@ -4585,7 +4634,7 @@
    "price_kind": "supershop",
    "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 330,
@@ -4594,11 +4643,11 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Mustard seed"
    },
    "previous_price": 330,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 330,
@@ -4607,7 +4656,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Mustard seed"
     }
    ]
@@ -4624,7 +4673,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 3350,
@@ -4633,11 +4682,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Poppy seed (posto)"
    },
    "previous_price": 3350,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 3350,
@@ -4646,7 +4695,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Poppy seed (posto)"
     }
    ]
@@ -4663,7 +4712,7 @@
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1500,
@@ -4672,11 +4721,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Biryani masala"
    },
    "previous_price": 1500,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1500,
@@ -4685,7 +4734,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Biryani masala"
     }
    ]
@@ -4696,13 +4745,13 @@
    "name_en": "Kebab/BBQ masala",
    "category": "mosla",
    "unit": "kg",
-   "price_low": 1800,
-   "price_high": 1800,
-   "change_percent": 0.0,
+   "price_low": 2000,
+   "price_high": 2000,
+   "change_percent": 11.1,
    "price_kind": "supershop",
-   "source": "Daily Shopping supershop online price (via BazarPlan republication)",
+   "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1800,
@@ -4715,7 +4764,7 @@
     "source_item": "Kebab/BBQ masala"
    },
    "previous_price": 1800,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1800,
@@ -4726,6 +4775,16 @@
      "source_url": "https://bazarplan.vercel.app/en/prices/",
      "source_date": "2026-12-25",
      "source_item": "Kebab/BBQ masala"
+    },
+    {
+     "price_low": 2000,
+     "price_high": 2000,
+     "unit": "kg",
+     "shop": "Meena Bazar",
+     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
+     "source_url": "https://bazarplan.vercel.app/en/prices/",
+     "source_date": "2026-12-26",
+     "source_item": "কাবাব মসলা"
     }
    ]
   },
@@ -4741,7 +4800,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 340,
@@ -4750,11 +4809,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Tamarind"
    },
    "previous_price": 340,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 340,
@@ -4763,7 +4822,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Tamarind"
     }
    ]
@@ -4780,7 +4839,7 @@
    "price_kind": "supershop",
    "source": "Unimart supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 5455,
@@ -4789,11 +4848,11 @@
     "shop": "Unimart",
     "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Oregano / mixed herbs"
    },
    "previous_price": 5455,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 5455,
@@ -4802,7 +4861,7 @@
      "shop": "Unimart",
      "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Oregano / mixed herbs"
     }
    ]
@@ -4819,7 +4878,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1750,
@@ -4828,11 +4887,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Chili flakes"
    },
    "previous_price": 1750,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1750,
@@ -4841,7 +4900,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Chili flakes"
     }
    ]
@@ -4858,7 +4917,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 290,
@@ -4867,11 +4926,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Soy sauce"
    },
    "previous_price": 290,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 290,
@@ -4880,7 +4939,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Soy sauce"
     }
    ]
@@ -4897,7 +4956,7 @@
    "price_kind": "supershop",
    "source": "Unimart supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 790,
@@ -4906,11 +4965,11 @@
     "shop": "Unimart",
     "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Oyster sauce"
    },
    "previous_price": 790,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 790,
@@ -4919,7 +4978,7 @@
      "shop": "Unimart",
      "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Oyster sauce"
     }
    ]
@@ -4936,7 +4995,7 @@
    "price_kind": "supershop",
    "source": "Unimart supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1700,
@@ -4945,11 +5004,11 @@
     "shop": "Unimart",
     "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Fish sauce"
    },
    "previous_price": 1700,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1700,
@@ -4958,7 +5017,7 @@
      "shop": "Unimart",
      "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Fish sauce"
     }
    ]
@@ -4975,7 +5034,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 260,
@@ -4984,11 +5043,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Tomato ketchup"
    },
    "previous_price": 260,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 260,
@@ -4997,7 +5056,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Tomato ketchup"
     }
    ]
@@ -5014,7 +5073,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 290,
@@ -5023,11 +5082,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Chili sauce"
    },
    "previous_price": 290,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 290,
@@ -5036,7 +5095,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Chili sauce"
     }
    ]
@@ -5053,7 +5112,7 @@
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 550,
@@ -5062,11 +5121,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Mayonnaise"
    },
    "previous_price": 550,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 550,
@@ -5075,7 +5134,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Mayonnaise"
     }
    ]
@@ -5092,7 +5151,7 @@
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 85,
@@ -5101,11 +5160,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Vinegar"
    },
    "previous_price": 85,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 85,
@@ -5114,7 +5173,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Vinegar"
     }
    ]
@@ -5131,7 +5190,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 217,
@@ -5140,11 +5199,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Kasundi (mustard sauce)"
    },
    "previous_price": 217,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 217,
@@ -5153,7 +5212,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Kasundi (mustard sauce)"
     }
    ]
@@ -5170,7 +5229,7 @@
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 738,
@@ -5179,11 +5238,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Coconut milk"
    },
    "previous_price": 738,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 738,
@@ -5192,7 +5251,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Coconut milk"
     }
    ]
@@ -5209,7 +5268,7 @@
    "price_kind": "supershop",
    "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1320,
@@ -5218,11 +5277,11 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Yeast"
    },
    "previous_price": 1320,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1320,
@@ -5231,7 +5290,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Yeast"
     }
    ]
@@ -5248,7 +5307,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 491,
@@ -5257,11 +5316,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Baking powder"
    },
    "previous_price": 491,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 491,
@@ -5270,7 +5329,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Baking powder"
     }
    ]
@@ -5281,27 +5340,37 @@
    "name_en": "Honey",
    "category": "packaged",
    "unit": "kg",
-   "price_low": 700,
-   "price_high": 700,
-   "change_percent": 0.0,
+   "price_low": 654,
+   "price_high": 654,
+   "change_percent": -6.6,
    "price_kind": "supershop",
-   "source": "Daily Shopping supershop online price (via BazarPlan republication)",
+   "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
-    "price_low": 700,
-    "price_high": 700,
+    "price_low": 654,
+    "price_high": 654,
     "unit": "kg",
-    "shop": "Daily Shopping",
-    "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
+    "shop": "Meena Bazar",
+    "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
-    "source_item": "Honey"
+    "source_date": "2026-12-26",
+    "source_item": "মধু"
    },
    "previous_price": 700,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
+    {
+     "price_low": 654,
+     "price_high": 654,
+     "unit": "kg",
+     "shop": "Meena Bazar",
+     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
+     "source_url": "https://bazarplan.vercel.app/en/prices/",
+     "source_date": "2026-12-26",
+     "source_item": "মধু"
+    },
     {
      "price_low": 700,
      "price_high": 700,
@@ -5326,7 +5395,7 @@
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1342,
@@ -5335,11 +5404,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Peanut butter"
    },
    "previous_price": 1342,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1342,
@@ -5348,7 +5417,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Peanut butter"
     }
    ]
@@ -5365,7 +5434,7 @@
    "price_kind": "supershop",
    "source": "Unimart supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1486,
@@ -5374,11 +5443,11 @@
     "shop": "Unimart",
     "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Canned tuna"
    },
    "previous_price": 1486,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1486,
@@ -5387,7 +5456,7 @@
      "shop": "Unimart",
      "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Canned tuna"
     }
    ]
@@ -5404,7 +5473,7 @@
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 740,
@@ -5413,11 +5482,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Chicken sausage"
    },
    "previous_price": 740,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 740,
@@ -5426,7 +5495,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Chicken sausage"
     }
    ]
@@ -5443,7 +5512,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 22,
@@ -5452,11 +5521,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Burger bun"
    },
    "previous_price": 22,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 22,
@@ -5465,7 +5534,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Burger bun"
     }
    ]
@@ -5482,7 +5551,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 2300,
@@ -5491,11 +5560,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Cocoa powder"
    },
    "previous_price": 2300,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 2300,
@@ -5504,7 +5573,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Cocoa powder"
     }
    ]
@@ -5515,27 +5584,37 @@
    "name_en": "Coffee",
    "category": "packaged",
    "unit": "kg",
-   "price_low": 1250,
-   "price_high": 1250,
-   "change_percent": 0.0,
+   "price_low": 1071,
+   "price_high": 1071,
+   "change_percent": -14.3,
    "price_kind": "supershop",
-   "source": "Meena Bazar supershop online price (via BazarPlan republication)",
+   "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
-    "price_low": 1250,
-    "price_high": 1250,
+    "price_low": 1071,
+    "price_high": 1071,
     "unit": "kg",
-    "shop": "Meena Bazar",
-    "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
+    "shop": "Daily Shopping",
+    "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
-    "source_item": "Coffee"
+    "source_date": "2026-12-26",
+    "source_item": "কফি"
    },
    "previous_price": 1250,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
+    {
+     "price_low": 1071,
+     "price_high": 1071,
+     "unit": "kg",
+     "shop": "Daily Shopping",
+     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
+     "source_url": "https://bazarplan.vercel.app/en/prices/",
+     "source_date": "2026-12-26",
+     "source_item": "কফি"
+    },
     {
      "price_low": 1250,
      "price_high": 1250,
@@ -5560,7 +5639,7 @@
    "price_kind": "supershop",
    "source": "Unimart supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1040,
@@ -5569,11 +5648,11 @@
     "shop": "Unimart",
     "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Green tea"
    },
    "previous_price": 1040,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1040,
@@ -5582,7 +5661,7 @@
      "shop": "Unimart",
      "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Green tea"
     }
    ]
@@ -5599,7 +5678,7 @@
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 171,
@@ -5608,11 +5687,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Toast biscuit"
    },
    "previous_price": 171,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 171,
@@ -5621,7 +5700,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Toast biscuit"
     }
    ]
@@ -5638,7 +5717,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 840,
@@ -5647,11 +5726,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Paneer / ponir"
    },
    "previous_price": 840,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 840,
@@ -5660,7 +5739,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Paneer / ponir"
     }
    ]
@@ -5677,7 +5756,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 960,
@@ -5686,11 +5765,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Mozzarella cheese"
    },
    "previous_price": 960,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 960,
@@ -5699,7 +5778,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Mozzarella cheese"
     }
    ]
@@ -5716,7 +5795,7 @@
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1320,
@@ -5725,11 +5804,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Cheese slices"
    },
    "previous_price": 1320,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1320,
@@ -5738,7 +5817,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Cheese slices"
     }
    ]
@@ -5755,7 +5834,7 @@
    "price_kind": "supershop",
    "source": "Unimart supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 990,
@@ -5764,11 +5843,11 @@
     "shop": "Unimart",
     "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Cooking cream"
    },
    "previous_price": 990,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 990,
@@ -5777,7 +5856,7 @@
      "shop": "Unimart",
      "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Cooking cream"
     }
    ]
@@ -5794,7 +5873,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 262,
@@ -5803,11 +5882,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Condensed milk"
    },
    "previous_price": 262,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 262,
@@ -5816,7 +5895,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Condensed milk"
     }
    ]
@@ -5827,13 +5906,13 @@
    "name_en": "Chicken breast (boneless)",
    "category": "mach-mangsho",
    "unit": "kg",
-   "price_low": 488,
-   "price_high": 488,
-   "change_percent": 0.0,
+   "price_low": 489,
+   "price_high": 489,
+   "change_percent": 0.2,
    "price_kind": "supershop",
-   "source": "Meena Bazar supershop online price (via BazarPlan republication)",
+   "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 488,
@@ -5846,7 +5925,7 @@
     "source_item": "Chicken breast (boneless)"
    },
    "previous_price": 488,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 488,
@@ -5857,6 +5936,16 @@
      "source_url": "https://bazarplan.vercel.app/en/prices/",
      "source_date": "2026-12-25",
      "source_item": "Chicken breast (boneless)"
+    },
+    {
+     "price_low": 489,
+     "price_high": 489,
+     "unit": "kg",
+     "shop": "Shwapno",
+     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
+     "source_url": "https://bazarplan.vercel.app/en/prices/",
+     "source_date": "2026-12-26",
+     "source_item": "মুরগির বুকের মাংস"
     }
    ]
   },
@@ -5872,7 +5961,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 499,
@@ -5881,11 +5970,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Chicken keema"
    },
    "previous_price": 499,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 499,
@@ -5894,7 +5983,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Chicken keema"
     }
    ]
@@ -5911,7 +6000,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 290,
@@ -5920,11 +6009,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Chicken liver & gizzard"
    },
    "previous_price": 290,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 290,
@@ -5933,7 +6022,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Chicken liver & gizzard"
     }
    ]
@@ -5946,11 +6035,11 @@
    "unit": "kg",
    "price_low": 499,
    "price_high": 499,
-   "change_percent": -11.7,
+   "change_percent": 0.0,
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 499,
@@ -5959,11 +6048,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Duck"
    },
-   "previous_price": 565,
-   "previous_date": "2026-12-24",
+   "previous_price": 499,
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 499,
@@ -5972,7 +6061,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Duck"
     }
    ]
@@ -5989,7 +6078,7 @@
    "price_kind": "supershop",
    "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1245,
@@ -5998,11 +6087,11 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Boneless beef"
    },
    "previous_price": 1245,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1245,
@@ -6011,7 +6100,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Boneless beef"
     }
    ]
@@ -6028,7 +6117,7 @@
    "price_kind": "supershop",
    "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1269,
@@ -6037,11 +6126,11 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Beef keema"
    },
    "previous_price": 1269,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1269,
@@ -6050,7 +6139,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Beef keema"
     }
    ]
@@ -6067,7 +6156,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 530,
@@ -6076,11 +6165,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Beef tripe (vuri)"
    },
    "previous_price": 530,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 530,
@@ -6089,7 +6178,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Beef tripe (vuri)"
     }
    ]
@@ -6106,7 +6195,7 @@
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 839,
@@ -6115,11 +6204,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Mrigel fish"
    },
    "previous_price": 839,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 839,
@@ -6128,7 +6217,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Mrigel fish"
     }
    ]
@@ -6139,35 +6228,35 @@
    "name_en": "Boal fish",
    "category": "mach-mangsho",
    "unit": "kg",
-   "price_low": 650,
-   "price_high": 650,
-   "change_percent": 0.0,
+   "price_low": 680,
+   "price_high": 680,
+   "change_percent": 4.6,
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
-    "price_low": 650,
-    "price_high": 650,
+    "price_low": 680,
+    "price_high": 680,
     "unit": "kg",
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Boal fish"
    },
    "previous_price": 650,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
-     "price_low": 650,
-     "price_high": 650,
+     "price_low": 680,
+     "price_high": 680,
      "unit": "kg",
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Boal fish"
     }
    ]
@@ -6184,7 +6273,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1050,
@@ -6193,11 +6282,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Ayre fish"
    },
    "previous_price": 1050,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1050,
@@ -6206,7 +6295,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Ayre fish"
     }
    ]
@@ -6219,11 +6308,11 @@
    "unit": "kg",
    "price_low": 839,
    "price_high": 839,
-   "change_percent": -2.4,
+   "change_percent": 0.0,
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 839,
@@ -6232,11 +6321,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Koral (sea bass)"
    },
-   "previous_price": 860,
-   "previous_date": "2026-12-24",
+   "previous_price": 839,
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 839,
@@ -6245,7 +6334,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Koral (sea bass)"
     }
    ]
@@ -6262,7 +6351,7 @@
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 360,
@@ -6271,11 +6360,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Fresh loitta (Bombay duck)"
    },
    "previous_price": 360,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 360,
@@ -6284,7 +6373,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Fresh loitta (Bombay duck)"
     }
    ]
@@ -6301,7 +6390,7 @@
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 324,
@@ -6310,11 +6399,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Shol (snakehead)"
    },
    "previous_price": 324,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 324,
@@ -6323,7 +6412,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Shol (snakehead)"
     }
    ]
@@ -6340,7 +6429,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 350,
@@ -6349,11 +6438,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Taki fish"
    },
    "previous_price": 350,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 350,
@@ -6362,7 +6451,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Taki fish"
     }
    ]
@@ -6379,7 +6468,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 520,
@@ -6388,11 +6477,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Bata fish"
    },
    "previous_price": 520,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 520,
@@ -6401,7 +6490,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Bata fish"
     }
    ]
@@ -6414,11 +6503,11 @@
    "unit": "piece",
    "price_low": 64,
    "price_high": 64,
-   "change_percent": -20.0,
+   "change_percent": 0.0,
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 64,
@@ -6427,11 +6516,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Ash gourd (chal kumra)"
    },
-   "previous_price": 80,
-   "previous_date": "2026-12-24",
+   "previous_price": 64,
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 64,
@@ -6440,7 +6529,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Ash gourd (chal kumra)"
     }
    ]
@@ -6457,7 +6546,7 @@
    "price_kind": "supershop",
    "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 120,
@@ -6466,11 +6555,11 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Taro (kochu mukhi)"
    },
    "previous_price": 120,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 120,
@@ -6479,7 +6568,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Taro (kochu mukhi)"
     }
    ]
@@ -6492,11 +6581,11 @@
    "unit": "kg",
    "price_low": 120,
    "price_high": 120,
-   "change_percent": 9.1,
+   "change_percent": 0.0,
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 120,
@@ -6505,11 +6594,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Taro stolon (kochur loti)"
    },
-   "previous_price": 110,
-   "previous_date": "2026-12-24",
+   "previous_price": 120,
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 120,
@@ -6518,7 +6607,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Taro stolon (kochur loti)"
     }
    ]
@@ -6535,7 +6624,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 70,
@@ -6544,11 +6633,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Turnip (shalgom)"
    },
    "previous_price": 70,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 70,
@@ -6557,7 +6646,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Turnip (shalgom)"
     }
    ]
@@ -6574,7 +6663,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 12,
@@ -6583,11 +6672,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Green banana (kacha kola)"
    },
    "previous_price": 12,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 12,
@@ -6596,7 +6685,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Green banana (kacha kola)"
     }
    ]
@@ -6613,7 +6702,7 @@
    "price_kind": "supershop",
    "source": "Unimart supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 299,
@@ -6622,11 +6711,11 @@
     "shop": "Unimart",
     "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Green peas"
    },
    "previous_price": 299,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 299,
@@ -6635,7 +6724,7 @@
      "shop": "Unimart",
      "source": "সুপারশপ দর — Unimart (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Green peas"
     }
    ]
@@ -6652,7 +6741,7 @@
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 306,
@@ -6661,11 +6750,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Mushroom"
    },
    "previous_price": 306,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 306,
@@ -6674,7 +6763,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Mushroom"
     }
    ]
@@ -6691,7 +6780,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 180,
@@ -6700,11 +6789,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Capsicum"
    },
    "previous_price": 180,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 180,
@@ -6713,7 +6802,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Capsicum"
     }
    ]
@@ -6724,27 +6813,37 @@
    "name_en": "Coriander leaves",
    "category": "sobji",
    "unit": "kg",
-   "price_low": 90,
-   "price_high": 90,
-   "change_percent": 0.0,
+   "price_low": 88,
+   "price_high": 88,
+   "change_percent": -2.2,
    "price_kind": "supershop",
-   "source": "Meena Bazar supershop online price (via BazarPlan republication)",
+   "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
-    "price_low": 90,
-    "price_high": 90,
+    "price_low": 88,
+    "price_high": 88,
     "unit": "kg",
-    "shop": "Meena Bazar",
-    "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
+    "shop": "Shwapno",
+    "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
-    "source_item": "Coriander leaves"
+    "source_date": "2026-12-26",
+    "source_item": "ধনেপাতা"
    },
    "previous_price": 90,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
+    {
+     "price_low": 88,
+     "price_high": 88,
+     "unit": "kg",
+     "shop": "Shwapno",
+     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
+     "source_url": "https://bazarplan.vercel.app/en/prices/",
+     "source_date": "2026-12-26",
+     "source_item": "ধনেপাতা"
+    },
     {
      "price_low": 90,
      "price_high": 90,
@@ -6769,7 +6868,7 @@
    "price_kind": "supershop",
    "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 160,
@@ -6778,11 +6877,11 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Mint leaves"
    },
    "previous_price": 160,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 160,
@@ -6791,7 +6890,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Mint leaves"
     }
    ]
@@ -6808,7 +6907,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 300,
@@ -6817,11 +6916,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Lettuce"
    },
    "previous_price": 300,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 300,
@@ -6830,7 +6929,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Lettuce"
     }
    ]
@@ -6847,7 +6946,7 @@
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 294,
@@ -6856,11 +6955,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Sweet corn"
    },
    "previous_price": 294,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 294,
@@ -6869,7 +6968,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Sweet corn"
     }
    ]
@@ -6886,7 +6985,7 @@
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 282,
@@ -6895,11 +6994,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Baby corn"
    },
    "previous_price": 282,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 282,
@@ -6908,7 +7007,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Baby corn"
     }
    ]
@@ -6925,7 +7024,7 @@
    "price_kind": "supershop",
    "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 140,
@@ -6934,11 +7033,11 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Sweet potato"
    },
    "previous_price": 140,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 140,
@@ -6947,7 +7046,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Sweet potato"
     }
    ]
@@ -6964,7 +7063,7 @@
    "price_kind": "supershop",
    "source": "Daily Shopping supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 230,
@@ -6973,11 +7072,11 @@
     "shop": "Daily Shopping",
     "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Dragon fruit"
    },
    "previous_price": 230,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 230,
@@ -6986,7 +7085,7 @@
      "shop": "Daily Shopping",
      "source": "সুপারশপ দর — Daily Shopping (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Dragon fruit"
     }
    ]
@@ -6997,35 +7096,35 @@
    "name_en": "Coconut",
    "category": "fol",
    "unit": "piece",
-   "price_low": 165,
-   "price_high": 165,
-   "change_percent": 0.0,
+   "price_low": 155,
+   "price_high": 155,
+   "change_percent": -6.1,
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
-    "price_low": 165,
-    "price_high": 165,
+    "price_low": 155,
+    "price_high": 155,
     "unit": "piece",
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Coconut"
    },
    "previous_price": 165,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
-     "price_low": 165,
-     "price_high": 165,
+     "price_low": 155,
+     "price_high": 155,
      "unit": "piece",
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Coconut"
     }
    ]
@@ -7042,7 +7141,7 @@
    "price_kind": "supershop",
    "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 550,
@@ -7051,11 +7150,11 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Peanuts"
    },
    "previous_price": 550,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 550,
@@ -7064,7 +7163,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Peanuts"
     }
    ]
@@ -7081,7 +7180,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 2100,
@@ -7090,11 +7189,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Almonds"
    },
    "previous_price": 2100,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 2100,
@@ -7103,7 +7202,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Almonds"
     }
    ]
@@ -7120,7 +7219,7 @@
    "price_kind": "supershop",
    "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 2640,
@@ -7129,11 +7228,11 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Cashew nuts"
    },
    "previous_price": 2640,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 2640,
@@ -7142,7 +7241,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Cashew nuts"
     }
    ]
@@ -7159,7 +7258,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 3000,
@@ -7168,11 +7267,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Walnuts"
    },
    "previous_price": 3000,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 3000,
@@ -7181,7 +7280,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Walnuts"
     }
    ]
@@ -7198,7 +7297,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 6188,
@@ -7207,11 +7306,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Pistachio"
    },
    "previous_price": 6188,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 6188,
@@ -7220,7 +7319,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Pistachio"
     }
    ]
@@ -7233,11 +7332,11 @@
    "unit": "kg",
    "price_low": 1300,
    "price_high": 1300,
-   "change_percent": 8.3,
+   "change_percent": 0.0,
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1300,
@@ -7246,11 +7345,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Raisins"
    },
-   "previous_price": 1200,
-   "previous_date": "2026-12-24",
+   "previous_price": 1300,
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1300,
@@ -7259,7 +7358,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Raisins"
     }
    ]
@@ -7276,7 +7375,7 @@
    "price_kind": "supershop",
    "source": "Meena Bazar supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1000,
@@ -7285,11 +7384,11 @@
     "shop": "Meena Bazar",
     "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Chia seeds"
    },
    "previous_price": 1000,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1000,
@@ -7298,7 +7397,7 @@
      "shop": "Meena Bazar",
      "source": "সুপারশপ দর — Meena Bazar (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Chia seeds"
     }
    ]
@@ -7315,7 +7414,7 @@
    "price_kind": "supershop",
    "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 650,
@@ -7324,11 +7423,11 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Sesame seeds"
    },
    "previous_price": 650,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 650,
@@ -7337,7 +7436,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Sesame seeds"
     }
    ]
@@ -7354,7 +7453,7 @@
    "price_kind": "supershop",
    "source": "Shwapno supershop online price (via BazarPlan republication)",
    "source_url": "https://bazarplan.vercel.app/en/prices/",
-   "source_date": "2026-12-25",
+   "source_date": "2026-12-26",
    "note": "Supershop-listed price only; no TCB/DAM wet-market price in source. Estimate prices excluded.",
    "supershop": {
     "price_low": 1370,
@@ -7363,11 +7462,11 @@
     "shop": "Shwapno",
     "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
     "source_url": "https://bazarplan.vercel.app/en/prices/",
-    "source_date": "2026-12-25",
+    "source_date": "2026-12-26",
     "source_item": "Pumpkin seeds"
    },
    "previous_price": 1370,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-25",
    "shops": [
     {
      "price_low": 1370,
@@ -7376,7 +7475,7 @@
      "shop": "Shwapno",
      "source": "সুপারশপ দর — Shwapno (BazarPlan-এ পুনঃপ্রকাশিত)",
      "source_url": "https://bazarplan.vercel.app/en/prices/",
-     "source_date": "2026-12-25",
+     "source_date": "2026-12-26",
      "source_item": "Pumpkin seeds"
     }
    ]
