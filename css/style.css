@@ -745,3 +745,39 @@ body:not(.dashboard) .brand small{white-space:normal}
  body:not(.dashboard) .bval{white-space:normal;overflow-wrap:anywhere}
  body:not(.dashboard) .statsgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* ===== V3 Market Intelligence & Mobile UX (review) ===== */
+:root{--navh:64px}
+html{overflow-x:hidden}body{overflow-x:hidden;padding-bottom:calc(var(--navh) + env(safe-area-inset-bottom))}
+img{max-width:100%}
+nav.bottom{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;flex-wrap:nowrap;width:min(760px,100%);padding:4px 4px calc(4px + env(safe-area-inset-bottom));box-sizing:border-box}
+nav.bottom a,nav.bottom button{min-width:0;min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px 1px;border-radius:14px;font-size:12px;font-weight:700;color:#7a7660;text-decoration:none;white-space:nowrap;overflow:hidden;background:transparent;border:0;cursor:pointer;font-family:inherit;transition:background .18s,color .18s}
+nav.bottom a span,nav.bottom button span{display:block;line-height:1}
+nav.bottom svg{width:22px;height:22px;display:block}
+nav.bottom a.active,nav.bottom button.active{background:var(--teal);color:#f7ebd5}
+nav.bottom a:focus-visible,nav.bottom button:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+.basketbody{align-items:center}
+.basketbody img,.dashboard .basketbody img{width:auto;height:auto;max-width:38%;max-height:130px;object-fit:contain;aspect-ratio:auto;flex:0 1 auto}
+@media(min-width:1024px){nav.bottom{display:none!important}body{padding-bottom:0}.basketbody img{max-height:180px}}
+@media(max-width:640px){
+ .wrap{padding-left:16px;padding-right:16px}
+ .basketcard,.reportcard{padding:14px}
+ .basketbody img,.dashboard .basketbody img{max-width:34%;max-height:120px}
+ .itempanel{padding:14px}
+ .itempanel .heroimg,.heroimg.itemart{height:150px;max-height:180px;object-fit:contain;margin-bottom:8px}
+ .bigprice{font-size:clamp(30px,9vw,40px)}
+ .panel{padding:14px;overflow-wrap:anywhere}
+ .divtable{display:block;overflow-x:auto;max-width:100%}
+ .chips{scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;mask-image:linear-gradient(90deg,#000 92%,transparent)}
+ .chip{scroll-snap-align:start;min-height:44px}
+ button,.primary,.go{min-height:44px}
+ h1{overflow-wrap:anywhere}
+}
+.wk-controls{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.wk-controls button,.wk-controls select,.wk-controls input{min-height:44px;border:1.5px solid var(--line);border-radius:12px;padding:8px 12px;background:#fffdf6;font-family:inherit;font-weight:700}
+.wk-controls button.on{background:var(--teal);color:#f7ebd5}
+.wk-table{width:100%;border-collapse:collapse}.wk-table td,.wk-table th{padding:8px;border-bottom:1px solid var(--line);text-align:left}
+.wk-scroll{overflow-x:auto;max-width:100%}
+.spark{vertical-align:middle}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{nav.bottom,.wk-controls,.noprint{display:none!important}body{padding-bottom:0}}

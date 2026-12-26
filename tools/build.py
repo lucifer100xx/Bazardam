@@ -19,6 +19,15 @@ CAT = {"chal-dal":"চাল-ডাল","tel-chini":"তেল-চিনি","so
 # Zero Conflict mother-company branding footer (all generated pages)
 ZC_FOOTER = '<footer class="zcfoot"><a class="zcbrand" href="https://zeroconflict.tech" target="_blank" rel="noopener"><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true" focusable="false"><rect width="28" height="28" rx="7" fill="#111"/><path d="M8.5 8.5h11l-11 11h11" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Zero Conflict-এর একটি প্রোডাক্ট</span></a><div class="zcother"><span>আমাদের অন্য প্রোডাক্ট</span><nav aria-label="আমাদের অন্য প্রোডাক্ট"><a href="https://busbondhu.zerostudio.tech" target="_blank" rel="noopener">BusBondhu</a><a href="https://techunlock.tech" target="_blank" rel="noopener">TechUnlock</a><a href="https://pcbuilder.zerostudio.tech" target="_blank" rel="noopener">PC Builder</a><a href="https://researchdesk.zerostudio.tech" target="_blank" rel="noopener">ResearchDesk</a><a href="https://zerostudio.tech" target="_blank" rel="noopener">Explore our more products</a></nav></div></footer>'
 ICON = {"chal-dal":"🍚","tel-chini":"🫙","sobji":"🥬","mach-mangsho":"🐟","dim-dudh":"🥚","mosla":"🌶️","fol":"🍋","packaged":"🍪","household":"🧴","onnanno":"🧂"}
+def bottom_nav(active=""):
+    def cls(k): return ' class="active" aria-current="page"' if k==active else ''
+    ic=lambda p:f'<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg></span>'
+    return ('<nav class="bottom" aria-label="প্রধান নেভিগেশন">'
+      f'<a{cls("home")} href="/">{ic("<path d=\'M4 11 12 4l8 7v9h-5v-6H9v6H4z\'/>")}হোম</a>'
+      f'<a{cls("reports")} href="/weekly/">{ic("<path d=\'M5 20V10M12 20V4M19 20v-8\'/>")}প্রতিবেদন</a>'
+      f'<a{cls("basket")} href="/#bazarlist"><span class="navicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h14l-1.6 9h-10.8Z"/><path d="M8.5 10 12 4l3.5 6M9 14v3M12 14v3M15 14v3"/></svg><i class="navbadge listbadge" hidden></i></span>ঝুড়ি</a>'
+      f'<a{cls("favorites")} href="/#watch">{ic("<path d=\'M12 20s-7-4.6-9-9C1.6 7.6 4 4.5 7.3 4.5c2 0 3.7 1.1 4.7 2.7 1-1.6 2.7-2.7 4.7-2.7C20 4.5 22.4 7.6 21 11c-2 4.4-9 9-9 9Z\'/>")}পছন্দ</a>'
+      f'<a{cls("more")} href="/#profile">{ic("<rect x=\'4\' y=\'4\' width=\'7\' height=\'7\' rx=\'1.5\'/><rect x=\'13\' y=\'4\' width=\'7\' height=\'7\' rx=\'1.5\'/><rect x=\'4\' y=\'13\' width=\'7\' height=\'7\' rx=\'1.5\'/><rect x=\'13\' y=\'13\' width=\'7\' height=\'7\' rx=\'1.5\'/>")}আরও</a></nav>')
 def price(i): return f"৳{BN(i['price_low'])}" if i['price_low']==i['price_high'] else f"৳{BN(i['price_low'])} - {BN(i['price_high'])}"
 def chart(slug):
     pts=[(h["date"],h["items"][slug]) for h in hist if slug in h.get("items",{})]
@@ -28,7 +37,7 @@ def chart(slug):
     line=" ".join(f"{x:.0f},{y:.0f}" for x,y in xy)
     dots="".join(f"<circle cx='{x:.0f}' cy='{y:.0f}' r='4' fill='#064653'/>" for x,y in xy)
     labels="".join(f"<text x='{x:.0f}' y='{H-1}' font-size='9' text-anchor='middle' fill='#63796a'>{d[5:]}</text>" for (d,_),(x,y) in zip(pts,xy))
-    return f"<svg viewBox='0 0 {W} {H}' width='100%'><polyline points='{line}' fill='none' stroke='#064653' stroke-width='3'/>{dots}{labels}</svg>"
+    return f"<p class='sub'>সর্বনিম্ন মাঝামাঝি {range_txt((min(vals),min(vals)))} • সর্বোচ্চ {range_txt((max(vals),max(vals)))} • {BN(len(pts))}টি snapshot (অনুপস্থিত দিন বানানো হয়নি)</p><svg role='img' aria-label='দামের ইতিহাস চার্ট' viewBox='0 0 {W} {H}' width='100%'><polyline points='{line}' fill='none' stroke='#064653' stroke-width='3'/>{dots}{labels}</svg>"
 # ---- weekly report (সাপ্তাহিক বাজার রিপোর্ট) from history.json snapshots only ----
 BN_MONTHS=["জানুয়ারি","ফেব্রুয়ারি","মার্চ","এপ্রিল","মে","জুন","জুলাই","আগস্ট","সেপ্টেম্বর","অক্টোবর","নভেম্বর","ডিসেম্বর"]
 def bn_date(s):
@@ -163,15 +172,10 @@ def build_weekly():
 <div class="logo">📊</div><div class="brand"><h1 style="font-size:24px">সাপ্তাহিক বাজার রিপোর্ট</h1>
 <small>BazarDam • {period}</small></div></header>
 <p class="sub">ঢাকার বাজার দর • {period} • আনুমানিক — বাজারে ভিন্ন হতে পারে</p>
-{body}
+<div id="weeklyApp"></div>{body}
 <p class="source"><a href="/">← বাজারদর হোম</a> • সূত্র: TCB ও DAM-এর দৈনিক দর (সংরক্ষিত snapshot)</p>{ZC_FOOTER}</div>
-<nav class="bottom"><button onclick="location.href='/'"><span>🏠</span>হোম</button>
-<button onclick="location.href='/'"><span>▦</span>ক্যাটাগরি</button>
-<button class="reportbtn" onclick="location.href='/'"><span>🏷️</span>দাম জানান</button>
-<button onclick="location.href='/#watch'"><span>⭐</span>ওয়াচলিস্ট</button>
-<button onclick="location.href='/#bazarlist'"><span class="navicon">🧾<i class="navbadge listbadge" hidden></i></span>বাজার লিস্ট</button>
-<button onclick="location.href='/'"><span>👤</span>প্রোফাইল</button></nav>
-<script src="/js/watch.js"></script><script src="/js/list.js"></script>
+{bottom_nav("reports")}
+<script src="/js/data.js"></script><script src="/js/data2.js"></script><script src="/js/data3.js"></script><script src="/js/data4.js"></script><script src="/js/weekly.js"></script><script src="/js/watch.js"></script><script src="/js/list.js"></script>
 </body></html>"""
     (d/"index.html").write_text(page)
     return wd
@@ -271,7 +275,7 @@ for i in items:
 <header class="top"><a class="iconbtn" href="/" style="display:grid;place-items:center">←</a>
 <div class="logo" style="overflow:hidden;padding:0"><img src="/assets/items/{i['slug']}.svg" alt="{html.escape(i['name_bn'])}" style="width:100%;height:100%;object-fit:cover"></div><div class="brand"><h1 style="font-size:24px">{html.escape(i['name_bn'])}</h1>
 <small>{html.escape(i['name_en'])} • {CAT[i['category']]}</small></div></header>
-<div class="panel"><div id="itemAlert" class="alertbanner" hidden data-slug="{i['slug']}" data-name="{html.escape(i['name_bn'])}" data-unit="{html.escape(i['unit'])}" data-new-low="{i['price_low']}" data-new-high="{i['price_high']}" data-prev-low="{PREV['items'][i['slug']][0] if PREV and i['slug'] in PREV.get('items',{}) else ''}" data-prev-high="{PREV['items'][i['slug']][1] if PREV and i['slug'] in PREV.get('items',{}) else ''}" data-prev-date="{PREV['date'] if PREV else ''}"></div><img class="heroimg" src="/assets/items/{i['slug']}.svg" alt="{html.escape(i['name_bn'])} ছবি"><div class="bigprice">{price(i)}</div><p class="sub">{html.escape(i['unit'])} • {'🏪 ঢাকার সুপারশপ দর ('+html.escape(i['supershop']['shop'])+') — বাজারের দর নয়' if i.get('price_kind')=='supershop' and i.get('supershop') else 'ঢাকার বাজার দর'} {badge}</p>
+<div class="panel itempanel"><div id="itemAlert" class="alertbanner" hidden data-slug="{i['slug']}" data-name="{html.escape(i['name_bn'])}" data-unit="{html.escape(i['unit'])}" data-new-low="{i['price_low']}" data-new-high="{i['price_high']}" data-prev-low="{PREV['items'][i['slug']][0] if PREV and i['slug'] in PREV.get('items',{}) else ''}" data-prev-high="{PREV['items'][i['slug']][1] if PREV and i['slug'] in PREV.get('items',{}) else ''}" data-prev-date="{PREV['date'] if PREV else ''}"></div><img class="heroimg itemart" width="360" height="360" src="/assets/items/{i['slug']}.svg" alt="{html.escape(i['name_bn'])} ছবি"><div class="bigprice">{price(i)}</div><p class="sub">{html.escape(i['unit'])} • {'🏪 ঢাকার সুপারশপ দর ('+html.escape(i['supershop']['shop'])+') — বাজারের দর নয়' if i.get('price_kind')=='supershop' and i.get('supershop') else 'ঢাকার বাজার দর'} {badge}</p>
 <p>সূত্র: <a href="{html.escape(i['source_url'])}" rel="noopener">{html.escape(i['source'])}</a> • তারিখ: {i['source_date']}</p>
 <div class="watchrow"><button type="button" class="watchbtn big" data-watch="{i['slug']}" aria-pressed="false"><span class="wstar">☆</span><span class="wlabel">ওয়াচলিস্টে রাখুন</span></button><span class="sub" style="margin:0">দাম বদলালে অ্যালার্ট পাবেন (ঢাকার দর)</span></div>
 <div class="watchrow"><span data-listctl="{i['slug']}" data-unit="{html.escape(i['unit'])}" data-variant="big"></span></div>
@@ -281,12 +285,7 @@ for i in items:
 <div class="panel"><h3>দামের ইতিহাস</h3>{chart(i['slug'])}</div>
 <div class="sec"><h2>সম্পর্কিত পণ্য</h2></div>{relhtml}
 <p class="source"><a href="/">← বাজারদর হোম</a></p>{ZC_FOOTER}</div>
-<nav class="bottom"><button onclick="location.href='/'"><span>🏠</span>হোম</button>
-<button onclick="location.href='/'"><span>▦</span>ক্যাটাগরি</button>
-<button class="reportbtn" onclick="location.href='/'"><span>🏷️</span>দাম জানান</button>
-<button onclick="location.href='/#watch'"><span>⭐</span>ওয়াচলিস্ট</button>
-<button onclick="location.href='/#bazarlist'"><span class="navicon">🧾<i class="navbadge listbadge" hidden></i></span>বাজার লিস্ট</button>
-<button onclick="location.href='/'"><span>👤</span>প্রোফাইল</button></nav>
+{bottom_nav("home")}
 <script src="/js/watch.js"></script><script src="/js/list.js"></script>
 </body></html>"""
     (d/"index.html").write_text(page)
@@ -391,12 +390,7 @@ def build_today():
 <p class="chartnote">যে বিভাগের দর পুরনো বা কম, সেটা তারিখসহই দেখানো হয় — ঢাকার দর বিভাগীয় দর বলে চালানো হয় না।</p></div>
 <p class="source"><a href="/">← বাজারদর হোম (সব পণ্য)</a> • <a href="/weekly/">📊 সাপ্তাহিক বাজার রিপোর্ট</a> • <a href="/#offers">🏷️ আজকের অফার</a><br>
 সূত্র: TCB ও DAM-এর দৈনিক দর, সুপারশপ/অনলাইন দর Chaldal/Agora/Shwapno/Meena Bazar/Unimart/Daily Shopping। দাম আনুমানিক — কেনার আগে যাচাই করুন।</p>{ZC_FOOTER}</div>
-<nav class="bottom"><button onclick="location.href='/'"><span>🏠</span>হোম</button>
-<button onclick="location.href='/'"><span>▦</span>ক্যাটাগরি</button>
-<button class="reportbtn" onclick="location.href='/'"><span>🏷️</span>দাম জানান</button>
-<button onclick="location.href='/#watch'"><span>⭐</span>ওয়াচলিস্ট</button>
-<button onclick="location.href='/#bazarlist'"><span class="navicon">🧾<i class="navbadge listbadge" hidden></i></span>বাজার লিস্ট</button>
-<button onclick="location.href='/#profile'"><span>👤</span>প্রোফাইল</button></nav>
+{bottom_nav("home")}
 <script src="/js/watch.js"></script><script src="/js/list.js"></script>
 </body></html>"""
     (d/"index.html").write_text(page)
@@ -412,8 +406,8 @@ urls.append("https://bazardam.zerostudio.tech/weekly/")
  "display":"standalone","background_color":"#F7EBD5","theme_color":"#064653","lang":"bn",
  "icons":[{"src":"/assets/icon.svg","sizes":"any","type":"image/svg+xml"}]},ensure_ascii=False))
 (ROOT/"assets/icon.svg").write_text("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='#064653'/><text x='50' y='68' font-size='52' text-anchor='middle'>🧺</text></svg>")
-precache=["/","/weekly/","/ajker-bazar-dam/","/css/style.css","/js/app.js","/js/search.js","/js/data.js","/js/data2.js","/js/data3.js","/js/data4.js","/js/config.js","/js/watch.js","/js/list.js","/js/tools.js","/js/account.js","/js/voice.js","/manifest.webmanifest","/assets/icon.svg"] + ["/assets/art/"+p.name for p in sorted((ROOT/"assets/art").glob("*")) if p.suffix in (".webp",".svg")]
-(ROOT/"sw.js").write_text("const C='bazardam-heritage-v2',P="+json.dumps(precache)+
+precache=["/","/weekly/","/ajker-bazar-dam/","/css/style.css","/js/app.js","/js/search.js","/js/data.js","/js/data2.js","/js/data3.js","/js/data4.js","/js/config.js","/js/watch.js","/js/list.js","/js/tools.js","/js/account.js","/js/voice.js","/js/weekly.js","/manifest.webmanifest","/assets/icon.svg"] + ["/assets/art/"+p.name for p in sorted((ROOT/"assets/art").glob("*")) if p.suffix in (".webp",".svg")]
+(ROOT/"sw.js").write_text("const C='bazardam-v3-review',P="+json.dumps(precache)+
  ";self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(P)).then(()=>self.skipWaiting())));"
  "self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>clients.claim())));"
  "self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;"
