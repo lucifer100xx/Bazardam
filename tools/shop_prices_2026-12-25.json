@@ -1,0 +1,633 @@
+{
+ "collected_at": "2026-12-25T16:28:00+06:00",
+ "currency": "BDT",
+ "important_corrections": [
+  "Agora domain is agorasuperstores.com, NOT agora.com.bd (merchant lists + Play Store + site itself). agora.com.bd gave no product results in search.",
+  "Agora prices below were fetched today 2026-12-25 (category pages crawled 2026-12-25 10:28 UTC = 16:28 Dhaka).",
+  "Chaldal prices are STALE cached crawls (mostly 2026-11-27, eggs ~2026-12-06). browser.open with max_age_minutes=30 failed page_too_old. Do NOT publish Chaldal numbers as 25 Dec prices; they only prove card format/mapping.",
+  "Duplicate/conflicting listings exist on Agora (e.g. Onion Local 45 vs 50, Tilapia 220 vs 1100). Primary = regular/cheapest sensible listing; alternatives kept for audit. Sanity-check vs TCB range before publishing; supershop != bazar price."
+ ],
+ "method": {
+  "agora": {
+   "robots_txt": "Exists per ShopBot Index check 2026-11-23: no AI-specific rules, no llms.txt/agents.md, no UCP profile, no schema.org Product found. Full robots content NOT verified in this run - cron must fetch /robots.txt first and obey it.",
+   "public_api": "None found/documented. No search endpoint verified.",
+   "repeatable_endpoint": "Server-rendered category HTML (all products on one page, no pagination seen): GET https://agorasuperstores.com/products/{vegetables|meat|fish|fruits|poultry|commodities|milk|beverage} and https://agorasuperstores.com/category/baking-needs (ghee). Product detail: https://agorasuperstores.com/product-details/{slug} (shows Article ID + In-stock).",
+   "response_shape": "HTML cards: <Name> <Name> <Description with pack/unit> ৳ <price>. Price AFTER description. Discount shown inside description e.g. '16 TK OFF'. Some prices have float artifacts (700.005) - round to nearest taka. Parse with regex/HTML parser, dedupe by normalized description, keep duplicates as alternatives.",
+   "cron_recipe": "1x/day: fetch robots.txt, then 8 category pages with identifying UA, 2-5s gap, cache HTML. Map via fixed slug->description-pattern table (not fuzzy). Normalize pack to BazarDam unit (500gm x2, 250gm x4, per pc eggs/banana/lemon x4=hali, 2kg/5kg divide). Reject if price moves >40% day-on-day or outside 0.5x-2.5x TCB range -> flag for manual check, keep yesterday. Log source_url+date+pack per item."
+  },
+  "chaldal": {
+   "robots_txt": "No robots.txt found per multiple SEO audits (seositecheckup, brands.dataease.ai, openadmintools: unavailable). Sitemap mentioned at chaldal.com/sitemap.xml by one audit, not verified. Absence != permission; keep rate low, identify UA.",
+   "public_api": "No public API docs/webhooks found (shyft.ai: missing). Frontend is React, data hydrated/preloaded (2022 tech-stack post) - underlying JSON endpoint NOT verified in this run; do not guess it.",
+   "repeatable_endpoint": "Search HTML: GET https://chaldal.com/search/{url-encoded query} e.g. /search/ata%20phol, /search/Chicken%20egg, /search/5%20liter%20soy. Category example: https://chaldal.com/eggs. Needs JS rendering or hydrated-state extraction - plain fetch may return shell; verify with headless browser in cron environment before relying.",
+   "response_shape": "Text extraction order: [discounted price, original price] BEFORE product name, then pack, then delivery time (1 hr/Next Day), Out of Stock flag before price. E.g. '৳39 ৳50 Deshi Peyaj 1kg'. Parser must pair price-block with FOLLOWING name - opposite of Agora.",
+   "cron_recipe": "Prefer: inspect network calls of /search page once (live browser) to find the real JSON search endpoint + params, then call that 1x/day per core query with store/area fixed (prices may vary by city: Dhaka/Chattogram/Jashore). Until endpoint verified, headless-render search pages for ~10 grouped queries, parse price-before-name cards, same sanity gates as Agora. Do not use search-engine cache for daily prices."
+  }
+ },
+ "items": {
+  "potato": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 30,
+    "unit": "kg",
+    "pack": "Old Potato holand loose/kg ৳30",
+    "source_url": "https://agorasuperstores.com/products/vegetables",
+    "date": "2026-12-25",
+    "alternatives": "New Potato 45/kg; Potato Red 48/500gm=96/kg"
+   },
+   {
+    "shop": "Chaldal",
+    "price_per_unit": 29,
+    "unit": "kg",
+    "pack": "Potato Regular 1kg ৳29",
+    "source_url": "https://chaldal.com/search/ata%20phol",
+    "date": "2026-11-27",
+    "stale": true,
+    "note": "Cached crawl, NOT 2026-12-25 price - do not publish as current"
+   }
+  ],
+  "onion-local": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 45,
+    "unit": "kg",
+    "pack": "Onion local loose regular per kg ৳45 (product-details/onion-local, Article 12830, In-stock)",
+    "source_url": "https://agorasuperstores.com/products/vegetables",
+    "date": "2026-12-25",
+    "alternatives": "Duplicate listing ONION LOCAL LOOSE/KG ৳50"
+   },
+   {
+    "shop": "Chaldal",
+    "price_per_unit": 39,
+    "unit": "kg",
+    "pack": "Deshi Peyaj 1kg ৳39 (was 50)",
+    "source_url": "https://chaldal.com/search/ata%20phol",
+    "date": "2026-11-27",
+    "stale": true,
+    "note": "Cached crawl, NOT 2026-12-25 price - do not publish as current"
+   }
+  ],
+  "garlic-local": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 300,
+    "unit": "kg",
+    "pack": "Garlic local loose per 500gm ৳150",
+    "source_url": "https://agorasuperstores.com/products/vegetables",
+    "date": "2026-12-25",
+    "alternatives": "Garlic Multi 170/500gm; Garlic Single 350/kg"
+   },
+   {
+    "shop": "Chaldal",
+    "price_per_unit": 158,
+    "unit": "kg",
+    "pack": "Roshun (Garlic Imported) 500gm ৳79 (was 109) - imported, not local",
+    "source_url": "https://chaldal.com/search/ata%20phol",
+    "date": "2026-11-27",
+    "stale": true,
+    "note": "Cached crawl, NOT 2026-12-25 price - do not publish as current"
+   }
+  ],
+  "ginger-local": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 300,
+    "unit": "kg",
+    "pack": "Ginger local loose 500gm ৳150",
+    "source_url": "https://agorasuperstores.com/products/vegetables",
+    "date": "2026-12-25",
+    "alternatives": "Ginger China 155/500gm"
+   }
+  ],
+  "green-chilli": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 200,
+    "unit": "kg",
+    "pack": "GREEN CHILLI BINDU/KG ৳200",
+    "source_url": "https://agorasuperstores.com/products/vegetables",
+    "date": "2026-12-25",
+    "alternatives": "Green chilli local 250gm ৳120 = 480/kg - big gap, verify in store"
+   },
+   {
+    "shop": "Chaldal",
+    "price_per_unit": 356,
+    "unit": "kg",
+    "pack": "Kacha Morich 250gm ৳89",
+    "source_url": "https://chaldal.com/search/ata%20phol",
+    "date": "2026-11-27",
+    "stale": true,
+    "note": "Cached crawl, NOT 2026-12-25 price - do not publish as current"
+   }
+  ],
+  "tomato": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 125,
+    "unit": "kg",
+    "pack": "Tomato round local per kg ৳125",
+    "source_url": "https://agorasuperstores.com/products/vegetables",
+    "date": "2026-12-25",
+    "alternatives": "Tomato Long 130/kg; Tomato India 180/kg; Tomato Green 50/kg"
+   },
+   {
+    "shop": "Chaldal",
+    "price_per_unit": 198,
+    "unit": "kg",
+    "pack": "Red Tomato 500gm ৳99",
+    "source_url": "https://chaldal.com/search/ata%20phol",
+    "date": "2026-11-27",
+    "stale": true,
+    "note": "Cached crawl, NOT 2026-12-25 price - do not publish as current"
+   }
+  ],
+  "brinjal-aubergine": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 100,
+    "unit": "kg",
+    "pack": "Brinjal Black per kg ৳100",
+    "source_url": "https://agorasuperstores.com/products/vegetables",
+    "date": "2026-12-25",
+    "alternatives": "Long 150/kg; White 125/kg; Tal 140/kg"
+   }
+  ],
+  "cucumber": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 75,
+    "unit": "kg",
+    "pack": "Cucumber Small salad per kg ৳75",
+    "source_url": "https://agorasuperstores.com/products/vegetables",
+    "date": "2026-12-25",
+    "alternatives": "Cucumber (Deshi) 110 (unit unstated); Cucumber Local (Deshi)/KG 125"
+   },
+   {
+    "shop": "Chaldal",
+    "price_per_unit": 58,
+    "unit": "kg",
+    "pack": "Deshi Shosha 500gm ৳29",
+    "source_url": "https://chaldal.com/search/ata%20phol",
+    "date": "2026-11-27",
+    "stale": true,
+    "note": "Cached crawl, NOT 2026-12-25 price - do not publish as current"
+   }
+  ],
+  "cabbage": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 45,
+    "unit": "piece",
+    "pack": "Cabbage-Badha small per pc ৳45",
+    "source_url": "https://agorasuperstores.com/products/vegetables",
+    "date": "2026-12-25",
+    "alternatives": "Cabbage badha kopi 500gm+ pc ৳53"
+   }
+  ],
+  "cauliflower": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 60,
+    "unit": "piece",
+    "pack": "Cauliflower phool kopi 500gm+ pc ৳60",
+    "source_url": "https://agorasuperstores.com/products/vegetables",
+    "date": "2026-12-25",
+    "alternatives": "350gm pc ৳65"
+   }
+  ],
+  "carrot": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 75,
+    "unit": "kg",
+    "pack": "Carrot Local gajor per kg ৳75",
+    "source_url": "https://agorasuperstores.com/products/vegetables",
+    "date": "2026-12-25",
+    "alternatives": "Imported carrot 230/250gm"
+   },
+   {
+    "shop": "Chaldal",
+    "price_per_unit": 98,
+    "unit": "kg",
+    "pack": "Deshi Gajor 500gm ৳49 (was 60)",
+    "source_url": "https://chaldal.com/search/ata%20phol",
+    "date": "2026-11-27",
+    "stale": true,
+    "note": "Cached crawl, NOT 2026-12-25 price - do not publish as current"
+   }
+  ],
+  "farm-eggs": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 46,
+    "unit": "hali (4 pieces)",
+    "pack": "FARM EGG LOOSE 50GM+/PC ৳11.5",
+    "source_url": "https://agorasuperstores.com/products/poultry",
+    "date": "2026-12-25",
+    "alternatives": "Egg Broiler 11.75/pc; Paragon loose 12.25/pc; 12pcs pkt 200-205"
+   },
+   {
+    "shop": "Chaldal",
+    "price_per_unit": 48.33,
+    "unit": "hali (4 pieces)",
+    "pack": "Chicken Eggs (Layer) 12 pcs ৳145; White 12 pcs ৳135 (=45/hali)",
+    "source_url": "https://chaldal.com/search/ck",
+    "date": "2026-12-06 approx (19 days before 25 Dec)",
+    "stale": true,
+    "note": "Cached crawl, NOT 2026-12-25 price - do not publish as current"
+   }
+  ],
+  "broiler-chicken": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 250,
+    "unit": "kg",
+    "pack": "Chicken broiler skin on per kg ৳250",
+    "source_url": "https://agorasuperstores.com/products/poultry",
+    "date": "2026-12-25",
+    "alternatives": "Skinless 315/kg"
+   }
+  ],
+  "beef": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 820,
+    "unit": "kg",
+    "pack": "Beef bone in premium per kg ৳820",
+    "source_url": "https://agorasuperstores.com/products/meat",
+    "date": "2026-12-25",
+    "alternatives": "Whole carcass 800/kg; Bone-in cube special 860/kg; Boneless (REG) 1250/kg; note stray BEEF BONELESS (REG) 1230 on vegetables page"
+   }
+  ],
+  "mutton-goat-meat": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 1250,
+    "unit": "kg",
+    "pack": "Mutton carcass regular kg ৳1250",
+    "source_url": "https://agorasuperstores.com/products/meat",
+    "date": "2026-12-25",
+    "alternatives": "Bone in premium 1275/kg; Back leg 1350/kg"
+   }
+  ],
+  "rohu-rui-fish": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 330,
+    "unit": "kg",
+    "pack": "Rui-rohu medium local 1.5-2.5kg per kg ৳330",
+    "source_url": "https://agorasuperstores.com/products/fish",
+    "date": "2026-12-25",
+    "alternatives": "1-1.5kg 285/kg; 2.5-3.5kg 450/kg; 5-7kg 860/kg; River 5-8kg 1200/kg"
+   }
+  ],
+  "tilapia-fish": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 220,
+    "unit": "kg",
+    "pack": "Telapia fish big 700gm per kg ৳220",
+    "source_url": "https://agorasuperstores.com/products/fish",
+    "date": "2026-12-25",
+    "alternatives": "400gm 235/kg; duplicate TELAPIA BIG 700G+/KG 1100 looks like data error - exclude"
+   }
+  ],
+  "pangas-fish": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 215,
+    "unit": "kg",
+    "pack": "Pungash fish pond med 1.5kg per kg ৳215",
+    "source_url": "https://agorasuperstores.com/products/fish",
+    "date": "2026-12-25",
+    "alternatives": "Pungash pond 4kg+ ৳330 (unit ambiguous)"
+   }
+  ],
+  "hilsa": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 3980,
+    "unit": "kg",
+    "pack": "Elish-hilsha fresh 1000-1099gm per kg ৳3980",
+    "source_url": "https://agorasuperstores.com/products/fish",
+    "date": "2026-12-25",
+    "alternatives": "1200gm+ 3800/kg; 1400gm+ 4200/kg; 700gm+/pc 2330; 500gm/pc 1250"
+   }
+  ],
+  "fine-rice-miniket": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 92,
+    "unit": "kg",
+    "pack": "ACI Pure Miniket Rice 5kg ৳460 (was +20 off)",
+    "source_url": "https://agorasuperstores.com/products/commodities",
+    "date": "2026-12-25",
+    "alternatives": "Pran/Teer Miniket 5kg 470=94/kg; loose Green Field Standard Miniket 60, Premium 71 (unit unstated on listing - assume kg only after verify)"
+   }
+  ],
+  "aromatic-polao-rice-packaged": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 140,
+    "unit": "kg",
+    "pack": "Khusboo Premium Chinigura Rice 1kg ৳140",
+    "source_url": "https://agorasuperstores.com/products/commodities",
+    "date": "2026-12-25",
+    "alternatives": "Akij Chinigura 170; Erfan/Farmland 175; Fresh 194; Chashi 195; Pusti 214; Pran/Aarong 230-240"
+   },
+   {
+    "shop": "Chaldal",
+    "price_per_unit": 169,
+    "unit": "kg",
+    "pack": "Chinigura Rice Premium 1kg ৳169",
+    "source_url": "https://chaldal.com/search/Lal%20p",
+    "date": "2026-08 approx (137 days before 25 Dec)",
+    "stale": true,
+    "note": "Cached crawl, NOT 2026-12-25 price - do not publish as current"
+   }
+  ],
+  "wheat-flour-atta-packaged": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 62,
+    "unit": "kg",
+    "pack": "Fresh Atta White 2kg pkt ৳124",
+    "source_url": "https://agorasuperstores.com/products/commodities",
+    "date": "2026-12-25",
+    "alternatives": "ACI/Akij Atta 1kg 70; Farmland Atta 1kg 65; Ifad 2kg 118=59/kg"
+   },
+   {
+    "shop": "Chaldal",
+    "price_per_unit": 65,
+    "unit": "kg",
+    "pack": "Fresh Flour (Atta) 2kg ৳130; Teer Flour (Atta) 2kg ৳130",
+    "source_url": "https://chaldal.com/search/popular?egg_source=SMA-eVZaaXpzaU9EeQ%3D%3D",
+    "date": "2026-11-26 approx (29 days before)",
+    "stale": true,
+    "note": "Cached crawl, NOT 2026-12-25 price - do not publish as current"
+   }
+  ],
+  "soybean-oil-5-litre-bottle": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 922,
+    "unit": "5-litre bottle",
+    "pack": "Bashundhara Soyabean Oil 5ltr ৳922",
+    "source_url": "https://agorasuperstores.com/products/commodities",
+    "date": "2026-12-25",
+    "alternatives": "Fresh/Rupchanda/Teer/Pusti/Starship 5ltr all 1015"
+   },
+   {
+    "shop": "Chaldal",
+    "price_per_unit": 975,
+    "unit": "5-litre bottle",
+    "pack": "Rupchanda Fortified Soyabean Oil 5ltr ৳975",
+    "source_url": "https://chaldal.com/search/Chocklet%20c",
+    "date": "2026-11-26 approx",
+    "stale": true,
+    "note": "Cached crawl, NOT 2026-12-25 price - do not publish as current"
+   }
+  ],
+  "soybean-oil-1-litre-bottle": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 189,
+    "unit": "1-litre bottle",
+    "pack": "Bashundhara Soyabean Oil 1ltr ৳189",
+    "source_url": "https://agorasuperstores.com/products/commodities",
+    "date": "2026-12-25",
+    "alternatives": "Fresh/Teer/Rupchanda/Pusti/Starship 1ltr bottle 207; 1ltr pkt 197"
+   }
+  ],
+  "sugar": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 85,
+    "unit": "kg",
+    "pack": "Igloo Sugar 1kg pkt ৳85",
+    "source_url": "https://agorasuperstores.com/products/commodities",
+    "date": "2026-12-25",
+    "alternatives": "Fresh/Teer/Starship Sugar 1kg 110; Green Field sugar loose 110; Deshi sugar loose 138"
+   },
+   {
+    "shop": "Chaldal",
+    "price_per_unit": 110,
+    "unit": "kg",
+    "pack": "Fresh Refined Sugar 1kg ৳110; Teer Sugar 1kg ৳110",
+    "source_url": "https://chaldal.com/search/popular?egg_source=SMA-eVZaaXpzaU9EeQ%3D%3D",
+    "date": "2026-11-26 approx",
+    "stale": true,
+    "note": "Cached crawl, NOT 2026-12-25 price - do not publish as current"
+   }
+  ],
+  "iodised-salt-packaged": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 42,
+    "unit": "kg (packet)",
+    "pack": "Akij Essential Iodized Salt 1kg ৳42",
+    "source_url": "https://agorasuperstores.com/products/commodities",
+    "date": "2026-12-25",
+    "alternatives": "ACI Salt 1kg 38; Fresh Super Salt 1kg 37; Molla/Teer 42"
+   },
+   {
+    "shop": "Chaldal",
+    "price_per_unit": 42,
+    "unit": "kg (packet)",
+    "pack": "ACI Pure Salt 1kg ৳42",
+    "source_url": "https://chaldal.com/search/ata%20phol",
+    "date": "2026-11-27",
+    "stale": true,
+    "note": "Cached crawl, NOT 2026-12-25 price - do not publish as current"
+   }
+  ],
+  "red-lentils-medium-grain": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 130,
+    "unit": "kg",
+    "pack": "Teer Red Lentil 1kg ৳130",
+    "source_url": "https://agorasuperstores.com/products/commodities",
+    "date": "2026-12-25",
+    "alternatives": "Pusti Desi Moshur 114; Akij Red Lentil 145; Shaad Musur 145; Fresh Deshi 175; Green Field Syria loose 99, Deshi loose 152"
+   },
+   {
+    "shop": "Chaldal",
+    "price_per_unit": 109,
+    "unit": "kg",
+    "pack": "Moshur Dal (Imported) 1kg ৳109 (was 115)",
+    "source_url": "https://chaldal.com/search/popular?egg_source=SMA-eVZaaXpzaU9EeQ%3D%3D",
+    "date": "2026-11-26 approx",
+    "stale": true,
+    "note": "Cached crawl, NOT 2026-12-25 price - do not publish as current"
+   }
+  ],
+  "mung-dal": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 155,
+    "unit": "kg",
+    "pack": "Green Field Moog Dal loose premium ৳155 (unit unstated, kg assumed - verify)",
+    "source_url": "https://agorasuperstores.com/products/commodities",
+    "date": "2026-12-25",
+    "alternatives": "Pran Moog 1kg 195; ACI Mung 1kg 210; Tripti/Ramisa Moog 1kg 250"
+   },
+   {
+    "shop": "Chaldal",
+    "price_per_unit": 178,
+    "unit": "kg",
+    "pack": "Mug Dal 500gm ৳89",
+    "source_url": "https://chaldal.com/search/popular?egg_source=SMA-eVZaaXpzaU9EeQ%3D%3D",
+    "date": "2026-11-26 approx",
+    "stale": true,
+    "note": "Cached crawl, NOT 2026-12-25 price - do not publish as current"
+   }
+  ],
+  "chickpeas": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 85,
+    "unit": "kg",
+    "pack": "Green Field Chola Premium loose ৳85 (unit unstated)",
+    "source_url": "https://agorasuperstores.com/products/commodities",
+    "date": "2026-12-25",
+    "alternatives": "Pran Chola 1kg 100; ACI Chickpeas 1kg 130; Teer 150; Tripti/Ramisa 160"
+   }
+  ],
+  "liquid-milk": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 105,
+    "unit": "litre",
+    "pack": "Paragon Pasteurized Milk 1000ml ৳105",
+    "source_url": "https://agorasuperstores.com/products/milk",
+    "date": "2026-12-25",
+    "alternatives": "Farm Fresh Pasteurized 500ml 60=120/L; Pran UHT 1000ml 140; Aarong UHT 500ml 65"
+   }
+  ],
+  "banana-sagor": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 52,
+    "unit": "hali (4 pieces)",
+    "pack": "Banana (Sagor) per/pc ৳13",
+    "source_url": "https://agorasuperstores.com/products/fruits",
+    "date": "2026-12-25",
+    "alternatives": "Sagor Big 15/pc"
+   },
+   {
+    "shop": "Chaldal",
+    "price_per_unit": 55,
+    "unit": "hali (4 pieces)",
+    "pack": "Shagor Kola 4 pcs ৳55 (was 60)",
+    "source_url": "https://chaldal.com/search/ata%20phol",
+    "date": "2026-11-27",
+    "stale": true,
+    "note": "Cached crawl, NOT 2026-12-25 price - do not publish as current"
+   }
+  ],
+  "apple": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 365,
+    "unit": "kg",
+    "pack": "Fuji Apple Small 1Kg ৳365",
+    "source_url": "https://agorasuperstores.com/products/fruits",
+    "date": "2026-12-25",
+    "alternatives": "Apple Small (AUS) 375/kg; Dilshan 380; Red China/Gala China 390; Golden 420; Gala 440"
+   },
+   {
+    "shop": "Chaldal",
+    "price_per_unit": 399,
+    "unit": "kg",
+    "pack": "China Fuji Apple 1kg ৳399; Gala Apple 1kg ৳479",
+    "source_url": "https://chaldal.com/search/ata%20phol",
+    "date": "2026-11-27",
+    "stale": true,
+    "note": "Cached crawl, NOT 2026-12-25 price - do not publish as current"
+   }
+  ],
+  "lemon": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 40,
+    "unit": "hali (4 pieces)",
+    "pack": "LEMON KAGOJI 30g+/PC ৳10; Lemon Long per/pc ৳10",
+    "source_url": "https://agorasuperstores.com/products/vegetables",
+    "date": "2026-12-25",
+    "alternatives": "Lemon Elachi 100g+/pc 12"
+   }
+  ],
+  "dates-ordinary-grade": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 550,
+    "unit": "kg",
+    "pack": "Dabbas Dates 1Kg ৳550",
+    "source_url": "https://agorasuperstores.com/products/fruits",
+    "date": "2026-12-25",
+    "alternatives": "Mashruk 620/kg; Crown 1kg pkt 700; premium Ajwa/Medjool excluded"
+   }
+  ],
+  "mustard-oil": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 310,
+    "unit": "litre",
+    "pack": "Fresh Mustard Oil 1L ৳310 (40 TK OFF)",
+    "source_url": "https://agorasuperstores.com/products/commodities",
+    "date": "2026-12-25",
+    "alternatives": "Teer 1ltr 340; Pusti/Home Makers 360; Akij 370; Radhuni 380"
+   }
+  ],
+  "ghee": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 1611,
+    "unit": "kg",
+    "pack": "Pran Ghee Premium 900gm can ৳1450",
+    "source_url": "https://agorasuperstores.com/category/baking-needs",
+    "date": "2026-12-24 approx (search crawl 1 day before; category page not opened today)",
+    "alternatives": "Aarong 900g 1735=1928/kg; Farm Fresh 900gm 1650=1833/kg; Pran 400g 820=2050/kg"
+   }
+  ],
+  "tea-leaves": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 500,
+    "unit": "kg",
+    "pack": "Ispahani Mirzapore BOP Tea 500G pkt ৳250",
+    "source_url": "https://agorasuperstores.com/products/beverage",
+    "date": "2026-12-25",
+    "alternatives": "Finlay Premium 500G 290=580/kg; Seylon Family Blend 400G 245=612.5/kg; Brooke Bond Taaza 450G 310"
+   }
+  ],
+  "flour/atta": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 62,
+    "unit": "kg",
+    "pack": "Same as wheat-flour-atta-packaged: Fresh Atta 2kg ৳124. NOTE slug 'flour/atta' does not exist in prices.json (224 items checked)",
+    "source_url": "https://agorasuperstores.com/products/commodities",
+    "date": "2026-12-25"
+   }
+  ],
+  "maida-refined-flour-packaged": [
+   {
+    "shop": "Agora",
+    "price_per_unit": 77.5,
+    "unit": "kg (packet)",
+    "pack": "Fresh Maida 2000g pkt ৳155",
+    "source_url": "https://agorasuperstores.com/products/commodities",
+    "date": "2026-12-25",
+    "alternatives": "Teer Maida 1kg 85; ACI/Akij Maida 1kg 90; Bashundhara 2kg 150=75/kg"
+   }
+  ]
+ },
+ "unverified": [
+  "Chaldal current (2026-12-25) prices for ALL items - only stale cache available via search/open in this run; needs live browser or verified JSON endpoint.",
+  "Chaldal: ginger-local, brinjal, cabbage, cauliflower, broiler, beef, mutton, rohu, tilapia, pangas, hilsa, miniket, soy-1L, mung (only stale), chickpeas, liquid-milk, lemon, dates, mustard-oil, ghee, tea, maida - not collected even stale.",
+  "Agora ghee date is search-crawl ~2026-12-24, not today's category fetch.",
+  "Agora loose listings with unstated unit (miniket loose 60/71, moog loose 155, chola loose 85): kg assumed, verify on product page before publishing.",
+  "Agora full robots.txt content and any JSON/API endpoint; Chaldal JSON endpoint, sitemap, area-wise price variation."
+ ]
+}
