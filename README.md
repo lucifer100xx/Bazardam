@@ -64,3 +64,12 @@
 python3 -m http.server 8000
 # http://localhost:8000
 ```
+
+## Heritage V2 — visual refresh (review)
+- Recovered all nine WebP paintings already served by the public BazarDam site and tracked them in `assets/art/`. They keep the existing illustration direction; they are not new source photographs. Seven original matching vector shortcut icons accompany them.
+- Reworked all 224 existing catalog illustrations into a consistent heritage-colored SVG system, with explicit overrides for previously reused/misleading shapes; generated output contains 224 distinct files. These are illustrative depictions, not exact branded product photos.
+- Fixed dashboard grid minimum-width causing right-edge controls to disappear, made category/division chips scroll within their own row, compacted search cards, adjusted hero cropping across sizes, and fixed small-screen layouts on generated report/detail pages.
+- Clearly display the actual data date (Asia/Dhaka), an unknown-comparison card, and Dhaka fallback for essential prices outside Dhaka; no invented values. Existing data, reports, auth, shopping basket and alert functionality remain intact.
+- Added focus states, reduced-motion support, and first-party art to PWA precache. Build regenerates SVGs and the service worker. Run `python3 tools/build.py` as usual after price updates.
+- Artwork origin: pre-existing BazarDam site assets under `/assets/art/*.webp`; original vector artwork is generated locally from `tools/make_item_art.py` and `tools/make_heritage_icons.py`. No external third-party image source was added. Maintain existing owner art rights records before public release.
+- Regression tests: `python3 -m unittest discover -s tests -p 'test_*.py'` for unique SVG and precache paths. Optional browser test: install Playwright locally (not committed), run `python3 -m http.server 8091` in a separate terminal, then `node tests/heritage-browser.cjs` (or set `PLAYWRIGHT_CHROMIUM_EXECUTABLE`). Checks homepage, Banglish search, basket add and 3 generated page routes at 320/390/768/1024/1363/1440px. External service calls are blocked by this test; it does not validate live authentication or report submission.
