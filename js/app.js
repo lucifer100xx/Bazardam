@@ -1,6 +1,9 @@
 const D=window.BD_DATA,items=D.items;
 window.BD_PAINT={"fine-rice-miniket":"rice","onion-local":"onion","potato":"potato","farm-eggs":"eggs","broiler-chicken":"chicken","soybean-oil-loose":"oil"};
 const CATS=[["all","সব","▦"],["chal-dal","চাল-ডাল","🍚"],["tel-chini","তেল-চিনি","🫙"],["sobji","সবজি","🥬"],["mach-mangsho","মাছ-মাংস","🐟"],["dim-dudh","ডিম-দুধ","🥚"],["mosla","মসলা","🌶️"],["fol","ফল","🍋"],["packaged","প্যাকেটজাত","🍪"],["household","ঘরোয়া","🧴"],["onnanno","অন্যান্য","🧂"]];
+const partsToday=Object.fromEntries(new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Dhaka",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).map(p=>[p.type,p.value]));
+const dataToday=partsToday.year+"-"+partsToday.month+"-"+partsToday.day;
+const isCurrentData=D.data_date===dataToday;
 const ICON={"chal-dal":"🍚","tel-chini":"🫙","sobji":"🥬","mach-mangsho":"🐟","dim-dudh":"🥚","mosla":"🌶️","fol":"🍋","packaged":"🍪","household":"🧴","onnanno":"🧂"};
 const BN=n=>String(n).replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]);
 const unitBn=u=>({"kg":"প্রতি কেজি","kg (packet)":"প্রতি কেজি (প্যাকেট)","litre":"প্রতি লিটার","hali (4 pieces)":"প্রতি হালি","piece":"প্রতি পিস"}[u]||"প্রতি "+u);
@@ -12,7 +15,7 @@ const curDiv=()=>DIVS.find(d=>d.key===division)||DIVS[0];
 const bnDate=s=>s?BN(s.split("-").reverse().join("/")):"";
 function divPrice(i){if(division==="dhaka")return null;const d=curDiv();return d&&d.items?d.items[i.slug]||null:null}
 function setDivision(d){division=d;localStorage.setItem("bd_division",division);
- renderDivChips();renderList();renderDivInfo();renderBazarList()}
+ renderDivChips();renderList();renderDivInfo();renderBazarList();if(window.renderEssentials)window.renderEssentials()}
 function renderDivChips(){const el=document.getElementById("divChips");if(!el)return;
  el.innerHTML=DIVS.map(d=>`<button class="divchip ${division===d.key?"active":""}" data-div="${d.key}">${d.name_bn}</button>`).join("");
  el.querySelectorAll(".divchip").forEach(b=>b.onclick=()=>setDivision(b.dataset.div));
@@ -31,9 +34,17 @@ function badge(i){const c=i.change_percent;if(c==null)return"";
  return`<span class="badge flat">— অপরিবর্তিত</span>`}
 function priceTxt(i){return i.price_low===i.price_high?`৳${BN(i.price_low)}`:`৳${BN(i.price_low)} - ${BN(i.price_high)}`}
 function rangeTxt(p){return p.price_low===p.price_high?`৳${BN(p.price_low)}`:`৳${BN(p.price_low)} - ${BN(p.price_high)}`}
+const CAT_REP={"chal-dal":"fine-rice-miniket","tel-chini":"soybean-oil-loose","sobji":"tomato",
+ "mach-mangsho":"rohu-rui-fish","dim-dudh":"farm-eggs","mosla":"green-chilli","fol":"malta-orange",
+ "packaged":"maggi-noodles-8pack","household":"lux-soap-150g","onnanno":"honey"};
+function categoryArt(k) {
+ if(k==="all")return "/assets/art/tool-basket.svg";
+ const representative=items.find(i=>i.slug===CAT_REP[k])||items.find(i=>i.category===k);
+ return representative?"/assets/items/"+representative.slug+".svg":"/assets/art/tool-basket.svg";
+}
 function renderChips(){document.getElementById("chips").innerHTML=CATS.map(([k,n,ic])=>{
  const c=k==="all"?items.length:items.filter(i=>i.category===k).length;
- return `<button type="button" role="tab" aria-selected="${cat===k}" class="chip ${cat===k?"active":""}" data-cat="${k}"><span class="chipic">${ic}</span><span class="chipname">${n}</span><small>${BN(c)}টি</small></button>`}).join("");
+ return `<button type="button" role="tab" aria-selected="${cat===k}" class="chip ${cat===k?"active":""}" data-cat="${k}"><span class="chipic"><img src="${categoryArt(k)}" width="32" height="32" alt=""></span><span class="chipname">${n}</span><small>${BN(c)}টি</small></button>`}).join("");
  document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{
   cat=b.dataset.cat;shown=48;renderChips();renderList();
   if(cat!=="all")scrollToSearch()});
@@ -59,22 +70,22 @@ function cardHtml(i){
  const dp=divPrice(i),d=curDiv();
  let main,cls="card listcard";
  if(dp)main=`
- <div class="thumb"><img src="${window.BD_PAINT&&BD_PAINT[i.slug]?"/assets/art/product-"+BD_PAINT[i.slug]+".webp":"/assets/items/"+i.slug+".svg"}" alt="${i.name_bn}" loading="lazy"></div>
+ <div class="thumb"><img src="/assets/items/${i.slug}.svg" alt="${i.name_bn}" loading="lazy"></div>
  <div><h3>${hl(i.name_bn)}</h3><div class="meta">${unitBn(dp.unit||i.unit)} • ${hl(i.name_en)}</div>
  <div class="meta">📍 ${d.name_bn} বাজার • সূত্র: DAM • ${bnDate(d.data_date)}</div>${shopLine(i)}</div>
  <div class="price"><b>${rangeTxt(dp)}</b></div>${watchBtn(i)}`;
  else if(division!=="dhaka"){cls="card listcard fallback";main=`
- <div class="thumb"><img src="${window.BD_PAINT&&BD_PAINT[i.slug]?"/assets/art/product-"+BD_PAINT[i.slug]+".webp":"/assets/items/"+i.slug+".svg"}" alt="${i.name_bn}" loading="lazy"></div>
+ <div class="thumb"><img src="/assets/items/${i.slug}.svg" alt="${i.name_bn}" loading="lazy"></div>
  <div><h3>${hl(i.name_bn)}</h3><div class="meta">${unitBn(i.unit)} • ${hl(i.name_en)}</div>
  <div class="meta warn">⚠️ ${d.name_bn} বিভাগের বাজার দাম পাওয়া যায়নি — ${i.price_kind==="supershop"?"ঢাকার সুপারশপ দর":"ঢাকার দাম"} দেখানো হচ্ছে</div>${shopLine(i)}</div>
  <div class="price"><b>${priceTxt(i)}</b><br><span class="badge flat">${i.price_kind==="supershop"?"ঢাকার সুপারশপ দর":"ঢাকার দর"}</span></div>${watchBtn(i)}`}
  else if(i.price_kind==="supershop")main=`
- <div class="thumb"><img src="${window.BD_PAINT&&BD_PAINT[i.slug]?"/assets/art/product-"+BD_PAINT[i.slug]+".webp":"/assets/items/"+i.slug+".svg"}" alt="${i.name_bn}" loading="lazy"></div>
+ <div class="thumb"><img src="/assets/items/${i.slug}.svg" alt="${i.name_bn}" loading="lazy"></div>
  <div><h3>${hl(i.name_bn)}</h3><div class="meta">${unitBn(i.unit)} • ${hl(i.name_en)}</div>
  <div class="meta shop">🏪 সুপারশপ দর • বাজার দর নেই</div>${shopLine(i)}</div>
  <div class="price"><b>${priceTxt(i)}</b><br><span class="badge flat">সুপারশপ দর</span></div>${watchBtn(i)}`;
  else main=`
- <div class="thumb"><img src="${window.BD_PAINT&&BD_PAINT[i.slug]?"/assets/art/product-"+BD_PAINT[i.slug]+".webp":"/assets/items/"+i.slug+".svg"}" alt="${i.name_bn}" loading="lazy"></div>
+ <div class="thumb"><img src="/assets/items/${i.slug}.svg" alt="${i.name_bn}" loading="lazy"></div>
  <div><h3>${hl(i.name_bn)}</h3><div class="meta">${unitBn(i.unit)} • ${hl(i.name_en)}</div>
  <div class="meta">📍 ঢাকা বাজার • সূত্র: ${i.source.includes("DAM")?"DAM":"TCB"}</div>${shopLine(i)}</div>
  <div class="price"><b>${priceTxt(i)}</b><br>${badge(i)}</div>${watchBtn(i)}`;
@@ -246,16 +257,13 @@ document.addEventListener("click",e=>{
  BDList.toast("বাজার লিস্ট থেকে সরানো হয়েছে")});
 window.BDListView={render:renderBazarList,compute:listCompute,shareText:listShareText};
 
-const CAT_REP={"chal-dal":"fine-rice-miniket","tel-chini":"soybean-oil-loose","sobji":"tomato",
- "mach-mangsho":"rohu-rui-fish","dim-dudh":"farm-eggs","mosla":"green-chilli","fol":"malta-orange",
- "packaged":"maggi-noodles-8pack","household":"lux-soap-150g","onnanno":"honey"};
 function renderCats(){document.getElementById("catGrid").innerHTML=CATS.slice(1).map(([k,n,ic])=>{
  const inCat=items.filter(i=>i.category===k);
  const rep=items.find(i=>i.slug===CAT_REP[k])||inCat[0];
- const img=window.BD_PAINT&&BD_PAINT[rep.slug]?"/assets/art/product-"+BD_PAINT[rep.slug]+".webp":"/assets/items/"+rep.slug+".svg";
+ const img=categoryArt(k);
  const examples=inCat.slice(0,3).map(i=>i.name_bn.replace(/\s*\(.*\)$/,"")).join(" • ");
  return`<button type="button" class="catcard" data-cat="${k}">
-  <span class="catthumb"><img src="${img}" alt="${n}" loading="lazy"><span class="catbadge">${ic}</span></span>
+  <span class="catthumb"><img src="${img}" alt="${n}" loading="lazy"></span>
   <span class="catbody"><h3>${n}</h3><p class="catex">${examples}</p>
   <p class="catcount">${BN(inCat.length)}টি পণ্য <span class="catgo">দর দেখুন →</span></p></span></button>`}).join("");
  document.querySelectorAll(".catcard").forEach(el=>el.onclick=()=>{
@@ -282,7 +290,11 @@ document.getElementById("summaryLine").textContent=
  `মোট ${BN(items.length)}টি পণ্য • দাম কমেছে ${BN(down)}টি, বেড়েছে ${BN(up)}টি, অপরিবর্তিত ${BN(flat)}টি`+
  (nocmp?`, আগের দরের তুলনা নেই ${BN(nocmp)}টি`:"");
 const dt=new Date(D.data_date+"T12:00:00+06:00");
-document.getElementById("todayLine").textContent="আজ, "+dt.toLocaleDateString("bn-BD",{day:"numeric",month:"long"});
+const dateLabel=dt.toLocaleDateString("bn-BD",{day:"numeric",month:"long",year:"numeric",timeZone:"Asia/Dhaka"});
+document.getElementById("todayLine").textContent=(isCurrentData?"আজ, ":"ডেটার তারিখ: ")+dateLabel;
+const fresh=document.getElementById("freshness");
+if(fresh){fresh.classList.toggle("stale",!isCurrentData);fresh.innerHTML='<span class="freshdot" aria-hidden="true"></span><div><b>'+(isCurrentData?"আজকের ডেটা":"সর্বশেষ পাওয়া ডেটা")+'</b><small>'+dateLabel+' · TCB / DAM / সুপারশপ</small></div>';}
+if(!isCurrentData){document.querySelector(".pagetitle").innerHTML='<span class="floret">❀</span> সর্বশেষ বাজারদর <span class="floret">❀</span>';document.querySelector(".essec h2").textContent="নিত্যপ্রয়োজনীয় পণ্যের সর্বশেষ দর";}
 document.getElementById("updateLine").textContent="সর্বশেষ আপডেট: "+D.data_date+" • সূত্র: TCB, DAM ও সুপারশপ";
 document.getElementById("sourceLine").textContent=`সূত্র: TCB, DAM ও সুপারশপ (Chaldal/Agora/Shwapno/Meena/Unimart/Daily Shopping) • ডেটা তারিখ: ${D.data_date} • আনুমানিক — বাজারে ভিন্ন হতে পারে`;
 const sel=document.getElementById("rItem");
@@ -412,7 +424,8 @@ if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js").catch(
   el.innerHTML=
    `<div class="statcard up"><small>↑ ${BN(ups.length)}টি পণ্যের দাম বেড়েছে</small><b>+${pct(avg(ups))}</b><small>গড়ে, আগের দরের তুলনায়</small></div>`+
    `<div class="statcard down"><small>↓ ${BN(downs.length)}টি পণ্যের দাম কমেছে</small><b>−${pct(avg(downs))}</b><small>গড়ে, আগের দরের তুলনায়</small></div>`+
-   `<div class="statcard flat"><small>= ${BN(flats.length)}টি পণ্যের দাম অপরিবর্তিত</small><b>০.০%</b><small>মোট ${BN(items.length)}টি পণ্য</small></div>`}
+   `<div class="statcard flat"><small>= ${BN(flats.length)}টি পণ্যের দাম অপরিবর্তিত</small><b>০.০%</b><small>মোট ${BN(items.length)}টি পণ্য</small></div>`+
+   `<div class="statcard unknown"><small>◇ আগের দরের তুলনা নেই</small><b>${BN(items.filter(i=>i.change_percent==null).length)}টি</b><small>পরিবর্তন অজানা</small></div>`}
  document.querySelectorAll(".sidenav button[data-view]").forEach(b=>b.onclick=()=>show(b.dataset.view));
  const origShow=show;
  window.show=function(v){origShow(v);
@@ -426,13 +439,14 @@ if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js").catch(
  const ESS=[["fine-rice-miniket","চাল","(মিনিকেট)"],["onion-local","পেঁয়াজ","(দেশি)"],["potato","আলু",""],["farm-eggs","ডিম","(ফার্ম)"],["broiler-chicken","মুরগির মাংস","(ব্রয়লার)"],["soybean-oil-loose","সয়াবিন তেল","(খোলা)"]];
  const unitShort=u=>({"kg":"/কেজি","litre":"/লিটার","hali (4 pieces)":"/হালি","piece":"/পিস"}[u]||"");
  const grid=document.getElementById("essentialGrid");
- if(grid)grid.innerHTML=ESS.map(([slug,name,sub])=>{
+ function renderEssentials(){if(grid)grid.innerHTML=ESS.map(([slug,name,sub])=>{
   const i=items.find(x=>x.slug===slug);if(!i)return"";
   const dp=divPrice(i),p=dp||i;
   return `<a class="esscard" href="/item/${i.slug}/"><img src="/assets/art/product-${PAINT[slug]}.webp" alt="${name} হাতে আঁকা ছবি" loading="lazy"><div class="essbody">
    <h3>${name}${sub?` <small>${sub}</small>`:""}</h3>
    <div class="essprice">${rangeTxt(p)} <small>${unitShort(p.unit||i.unit)}</small></div>
-   ${dp?`<span class="badge flat">${curDiv().name_bn} বাজার</span>`:badge(i)||`<span class="badge flat">— অপরিবর্তিত</span>`}</div></a>`}).join("");
+   ${dp?`<span class="badge flat">${curDiv().name_bn} বাজার</span>`:division!=="dhaka"?`<span class="badge flat">ঢাকার দর</span>`:badge(i)||`<span class="badge flat">তুলনা নেই</span>`}</div></a>`}).join("");}
+ window.renderEssentials=renderEssentials;renderEssentials();
  /* chart from history snapshots: average mid price, last 7 snapshots */
  const chart=document.getElementById("priceChart");
  if(chart){
@@ -451,7 +465,7 @@ if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js").catch(
     ${[0,.5,1].map(f=>{const v=min+span*f,y=Y(v);return `<line x1="${padL}" y1="${y}" x2="${W-padR+18}" y2="${y}" class="gridline"/><text x="${padL-6}" y="${y+4}" text-anchor="end" class="axis">৳${BN(Math.round(v))}</text>`}).join("")}
     <polyline points="${line}" class="chartline"/>
     ${pts.map((p,i)=>`<circle cx="${X(i)}" cy="${Y(p.avg)}" r="4.5" class="chartdot"/><text x="${X(i)}" y="${H-8}" text-anchor="middle" class="axis">${dlabel(p.date)}</text>`).join("")}
-    <g transform="translate(${X(pts.length-1)-66},${Math.max(2,Y(pts[pts.length-1].avg)-44)})"><rect width="72" height="36" rx="9" class="charttag"/><text x="36" y="16" text-anchor="middle" class="charttagtext">৳${BN(pts[pts.length-1].avg.toFixed(1))}</text><text x="36" y="30" text-anchor="middle" class="charttagtext small">(আজ)</text></g>
+    <g transform="translate(${X(pts.length-1)-66},${Math.max(2,Y(pts[pts.length-1].avg)-44)})"><rect width="72" height="36" rx="9" class="charttag"/><text x="36" y="16" text-anchor="middle" class="charttagtext">৳${BN(pts[pts.length-1].avg.toFixed(1))}</text><text x="36" y="30" text-anchor="middle" class="charttagtext small">(সর্বশেষ)</text></g>
    </svg>`;
    const sub=document.getElementById("chartSub");
    if(sub)sub.textContent=`নিত্যপ্রয়োজনীয় ${BN(pts[pts.length-1].n)}টি পণ্যের গড় দাম (টাকা)`;

@@ -15,14 +15,20 @@ OUT.mkdir(parents=True, exist_ok=True)
 INK = "#17301f"
 
 def svg(body, bg):
+    # Soft heritage illustration style: preserve every product's original silhouette
+    # and variant markings, unify the colors and light across all catalog images.
+    body = body.replace("#17301f", "#414839").replace("stroke-width='5'", "stroke-width='3.2'").replace("stroke-width='4'", "stroke-width='2.8'")
+    for old,new in {"#0a7a42":"#547743","#19a35b":"#76954d","#f2542d":"#bf582f","#f97316":"#d28d40","#2f80ed":"#627f88","#f7b500":"#d6a340"}.items():
+        body=body.replace(old,new)
     return (f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 240' role='img'>"
-            f"<rect width='240' height='240' fill='{bg}'/>"
-            f"<circle cx='120' cy='112' r='86' fill='#ffffff' opacity='.55'/>"
-            f"<circle cx='38' cy='42' r='5' fill='#0a7a42' opacity='.35'/>"
-            f"<circle cx='205' cy='58' r='7' fill='#f97316' opacity='.4'/>"
-            f"<circle cx='198' cy='196' r='5' fill='#0a7a42' opacity='.3'/>"
-            f"<ellipse cx='120' cy='202' rx='66' ry='12' fill='#17301f' opacity='.14'/>"
-            f"{body}</svg>")
+            f"<defs><radialGradient id='paper' cx='.42' cy='.32' r='.74'><stop stop-color='#fff9e9'/><stop offset='1' stop-color='#eadcc0'/></radialGradient>"
+            f"<radialGradient id='shade'><stop stop-color='#5a4520' stop-opacity='.18'/><stop offset='1' stop-color='#5a4520' stop-opacity='0'/></radialGradient>"
+            f"<filter id='soft' x='-15%' y='-15%' width='130%' height='135%'><feDropShadow dx='0' dy='2.8' stdDeviation='2' flood-color='#665238' flood-opacity='.17'/></filter></defs>"
+            f"<rect x='4' y='4' width='232' height='232' rx='27' fill='url(#paper)'/>"
+            f"<circle cx='120' cy='113' r='91' fill='{bg}' opacity='.24'/>"
+            f"<ellipse cx='120' cy='202' rx='76' ry='14' fill='url(#shade)'/>"
+            f"<g filter='url(#soft)' stroke-linecap='round' stroke-linejoin='round'>{body}</g>"
+            f"</svg>")
 
 def grains(cx, cy, color, n=14, length=15, spread=52, seed=3):
     out = []
@@ -529,6 +535,64 @@ ART = {
  "muri-puffed-rice": lambda: bowl("#ffffff", "#fff3cf", glen=10, bowl_c="#0a7a42", seed=23),
  "tea-leaves": tea_leaves,
 }
+
+# Heritage V2: disambiguate common look-alikes and use real food forms
+# rather than the old category-only guesses. These are illustrations, not brand photos.
+def labelled(body, title):
+    import html
+    return body + f"<rect x='42' y='205' width='156' height='21' rx='7' fill='#fff8e7' stroke='#ad9670' stroke-width='1'/><text x='120' y='219' text-anchor='middle' font-family='Arial,sans-serif' font-size='12' font-weight='700' fill='#414839'>{html.escape(title)}</text>"
+
+ART.update({
+ "chicken-breast-boneless":lambda: meat("#e4b6a0","#f8d9c3",False),
+ "chicken-keema":lambda: dots_bowl("#c88073",7,bowl_c="#a97d53",seed=22),
+ "chicken-sausage":lambda: labelled(long_veg("#ca897a","#a95745"),"SAUSAGE"),
+ "chilli-flakes":lambda: spoon_seeds("#b84e30",4),
+ "oregano-mixed-herbs":lambda: spoon_seeds("#64844a",3,leaf=True),
+ "tomato-ketchup":lambda: sauce_bottle("#b83d27","#d9af54"),
+ "soy-sauce":lambda: sauce_bottle("#67472f","#ad4732"),
+ "turnip-shalgom":lambda: bulb("#eee1c9","#89516f"),
+ "taro-stolon-kochur-loti":lambda: beans("#85944e",n=6),
+ "corn-flakes":lambda: bowl("#d9ac4a","#e4bf62",glen=11,seed=17),
+ "cocoa-powder":lambda: spoon_seeds("#79513b",3),
+ "oats":lambda: bowl("#eee3c8","#d9c9a4",glen=13,seed=19),
+ "koral-sea-bass":lambda: fish("#a9b9aa","#6e8274",scales("#7e9489")),
+ "shol-snakehead":lambda: fish("#817c52","#5a6041",scales("#55553b"),slim=True),
+ "lifebuoy-handwash-1l":lambda: labelled(sauce_bottle("#c34e45","#fff5dc"),"HAND WASH"),
+ "vim-dishwash-bar-275g":lambda: labelled(soap_bar("#c2b758"),"DISH BAR"),
+ "coca-cola-pet-1l":lambda: bottle("#584033","#a43d30","1L",h=140,w=66),
+ "canned-tuna":lambda: labelled(jar("#86a2a0",fill="#d6b99f",label="#749083"),"TUNA"),
+ "baking-powder":lambda: labelled(packet("#d9caaa"),"BAKING"),
+ "honey":lambda: jar("#cd963b",fill="#d7a447",label="#f0db96"),
+ "coconut-milk":lambda: labelled(jar("#f3e9d3",fill="#fff4de",label="#789b62"),"COCONUT"),
+ "capsicum":lambda: bulb("#79a25a","#527348"),
+ "baby-corn":lambda: long_veg("#e3c778","#d2a950",bumps=True),
+ "tylox-floor-cleaner-1l":lambda: labelled(bottle("#7b9b91","#dfd7bc","1L",h=136,w=66),"FLOOR CLEANER"),
+ "parachute-shampoo-160ml":lambda: labelled(sauce_bottle("#5f9a99","#ecd6aa"),"SHAMPOO"),
+ "kebab-bbq-masala":lambda: spoon_seeds("#a66039",4),
+ "coriander-powder":lambda: spoon_seeds("#b3a16c",3),
+ "green-banana-kacha-kola":lambda: labelled(banana().replace("#f7c948","#879c4b").replace("#f7b500","#879c4b"),"GREEN BANANA"),
+ "sweet-potato":lambda: roots("#a56e54",n=2,knobs=False),
+ "ghee":lambda: labelled(jar("#d6a649",fill="#e4bd65",label="#e9d4a1"),"GHEE"),
+ "cheese-slices":lambda: labelled(cheese("#ebd08a"),"CHEESE"),
+ "savlon-handwash-1l":lambda: labelled(sauce_bottle("#699488","#fff0dc"),"HAND WASH"),
+ "sunsilk-shampoo-375ml":lambda: labelled(sauce_bottle("#ad8155","#e6b868"),"375 ml"),
+ "bashundhara-detergent-1kg":lambda: labelled(detergent_bag("#77908a"),"BASHUNDHARA"),
+ "jet-detergent-1kg":lambda: labelled(detergent_bag("#b86345"),"JET"),
+ "taro-kochu-mukhi":lambda: roots("#8e826b",n=3),
+ "ash-gourd-chal-kumra":lambda: round_veg("#b9c5a5",stripes="#9ca988"),
+ "vinegar":lambda: sauce_bottle("#ddcfab","#a3a887"),
+ "kasundi-mustard-sauce":lambda: sauce_bottle("#c0a142","#a65a35"),
+ "yeast":lambda: labelled(packet("#c6a675"),"YEAST"),
+ "olympic-hello-cookies-165g":lambda: labelled(biscuit("#c29a66"),"COOKIES"),
+ "chia-seeds":lambda: spoon_seeds("#636352",2),
+ "walnuts":lambda: nut_bowl("#ad8658",seed=37),
+ "butter":lambda: labelled(cheese("#eedba4"),"BUTTER"),
+ "paneer-ponir":lambda: labelled(cheese("#f6ebd4"),"PANEER"),
+ "sunsilk-shampoo-650ml":lambda: labelled(bottle("#b68959","#efdbaf","650",h=142,w=66),"SHAMPOO"),
+ "bashundhara-facial-tissue-120pcs":lambda: labelled("<rect x='45' y='104' width='150' height='78' rx='12' fill='#d9bc9d' stroke='#414839' stroke-width='3'/><path d='M92 105l-9-45 35 13 39-16-9 48' fill='#fff8eb' stroke='#414839' stroke-width='3'/>","TISSUE"),
+ "mrigel-fish":lambda: fish("#a5baa9","#6f8470",scales("#809a87"),slim=True),
+ "tilapia-fish":lambda: fish("#a2a89b","#657465",scales("#7b8475")),
+})
 
 def main():
     data = json.loads((ROOT / "data/prices.json").read_text())
