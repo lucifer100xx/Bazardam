@@ -240,25 +240,38 @@ for i in items:
         else:
             divrows+=f"<tr><td><b>{dv['name_bn']}</b></td><td class='src' colspan='2'>এই বিভাগের দাম পাওয়া যায়নি</td></tr>"
     divpanel=f"<div class=\"panel\"><h3>বিভাগভিত্তিক বাজার দর</h3><table class='divtable'><tr><th>বিভাগ</th><th>দর</th><th>সূত্র ও তারিখ</th></tr>{divrows}</table><p class='sub'>আনুমানিক — বাজারে ভিন্ন হতে পারে। যে বিভাগের দর নেই, সেখানে ঢাকার দর বিভাগীয় দর হিসেবে দেখানো হয় না।</p></div>"
-    shoppanel=""
+    # Every product page shows the same shop compare table: Shwapno, Agora,
+    # Meena Bazar, Daily Shopping, Unimart. Verified price + date when we
+    # have one; an honest "not found / verification pending" row otherwise.
+    # Prices are never invented to fill a row.
+    SHOPS=["Shwapno","Agora","Meena Bazar","Daily Shopping","Unimart"]
     shop_list=sorted(i.get("shops") or ([i["supershop"]] if i.get("supershop") else []),
                      key=lambda s:(s["price_low"]+s["price_high"])/2)
-    if shop_list:
-        bazar_row=(f"<tr><td><b>🧺 বাজার দর (ঢাকা)</b></td><td class='dp'>{price(i)}</td><td class='src'>{html.escape(i['source'])} • {i['source_date']}</td></tr>"
-                   if i.get("price_kind")!="supershop" else
-                   "<tr><td><b>🧺 বাজার দর (ঢাকা)</b></td><td class='src' colspan='2'>আজ পাওয়া যায়নি (TCB/DAM তালিকায় নেই)</td></tr>")
-        shop_rows=""
-        for n,s in enumerate(shop_list):
-            cheap=" ✅ সবচেয়ে কম" if n==0 and len(shop_list)>1 else ""
-            shop_rows+=(f"<tr><td><b>🏪 {html.escape(s['shop'])}</b>{cheap}</td><td class='dp'>{rng(s)}</td>"
+    by_shop={}
+    for s in shop_list: by_shop.setdefault(s["shop"],s)
+    cheapest=shop_list[0]["shop"] if len(shop_list)>1 else None
+    bazar_row=(f"<tr class='bazarrow'><td><b>🧺 বাজার দর (ঢাকা)</b></td><td class='dp'>{price(i)}</td><td class='src'>{html.escape(i['source'])} • {i['source_date']}</td></tr>"
+               if i.get("price_kind")!="supershop" else
+               "<tr class='bazarrow'><td><b>🧺 বাজার দর (ঢাকা)</b></td><td class='src' colspan='2'>আজ পাওয়া যায়নি (TCB/DAM তালিকায় নেই)</td></tr>")
+    shop_rows=""
+    for name in SHOPS:
+        s=by_shop.get(name)
+        if s:
+            cheap=" <span class='cheapbadge'>✅ সবচেয়ে কম</span>" if name==cheapest else ""
+            shop_rows+=(f"<tr class='{'cheapest' if name==cheapest else ''}'><td><b>🏪 {html.escape(name)}</b>{cheap}</td><td class='dp'>{rng(s)}</td>"
               f"<td class='src'>{html.escape(s.get('source_item',''))} • {html.escape(s.get('unit',''))}"
               + (f" • প্যাক: {html.escape(s['pack'])}" if s.get("pack") else "")
               + (f" • নিয়মিত ৳{BN(s['regular_price'])}" if s.get("regular_price") else "")
               + (f" • {html.escape(s['note'])}" if s.get("note") else "")
               + f" • <a href='{html.escape(s['source_url'])}' rel='noopener'>সূত্র</a> • {s['source_date']}</td></tr>")
-        shoppanel=(f"<div class=\"panel\"><h3>🏪 কোথায় কত দাম? (Chaldal/Agora/Shwapno/Meena Bazar/Unimart/Daily Shopping)</h3>"
-          f"<table class='divtable'><tr><th>কোথায়</th><th>দর</th><th>সূত্র ও তারিখ</th></tr>{bazar_row}{shop_rows}</table>"
-          f"<p class='sub'>সুপারশপ/অনলাইন দর ঢাকার আউটলেটের তালিকাভুক্ত দর — বাজারের দর থেকে আলাদা, আউটলেটভেদে ভিন্ন হতে পারে। যে দোকানের দর পাওয়া যায়নি, সেটা দেখানো হয় না — দাম বানিয়ে ধরা হয় না। অফার থাকলে বদলাতে পারে, কেনার আগে যাচাই করুন।</p></div>")
+        else:
+            shop_rows+=(f"<tr class='shopmissing'><td><b>🏪 {html.escape(name)}</b></td>"
+              f"<td class='src' colspan='2'>এই শপে পাওয়া যায়নি / দাম যাচাই বাকি</td></tr>")
+    found=sum(1 for n in SHOPS if n in by_shop)
+    shoppanel=(f"<div class=\"panel shopcompare\"><h3>🏪 কোথায় কত দাম? শপ তুলনা</h3>"
+      f"<p class='sub'>Shwapno, Agora, Meena Bazar, Daily Shopping, Unimart — {BN(found)}/{BN(len(SHOPS))} শপের যাচাই করা দর আছে।</p>"
+      f"<table class='divtable shoptable'><tr><th>কোথায়</th><th>দর</th><th>সূত্র ও তারিখ</th></tr>{bazar_row}{shop_rows}</table>"
+      f"<p class='sub'>সুপারশপ/অনলাইন দর ঢাকার আউটলেটের তালিকাভুক্ত দর — বাজারের দর থেকে আলাদা, আউটলেটভেদে ভিন্ন হতে পারে। যে শপের দর যাচাই করা যায়নি, সেখানে দাম বানিয়ে ধরা হয় না। অফার থাকলে বদলাতে পারে, কেনার আগে যাচাই করুন।</p></div>")
     page=f"""<!doctype html><html lang="bn"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(i['name_bn'])} দাম আজ — বাজারদর</title>

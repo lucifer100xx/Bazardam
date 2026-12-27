@@ -781,3 +781,28 @@ nav.bottom a:focus-visible,nav.bottom button:focus-visible,button:focus-visible,
 .spark{vertical-align:middle}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media print{nav.bottom,.wk-controls,.noprint{display:none!important}body{padding-bottom:0}}
+
+/* ===== v4: shop compare on every product + PC sidebar sticky fix ===== */
+/* overflow-x:hidden on html/body makes body a scroll container and breaks
+   position:sticky; clip prevents horizontal scroll without that side effect */
+html,body{overflow-x:clip}
+.shopna{opacity:.55}
+.shopcompare .shoptable{width:100%}
+.shopcompare .shoptable td,.shopcompare .shoptable th{padding:10px 8px;vertical-align:top}
+.shopcompare tr.cheapest td{background:#eef6e4}
+.shopcompare tr.bazarrow td{background:#fdf3e3}
+.shopcompare tr.shopmissing td{color:var(--muted);background:rgba(0,0,0,.015)}
+.shopcompare .cheapbadge{display:inline-block;background:#2e7d32;color:#fff;border-radius:999px;
+ padding:1px 9px;font-size:12px;font-weight:800;margin-left:4px;white-space:nowrap}
+@media(min-width:1024px){
+ body{align-items:start}
+ .sidebar{position:sticky;top:0;align-self:start;height:100vh;height:100dvh;overflow-y:auto;scrollbar-width:thin}
+ .wrap{min-width:0}
+ .list .card,.esscard,.reportcard,.basketcard,.panel{transition:transform .18s ease,box-shadow .18s ease}
+ .list .card:hover,.esscard:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(60,40,10,.14)}
+ .sidenav button,.sidenav a{transition:background .15s ease,transform .15s ease}
+ .sidenav button:hover,.sidenav a:hover{transform:translateX(3px)}
+ .shopcompare .shoptable td.dp{font-size:17px;white-space:nowrap}
+ .itempanel{max-width:860px}
+}
+@media(prefers-reduced-motion:reduce){.list .card,.esscard,.sidenav button,.sidenav a{transition:none}}

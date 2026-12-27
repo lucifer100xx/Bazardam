@@ -61,9 +61,10 @@ function shopList(i){
  return list.slice().sort((a,b)=>(a.price_low+a.price_high)-(b.price_low+b.price_high))}
 function shopLine(i){
  const list=shopList(i);
- if(!list.length)return"";
- const su={"kg":"/কেজি","litre":"/লিটার","hali (4 pieces)":"/হালি","piece":"/পিস"}[list[0].unit||i.unit]||"";
- const parts=list.map((s,n)=>`${n===0&&list.length>1?"✅ ":""}${s.shop} <b>${rangeTxt(s)}</b>`).join(" • ");
+ const su={"kg":"/কেজি","litre":"/লিটার","hali (4 pieces)":"/হালি","piece":"/পিস"}[(list[0]&&list[0].unit)||i.unit]||"";
+ const ALL=["Shwapno","Agora","Meena Bazar","Daily Shopping","Unimart"];
+ const by={};list.forEach(s=>{if(!by[s.shop])by[s.shop]=s});
+ const parts=ALL.map(name=>by[name]?`${list.length>1&&list[0].shop===name?"✅ ":""}${name} <b>${rangeTxt(by[name])}</b>`:`<span class="shopna">${name} —</span>`).join(" • ");
  return`<div class="meta shop">🏪 ${parts}${su}</div>`}
 function hl(s){return q&&window.BDSearch?BDSearch.highlight(s,q):s}
 function cardHtml(i){
