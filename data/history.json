@@ -5085,5 +5085,906 @@
     340
    ]
   }
+ },
+ {
+  "date": "2026-12-27",
+  "items": {
+   "aromatic-polao-rice-loose": [
+    130,
+    220
+   ],
+   "aromatic-polao-rice-packaged": [
+    200,
+    230
+   ],
+   "fine-rice-nazirshail": [
+    80,
+    90
+   ],
+   "fine-rice-miniket": [
+    66,
+    80
+   ],
+   "medium-rice-paijam": [
+    52,
+    60
+   ],
+   "medium-rice-brri-dhan28": [
+    53,
+    60
+   ],
+   "coarse-rice-swarna-china-irri": [
+    48,
+    55
+   ],
+   "wheat-flour-atta-loose": [
+    48,
+    50
+   ],
+   "wheat-flour-atta-packaged": [
+    60,
+    70
+   ],
+   "maida-refined-flour-loose": [
+    65,
+    70
+   ],
+   "maida-refined-flour-packaged": [
+    85,
+    90
+   ],
+   "soybean-oil-loose": [
+    190,
+    196
+   ],
+   "soybean-oil-5-litre-bottle": [
+    1015,
+    1015
+   ],
+   "soybean-oil-2-litre-bottle": [
+    414,
+    414
+   ],
+   "soybean-oil-1-litre-bottle": [
+    207,
+    207
+   ],
+   "palm-oil-loose": [
+    158,
+    172
+   ],
+   "super-palm-oil-loose": [
+    170,
+    175
+   ],
+   "rice-bran-oil-5-litre-bottle": [
+    1035,
+    1200
+   ],
+   "red-lentils-bold-grain": [
+    90,
+    100
+   ],
+   "red-lentils-medium-grain": [
+    115,
+    120
+   ],
+   "red-lentils-small-grain": [
+    140,
+    160
+   ],
+   "mung-dal": [
+    130,
+    170
+   ],
+   "anchor-dal-split-yellow-peas": [
+    60,
+    75
+   ],
+   "chickpeas": [
+    110,
+    120
+   ],
+   "potato": [
+    25,
+    30
+   ],
+   "onion-local": [
+    40,
+    60
+   ],
+   "garlic-local": [
+    140,
+    160
+   ],
+   "garlic-imported": [
+    150,
+    190
+   ],
+   "dried-chilli-local": [
+    320,
+    380
+   ],
+   "dried-chilli-imported": [
+    380,
+    450
+   ],
+   "turmeric-local": [
+    320,
+    350
+   ],
+   "turmeric-imported": [
+    300,
+    350
+   ],
+   "ginger-local": [
+    140,
+    160
+   ],
+   "ginger-imported": [
+    120,
+    180
+   ],
+   "cumin": [
+    600,
+    800
+   ],
+   "cinnamon": [
+    500,
+    700
+   ],
+   "cloves": [
+    1700,
+    1800
+   ],
+   "green-cardamom-small": [
+    5000,
+    5600
+   ],
+   "coriander-seed": [
+    200,
+    250
+   ],
+   "bay-leaf": [
+    240,
+    260
+   ],
+   "rohu-rui-fish": [
+    300,
+    450
+   ],
+   "hilsa": [
+    1000,
+    2400
+   ],
+   "beef": [
+    780,
+    850
+   ],
+   "mutton-goat-meat": [
+    1200,
+    1300
+   ],
+   "broiler-chicken": [
+    170,
+    190
+   ],
+   "deshi-native-chicken": [
+    600,
+    700
+   ],
+   "sugar": [
+    105,
+    110
+   ],
+   "dates-ordinary-grade": [
+    320,
+    600
+   ],
+   "iodised-salt-packaged": [
+    40,
+    42
+   ],
+   "lemon": [
+    20,
+    30
+   ],
+   "green-chilli": [
+    100,
+    140
+   ],
+   "brinjal-aubergine": [
+    100,
+    140
+   ],
+   "cucumber": [
+    60,
+    90
+   ],
+   "farm-eggs": [
+    42,
+    48
+   ],
+   "split-chickpea-buter-dal": [
+    95,
+    100
+   ],
+   "khesari-dal": [
+    81,
+    94
+   ],
+   "pangas-fish": [
+    180,
+    250
+   ],
+   "tilapia-fish": [
+    190,
+    250
+   ],
+   "tomato": [
+    83,
+    105
+   ],
+   "pointed-gourd-potol": [
+    85,
+    95
+   ],
+   "bottle-gourd-lau": [
+    80,
+    100
+   ],
+   "green-papaya": [
+    29,
+    38
+   ],
+   "carrot": [
+    58,
+    71
+   ],
+   "bitter-gourd-korola": [
+    93,
+    117
+   ],
+   "ridge-gourd-jhinga": [
+    65,
+    70
+   ],
+   "radish-mula": [
+    52,
+    60
+   ],
+   "hyacinth-bean-shim": [
+    67,
+    110
+   ],
+   "yardlong-bean-borboti": [
+    110,
+    120
+   ],
+   "cabbage": [
+    50,
+    60
+   ],
+   "liquid-milk": [
+    100,
+    100
+   ],
+   "milk-powder": [
+    710,
+    710
+   ],
+   "tok-doi": [
+    260,
+    260
+   ],
+   "misti-doi": [
+    300,
+    300
+   ],
+   "banana-sagor": [
+    24,
+    24
+   ],
+   "apple": [
+    385,
+    385
+   ],
+   "malta-orange": [
+    289,
+    289
+   ],
+   "guava": [
+    105,
+    105
+   ],
+   "ripe-papaya": [
+    126,
+    126
+   ],
+   "pineapple": [
+    65,
+    65
+   ],
+   "pomegranate": [
+    460,
+    460
+   ],
+   "grapes": [
+    520,
+    520
+   ],
+   "katla-fish": [
+    350,
+    350
+   ],
+   "shing-fish": [
+    520,
+    520
+   ],
+   "koi-fish": [
+    360,
+    360
+   ],
+   "pabda-fish": [
+    390,
+    390
+   ],
+   "bagda-golda-prawn": [
+    890,
+    890
+   ],
+   "rupchanda-fish": [
+    1550,
+    1550
+   ],
+   "small-fish-mola-kachki": [
+    430,
+    430
+   ],
+   "sonali-chicken": [
+    665,
+    665
+   ],
+   "cauliflower": [
+    70,
+    70
+   ],
+   "sweet-pumpkin": [
+    58,
+    58
+   ],
+   "snake-gourd-chichinga": [
+    110,
+    110
+   ],
+   "sponge-gourd-dhundol": [
+    120,
+    120
+   ],
+   "mustard-oil": [
+    280,
+    280
+   ],
+   "chira-flattened-rice": [
+    150,
+    150
+   ],
+   "muri-puffed-rice": [
+    130,
+    130
+   ],
+   "tea-leaves": [
+    500,
+    500
+   ],
+   "basmati-rice": [
+    300,
+    300
+   ],
+   "red-brown-rice": [
+    140,
+    140
+   ],
+   "whole-wheat-lal-atta": [
+    68,
+    68
+   ],
+   "semolina-suji": [
+    80,
+    80
+   ],
+   "vermicelli-semai": [
+    175,
+    175
+   ],
+   "oats": [
+    722,
+    722
+   ],
+   "corn-flakes": [
+    800,
+    800
+   ],
+   "noodles-egg-stick": [
+    139,
+    139
+   ],
+   "pasta": [
+    225,
+    225
+   ],
+   "rice-flour": [
+    110,
+    110
+   ],
+   "corn-flour": [
+    400,
+    400
+   ],
+   "kabuli-chickpeas": [
+    480,
+    480
+   ],
+   "kidney-beans-rajma": [
+    300,
+    300
+   ],
+   "dried-peas-dabli": [
+    100,
+    100
+   ],
+   "tofu": [
+    825,
+    825
+   ],
+   "chilli-powder": [
+    625,
+    625
+   ],
+   "cumin-powder": [
+    1100,
+    1100
+   ],
+   "coriander-powder": [
+    400,
+    400
+   ],
+   "garam-masala-powder": [
+    1660,
+    1660
+   ],
+   "sunflower-oil": [
+    420,
+    420
+   ],
+   "olive-oil": [
+    1367,
+    1367
+   ],
+   "ghee": [
+    1600,
+    1600
+   ],
+   "butter": [
+    1400,
+    1400
+   ],
+   "black-pepper": [
+    2000,
+    2000
+   ],
+   "mustard-seed": [
+    330,
+    330
+   ],
+   "poppy-seed-posto": [
+    3350,
+    3350
+   ],
+   "biryani-masala": [
+    1500,
+    1500
+   ],
+   "kebab-bbq-masala": [
+    2000,
+    2000
+   ],
+   "tamarind": [
+    340,
+    340
+   ],
+   "oregano-mixed-herbs": [
+    5455,
+    5455
+   ],
+   "chilli-flakes": [
+    1750,
+    1750
+   ],
+   "soy-sauce": [
+    290,
+    290
+   ],
+   "oyster-sauce": [
+    790,
+    790
+   ],
+   "fish-sauce": [
+    1700,
+    1700
+   ],
+   "tomato-ketchup": [
+    260,
+    260
+   ],
+   "chilli-sauce": [
+    290,
+    290
+   ],
+   "mayonnaise": [
+    550,
+    550
+   ],
+   "vinegar": [
+    85,
+    85
+   ],
+   "kasundi-mustard-sauce": [
+    217,
+    217
+   ],
+   "coconut-milk": [
+    738,
+    738
+   ],
+   "yeast": [
+    1320,
+    1320
+   ],
+   "baking-powder": [
+    491,
+    491
+   ],
+   "honey": [
+    654,
+    654
+   ],
+   "peanut-butter": [
+    1342,
+    1342
+   ],
+   "canned-tuna": [
+    1486,
+    1486
+   ],
+   "chicken-sausage": [
+    740,
+    740
+   ],
+   "burger-bun": [
+    22,
+    22
+   ],
+   "cocoa-powder": [
+    2300,
+    2300
+   ],
+   "coffee": [
+    1071,
+    1071
+   ],
+   "green-tea": [
+    1040,
+    1040
+   ],
+   "toast-biscuit": [
+    171,
+    171
+   ],
+   "paneer-ponir": [
+    840,
+    840
+   ],
+   "mozzarella-cheese": [
+    960,
+    960
+   ],
+   "cheese-slices": [
+    1320,
+    1320
+   ],
+   "cooking-cream": [
+    990,
+    990
+   ],
+   "condensed-milk": [
+    262,
+    262
+   ],
+   "chicken-breast-boneless": [
+    489,
+    489
+   ],
+   "chicken-keema": [
+    529,
+    529
+   ],
+   "chicken-liver-gizzard": [
+    290,
+    290
+   ],
+   "duck-meat": [
+    499,
+    499
+   ],
+   "boneless-beef": [
+    1245,
+    1245
+   ],
+   "beef-keema": [
+    1269,
+    1269
+   ],
+   "beef-tripe-vuri": [
+    530,
+    530
+   ],
+   "mrigel-fish": [
+    839,
+    839
+   ],
+   "boal-fish": [
+    680,
+    680
+   ],
+   "ayre-fish": [
+    1050,
+    1050
+   ],
+   "koral-sea-bass": [
+    839,
+    839
+   ],
+   "fresh-loitta-bombay-duck": [
+    360,
+    360
+   ],
+   "shol-snakehead": [
+    324,
+    324
+   ],
+   "taki-fish": [
+    370,
+    370
+   ],
+   "bata-fish": [
+    520,
+    520
+   ],
+   "ash-gourd-chal-kumra": [
+    64,
+    64
+   ],
+   "taro-kochu-mukhi": [
+    120,
+    120
+   ],
+   "taro-stolon-kochur-loti": [
+    120,
+    120
+   ],
+   "turnip-shalgom": [
+    70,
+    70
+   ],
+   "green-banana-kacha-kola": [
+    12,
+    12
+   ],
+   "green-peas": [
+    299,
+    299
+   ],
+   "mushroom": [
+    306,
+    306
+   ],
+   "capsicum": [
+    140,
+    140
+   ],
+   "coriander-leaves": [
+    88,
+    88
+   ],
+   "mint-leaves": [
+    160,
+    160
+   ],
+   "lettuce": [
+    300,
+    300
+   ],
+   "sweet-corn": [
+    294,
+    294
+   ],
+   "baby-corn": [
+    282,
+    282
+   ],
+   "sweet-potato": [
+    140,
+    140
+   ],
+   "dragon-fruit": [
+    230,
+    230
+   ],
+   "coconut": [
+    155,
+    155
+   ],
+   "peanuts": [
+    550,
+    550
+   ],
+   "almonds": [
+    2100,
+    2100
+   ],
+   "cashew-nuts": [
+    2640,
+    2640
+   ],
+   "walnuts": [
+    3000,
+    3000
+   ],
+   "pistachio": [
+    6188,
+    6188
+   ],
+   "raisins": [
+    1300,
+    1300
+   ],
+   "chia-seeds": [
+    1000,
+    1000
+   ],
+   "sesame-seeds": [
+    650,
+    650
+   ],
+   "pumpkin-seeds": [
+    1370,
+    1370
+   ],
+   "lux-soap-150g": [
+    70,
+    70
+   ],
+   "pepsodent-toothpaste-200g": [
+    170,
+    170
+   ],
+   "colgate-toothpaste-100g": [
+    125,
+    125
+   ],
+   "sunsilk-shampoo-375ml": [
+    420,
+    420
+   ],
+   "sunsilk-shampoo-650ml": [
+    700,
+    700
+   ],
+   "himalaya-shampoo-375ml": [
+    240,
+    240
+   ],
+   "surf-excel-detergent-1kg": [
+    199,
+    199
+   ],
+   "rin-detergent-1kg": [
+    200,
+    200
+   ],
+   "wheel-detergent-2kg": [
+    280,
+    280
+   ],
+   "bashundhara-detergent-1kg": [
+    120,
+    120
+   ],
+   "jet-detergent-1kg": [
+    340,
+    340
+   ],
+   "vim-dishwash-bar-275g": [
+    40,
+    40
+   ],
+   "lifebuoy-handwash-1l": [
+    450,
+    450
+   ],
+   "domex-toilet-cleaner-750ml": [
+    142,
+    142
+   ],
+   "sensodyne-toothpaste-80g": [
+    370,
+    370
+   ],
+   "parachute-shampoo-160ml": [
+    171,
+    171
+   ],
+   "wheel-laundry-soap-125g": [
+    35,
+    35
+   ],
+   "vim-dishwash-liquid-950ml": [
+    216,
+    216
+   ],
+   "acnol-handwash-170ml": [
+    75,
+    75
+   ],
+   "savlon-handwash-1l": [
+    400,
+    400
+   ],
+   "tylox-floor-cleaner-1l": [
+    270,
+    270
+   ],
+   "bashundhara-facial-tissue-120pcs": [
+    85,
+    85
+   ],
+   "bashundhara-toilet-tissue": [
+    28,
+    28
+   ],
+   "paragon-ghee-toast-biscuit-200g": [
+    90,
+    90
+   ],
+   "olympic-hello-cookies-165g": [
+    50,
+    50
+   ],
+   "maggi-noodles-8pack": [
+    190,
+    190
+   ],
+   "pran-mr-noodles-744g": [
+    265,
+    265
+   ],
+   "coca-cola-pet-1l": [
+    90,
+    90
+   ],
+   "frutika-grape-drink-250ml": [
+    30,
+    30
+   ],
+   "golden-harvest-chicken-nuggets-300g": [
+    255,
+    255
+   ],
+   "paragon-paratha-family-pack-1300g": [
+    340,
+    340
+   ]
+  }
  }
 ]
