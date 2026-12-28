@@ -44,15 +44,15 @@
 </section>
 <div class="divrow"><span class="divlabel">📍 বিভাগ:</span><div class="divchips" id="divChips"></div></div>
 <p class="divnote" id="divNote"></p>
-<div class="statcards homeextra" id="statCards" aria-label="আজকের বাজার সারাংশ"></div>
+<p class="note homeextra" id="priceScope"></p><div class="statcards homeextra" id="statCards" aria-label="আজকের বাজার সারাংশ"></div>
 <div class="market-overview homeextra"><div class="essential-block"><div class="sec essec homeextra"><h2>নিত্যপ্রয়োজনীয় পণ্যের আজকের দর</h2><a href="#" id="seeAll">সব পণ্য দেখুন →</a></div>
 <div class="essential homeextra" id="essentialGrid"></div></div>
 <div class="reportrow homeextra">
-<section class="reportcard"><div class="reporthead"><h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-8"/></svg> বাজার প্রতিবেদন</h2><a class="rangepill" href="/weekly/">সাপ্তাহিক রিপোর্ট →</a></div><p class="sub" id="chartSub">নিত্যপণ্যের গড় দাম (টাকা)</p><div id="priceChart"></div></section>
+<section class="reportcard"><div class="reporthead"><h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-8"/></svg> বাজার প্রতিবেদন</h2><a class="rangepill" href="/weekly/">সাপ্তাহিক রিপোর্ট →</a></div><p class="sub" id="chartSub">ঢাকা • নির্দিষ্ট চাল-ডালের ঝুড়ি</p><div id="priceChart"></div></section>
 <section class="basketcard"><h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h14l-1.6 9h-10.8Z"/><path d="M8.5 10 12 4l3.5 6M9 14v3M12 14v3M15 14v3"/></svg> আমার বাজার ঝুড়ি</h2><p class="sub">সর্বশেষ পাওয়া দর অনুযায়ী আনুমানিক খরচ</p><div class="basketbody"><img src="/assets/art/basket.webp" width="520" height="520" alt="সবজি ভরা বাঁশের ঝুড়ির হাতে আঁকা ছবি" loading="lazy"><div class="basketsum" id="basketSummary"></div></div><button type="button" class="primary basketedit" data-goto="bazarlist">✎ ঝুড়ি সম্পাদনা</button></section>
 </div></div>
 <div class="datecard homeextra"><div class="cal">❀</div><div><b id="todayLine">আজকের বাজার দর</b><div id="updateLine"></div></div></div>
-<section class="banner homeextra"><h2>📈 আজকের বাজার</h2><p id="summaryLine"></p><a href="#list" onclick="document.getElementById('list').scrollIntoView();return false">বিস্তারিত দেখুন ›</a></section>
+<section class="banner homeextra"><h2>📈 সর্বশেষ বাজার</h2><p id="summaryLine"></p><a href="#list" onclick="document.getElementById('list').scrollIntoView();return false">বিস্তারিত দেখুন ›</a></section>
 <div id="homeAlerts" class="homeextra"></div>
 <section class="weeklycard homeextra"><h2>📊 সাপ্তাহিক বাজার রিপোর্ট</h2><p id="weeklyTeaser">সপ্তাহে কোন পণ্যের দাম বাড়লো, কোনটার কমলো — এক নজরে দেখুন।</p><a class="go" href="/weekly/">রিপোর্ট দেখুন ›</a> &nbsp;<a class="go" href="/ajker-bazar-dam/">আজকের বাজার দাম ›</a></section>
 <section class="toolstrip homeextra" aria-label="বাজার টুলস">
@@ -60,7 +60,7 @@
 <button type="button" class="toolcard" data-goto="compare"><span class="tool-art"><img src="/assets/art/tool-compare.svg" width="48" height="48" alt="" loading="lazy"></span><b>বাজার vs সুপারশপ</b><small>কোথায় কিনলে সাশ্রয়</small></button>
 <button type="button" class="toolcard" data-goto="budget"><span class="tool-art"><img src="/assets/art/tool-budget.svg" width="48" height="48" alt="" loading="lazy"></span><b>মাসিক বাজেট</b><small>পরিবারের মাসিক খরচ</small></button>
 <button type="button" class="toolcard" data-goto="recipe"><span class="tool-art"><img src="/assets/art/tool-recipe.svg" width="48" height="48" alt="" loading="lazy"></span><b>রেসিপি খরচ</b><small>বিরিয়ানি, খিচুড়ি কত পড়বে</small></button>
-<button type="button" class="toolcard" data-goto="offers"><span class="tool-art"><img src="/assets/art/tool-offers.svg" width="48" height="48" alt="" loading="lazy"></span><b>আজকের অফার</b><small>সুপারশপে ছাড়ের দাম</small></button>
+<button type="button" class="toolcard" data-goto="offers"><span class="tool-art"><img src="/assets/art/tool-offers.svg" width="48" height="48" alt="" loading="lazy"></span><b>সর্বশেষ তালিকাভুক্ত অফার</b><small>সুপারশপে ছাড়ের দাম</small></button>
 <button type="button" class="toolcard" data-sharecard><span class="tool-art"><img src="/assets/art/tool-share.svg" width="48" height="48" alt="" loading="lazy"></span><b>শেয়ার কার্ড</b><small>আজকের দামের ছবি বানান</small></button>
 </section>
 <div id="shareCardBox" class="homeextra" hidden></div>
@@ -138,7 +138,7 @@
 <button type="button" class="profilelink" data-goto="compare"><span>🏪 বাজার vs সুপারশপ তুলনা</span><span class="go">দেখুন ›</span></button>
 <button type="button" class="profilelink" data-goto="budget"><span>🧮 মাসিক পারিবারিক বাজেট</span><span class="go">দেখুন ›</span></button>
 <button type="button" class="profilelink" data-goto="recipe"><span>🍗 রেসিপি খরচ ক্যালকুলেটর</span><span class="go">দেখুন ›</span></button>
-<button type="button" class="profilelink" data-goto="offers"><span>🏷️ আজকের অফার (সুপারশপ)</span><span class="go">দেখুন ›</span></button>
+<button type="button" class="profilelink" data-goto="offers"><span>🏷️ সর্বশেষ তালিকাভুক্ত অফার (সুপারশপ)</span><span class="go">দেখুন ›</span></button>
 <p>দাম জানালে পয়েন্ট জমবে। সাইট প্রতিষ্ঠিত হলে পয়েন্টের হিসাব থেকে পুরস্কার/পেমেন্টের ব্যবস্থা করা যাবে — হিসাব এখন থেকেই সংরক্ষিত হচ্ছে।</p></div>
 <div class="panel"><h3>কীভাবে দর আসে?</h3><p>প্রতিদিন TCB-এর ঢাকা খুচরা দর তালিকা ও DAM-এর বাজার দর থেকে আপডেট হয়। যেসব পণ্যের ঢাকার বাজার দর সরকারি তালিকায় নেই (দুধ, ফল, কিছু মাছ), সেগুলোর মূল দর ঢাকার সুপারশপের (Chaldal/Agora/Shwapno/Meena Bazar/Unimart/Daily Shopping) অনলাইন দর — কার্ডে 🏪 সুপারশপ দর লিখে আলাদা চিহ্নিত। প্রতি পণ্যের কার্ডে Chaldal, Agora, Shwapno, Meena Bazarসহ যেসব দোকানের দর পাওয়া গেছে সব একসাথে দেখানো হয় (✅ = সবচেয়ে কম), যাতে বুঝতে পারেন কোথায় গেলে কততে কিনতে পারবেন। বিভাগীয় দর DAM-এর জেলা বাজার দর (কৃষি মন্ত্রণালয়ের API) থেকে আসে। দাম আনুমানিক — বাজার/আউটলেটভেদে ভিন্ন হতে পারে।</p></div>
 </main>
@@ -176,7 +176,7 @@
 </main>
 
 <main id="view-offers" class="view">
-<div class="sec"><h2>🏷️ আজকের অফার</h2></div>
+<div class="sec"><h2>🏷️ সর্বশেষ তালিকাভুক্ত অফার</h2></div>
 <p class="sub">সুপারশপের (Chaldal/Agora/Shwapno/Meena Bazar/Unimart/Daily Shopping) তালিকায় নিয়মিত দাম ও অফার দাম দুটোই থাকা পণ্যের ছাড়। অফার দাম বাজারের দর নয়।</p>
 <div id="offersBox"></div>
 </main>
@@ -190,5 +190,5 @@
 <button data-view="watch"><span class="navicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.6-9-9C1.6 7.6 4 4.5 7.3 4.5c2 0 3.7 1.1 4.7 2.7 1-1.6 2.7-2.7 4.7-2.7C20 4.5 22.4 7.6 21 11c-2 4.4-9 9-9 9Z"/></svg><i class="navbadge" id="navBadge" hidden></i></span>পছন্দ</button>
 <button data-view="profile"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></span>আরও</button>
 </nav>
-<script src="/js/config.js"></script><script src="/js/data.js"></script><script src="/js/data2.js"></script><script src="/js/data3.js"></script><script src="/js/data4.js"></script><script src="/js/search.js"></script><script src="/js/watch.js"></script><script src="/js/list.js"></script><script src="/js/tools.js"></script><script src="/js/account.js"></script><script src="/js/voice.js"></script><script src="/js/app.js"></script>
+<script src="/js/config.js"></script><script src="/js/data.js"></script><script src="/js/data2.js"></script><script src="/js/data3.js"></script><script src="/js/data4.js"></script><script src="/js/search.js"></script><script src="/js/watch.js"></script><script src="/js/list.js"></script><script src="/js/analytics.js"></script><script src="/js/tools.js"></script><script src="/js/account.js"></script><script src="/js/voice.js"></script><script src="/js/app.js"></script>
 </body></html>

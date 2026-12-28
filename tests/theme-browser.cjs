@@ -34,7 +34,7 @@ for(const theme of ['village','intelligence']){
 }
 await p.reload();await p.locator('.esscard').first().waitFor();assert.equal(await p.locator('html').getAttribute('data-theme'),'intelligence');
 await p.evaluate(async()=>{await navigator.serviceWorker.ready;if(!navigator.serviceWorker.controller)await new Promise(r=>navigator.serviceWorker.addEventListener('controllerchange',r,{once:true}))});
-const cached=await p.evaluate(async()=>{const c=await caches.open('bazardam-art-themes-v1');return Promise.all(['/assets/art/hero-village-haat.webp','/assets/art/hero-market-intelligence.webp','/weekly/'].map(async path=>Boolean(await c.match(path))))});assert(cached.every(Boolean));
+const cached=await p.evaluate(async()=>{const c=await caches.open('bazardam-analytics-v6');return Promise.all(['/assets/art/hero-village-haat.webp','/assets/art/hero-market-intelligence.webp','/weekly/'].map(async path=>Boolean(await c.match(path))))});assert(cached.every(Boolean));
 await ctx.setOffline(true);await p.reload({waitUntil:'domcontentloaded'});await p.locator('.esscard').first().waitFor();await p.locator('#themeSelect').selectOption('village');await p.waitForFunction(()=>document.querySelector('.heroimg-art').complete&&document.querySelector('.heroimg-art').naturalWidth>0);assert.equal(await p.locator('html').getAttribute('data-theme'),'village');await ctx.setOffline(false);
 assert.deepEqual(errors,[]);assert.deepEqual(broken,[]);
 console.log('Both themes: home and 3 detail/report routes, 320/390/768/1024/1440 responsiveness, actual unchanged price/summary, search, persistence, real offline artwork and cached page passed.');

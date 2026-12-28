@@ -133,6 +133,7 @@ async function checkAdmin(){
 
 /* ---- auth actions ---- */
 async function signUp(em,pw){
+  if(typeof pw!=="string"||pw.length<8)throw new Error("পাসওয়ার্ড কমপক্ষে ৮ অক্ষরের হতে হবে।");
   const b=await authFetch("signup",{method:"POST",
     body:JSON.stringify({email:em,password:pw})});
   if(b&&b.access_token){adoptSession(b);await afterLogin();return {session:true}}
@@ -154,6 +155,7 @@ async function recover(em){
     encodeURIComponent(location.origin+"/#profile"),
     {method:"POST",body:JSON.stringify({email:em})})}
 async function setPassword(pw){
+  if(typeof pw!=="string"||pw.length<8)throw new Error("পাসওয়ার্ড কমপক্ষে ৮ অক্ষরের হতে হবে।");
   const c=cfg();
   const r=await fetch(c.url+"/auth/v1/user",{method:"PUT",
     headers:{apikey:c.publishableKey,Authorization:"Bearer "+session.access_token,
@@ -177,6 +179,8 @@ function consumeHashTokens(){
     user:{id:"",email:""}});
   recoveryPending=p.get("type")==="recovery";
   history.replaceState(null,"",location.pathname+"#profile");
+  // replaceState does not fire hashchange; open the reset form explicitly.
+  if(typeof window.show==="function")window.show("profile");
   /* fill user id/email, then sync */
   const c=cfg();
   fetch(c.url+"/auth/v1/user",{headers:{apikey:c.publishableKey,
@@ -191,7 +195,7 @@ function authErrorBn(msg){
   const m=String(msg||"");
   if(/invalid login credentials/i.test(m))return "ইমেইল বা পাসওয়ার্ড মেলেনি। আবার চেষ্টা করুন।";
   if(/already registered|already exists/i.test(m))return "এই ইমেইলে আগেই অ্যাকাউন্ট আছে — লগইন করুন।";
-  if(/password/i.test(m)&&/6|short|least/i.test(m))return "পাসওয়ার্ড কমপক্ষে ৬ অক্ষরের হতে হবে।";
+  if(/password/i.test(m)&&/6|8|short|least/i.test(m))return "পাসওয়ার্ড কমপক্ষে ৮ অক্ষরের হতে হবে।";
   if(/valid email|invalid.*email/i.test(m))return "সঠিক ইমেইল ঠিকানা দিন।";
   if(/rate limit|too many/i.test(m))return "অনেকবার চেষ্টা হয়েছে — কিছুক্ষণ পরে আবার চেষ্টা করুন।";
   return "কাজটা হয়নি ("+esc(m)+")। আবার চেষ্টা করুন।"}
@@ -204,7 +208,7 @@ function renderAccount(){
      <p class="sub">ওয়াচলিস্ট (${BN(st.watchlist.length)}টি), বাজার লিস্ট (${BN(st.bazar_list.length)}টি) আর পয়েন্ট (${BN(st.points)}) এই অ্যাকাউন্টে সিঙ্ক হয় — অন্য ফোন/ব্রাউজারে একই ইমেইলে লগইন করলেই পেয়ে যাবেন। লগআউট করলেও এই ফোনের ডেটা মুছবে না।</p>
      <div id="accountMsg"></div>
      ${recoveryPending?`<form id="newPwForm" class="authform">
-       <label>নতুন পাসওয়ার্ড<input id="newPw" type="password" required minlength="6" autocomplete="new-password"></label>
+       <label>নতুন পাসওয়ার্ড<input id="newPw" type="password" required minlength="8" autocomplete="new-password"></label>
        <button class="primary" type="submit">পাসওয়ার্ড বসান</button></form>`:""}
      <div class="listactions">
        <button class="primary" type="button" id="syncNowBtn">↻ এখনই সিঙ্ক করুন</button>
@@ -236,7 +240,7 @@ function renderAccount(){
    <p class="sub">অ্যাকাউন্ট খুললে ওয়াচলিস্ট, বাজার লিস্ট আর পয়েন্ট অন্য ফোন/ব্রাউজারেও সিঙ্ক হবে। অ্যাকাউন্ট ছাড়াও সব চলবে — তখন ডেটা শুধু এই ফোনেই থাকে। প্রথম লগইনে এই ফোনের ডেটা আর অ্যাকাউন্টের ডেটা মিলিয়ে নেওয়া হয় (কিছু হারায় না, দ্বিগুণও হয় না)।</p>
    <form id="authForm" class="authform">
     <label>ইমেইল<input id="authEmail" type="email" required autocomplete="email" placeholder="you@example.com"></label>
-    <label>পাসওয়ার্ড<input id="authPw" type="password" required minlength="6" autocomplete="current-password" placeholder="কমপক্ষে ৬ অক্ষর"></label>
+    <label>পাসওয়ার্ড<input id="authPw" type="password" required autocomplete="current-password" placeholder="নতুন অ্যাকাউন্ট: কমপক্ষে ৮ অক্ষর"></label>
     <div id="accountMsg"></div>
     <div class="listactions">
       <button class="primary" type="submit" id="signInBtn">লগইন করুন</button>
@@ -254,7 +258,7 @@ function renderAccount(){
     catch(err){msg(authErrorBn(err.message))}};
   document.getElementById("signUpBtn").onclick=async()=>{
     const{em,pw}=creds();
-    if(!em||pw.length<6){msg("ইমেইল দিন আর কমপক্ষে ৬ অক্ষরের পাসওয়ার্ড দিন।");return}
+    if(!em||pw.length<8){msg("ইমেইল দিন আর কমপক্ষে ৮ অক্ষরের পাসওয়ার্ড দিন।");return}
     msg("অ্যাকাউন্ট খোলা হচ্ছে...");
     try{const r=await signUp(em,pw);
       if(r.needsConfirm)msg("অ্যাকাউন্ট খুলেছে — ইমেইলে পাঠানো লিংকে ক্লিক করে নিশ্চিত করুন, তারপর লগইন করুন।");

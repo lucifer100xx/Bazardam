@@ -67,7 +67,7 @@ function computeAlerts(items,history,dataDate,watchlist){
   return{prev,alerts}}
 function alertText(a){
   const arrow=a.dir==="down"?"▼":"▲";
-  return `${a.dir==="down"?"সুখবর, দাম কমেছে":"সতর্ক, দাম বেড়েছে"}: ${a.name_bn} ${rangeTxt(a.oldLow,a.oldHigh)} → ${rangeTxt(a.newLow,a.newHigh)} (${arrow} ${BN(Math.abs(a.pct))}%)`}
+  return `${a.dir==="down"?"তালিকাভুক্ত মাঝদর কমেছে":"তালিকাভুক্ত মাঝদর বেড়েছে"}: ${a.name_bn} ${rangeTxt(a.oldLow,a.oldHigh)} → ${rangeTxt(a.newLow,a.newHigh)} (${arrow} ${BN(Math.abs(a.pct))}%)`}
 /* Paint every [data-watch] toggle on the page to match stored state. */
 function paint(){
   document.querySelectorAll("[data-watch]").forEach(btn=>{
@@ -90,10 +90,10 @@ function paintItemAlert(){
   if(!a){el.hidden=true;return}
   el.hidden=false;
   el.className="alertbanner "+a.dir;
-  el.innerHTML=`<b>${a.dir==="down"?"🎉 সুখবর — দাম কমেছে!":"⚠️ সতর্ক — দাম বেড়েছে"}</b><br>`+
+  el.innerHTML=`<b>${a.dir==="down"?"তালিকাভুক্ত মাঝদর কমেছে":"তালিকাভুক্ত মাঝদর বেড়েছে"}</b><br>`+
     `${a.name_bn}: ${rangeTxt(a.oldLow,a.oldHigh)} → <b>${rangeTxt(a.newLow,a.newHigh)}</b> `+
     `(${a.dir==="down"?"▼":"▲"} ${BN(Math.abs(a.pct))}%)<br>`+
-    `<small>ঢাকার দর • আগের দর ${BN(a.prevDate)} • আনুমানিক</small>`}
+    `<small>ঢাকার দর • আগের দর ${BN(a.prevDate)} • গ্রেড/উৎস সমমান নিশ্চিত নয়</small>`}
 document.addEventListener("click",e=>{
   const btn=e.target.closest("[data-watch]");if(!btn)return;
   e.preventDefault();e.stopPropagation();
@@ -103,4 +103,10 @@ document.addEventListener("click",e=>{
 window.BDWatch={list,has,toggle,paint,prevSnapshot,alertFor,computeAlerts,alertText,rangeTxt,BN};
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",paint);
 else paint();
+})();
+
+/* Existing generated item pages: avoid implying same grade/pack availability. */
+(function(){let box=document.querySelector(".shopcompare");if(!box)return;
+ box.querySelectorAll(".cheapbadge").forEach(n=>n.remove());box.querySelectorAll(".cheapest").forEach(n=>n.classList.remove("cheapest"));
+ const p=document.createElement("p");p.className="note";p.textContent="তালিকাভুক্ত দর মাত্র; সমমানের গ্রেড, আকার, প্যাক ও তারিখ মিলিয়ে কিনুন। নিশ্চিত সবচেয়ে সস্তা দাবি নয়।";box.insertBefore(p,box.firstElementChild?.nextSibling||null);
 })();

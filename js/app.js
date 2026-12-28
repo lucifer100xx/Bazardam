@@ -21,6 +21,8 @@ function renderDivChips(){const el=document.getElementById("divChips");if(!el)re
  el.querySelectorAll(".divchip").forEach(b=>b.onclick=()=>setDivision(b.dataset.div));
  const loc=document.getElementById("locBtn");if(loc){const sp=loc.querySelector("span");if(sp)sp.textContent=curDiv().name_bn}}
 function renderDivInfo(){const d=curDiv(),note=document.getElementById("divNote"),sub=document.getElementById("listSub");
+ const sc=BDAnalytics.scope(items),scope=document.getElementById("priceScope");
+ if(scope)scope.textContent=(division==="dhaka"?"ঢাকা":d.name_bn+" বিভাগ: "+BN(Object.keys(d.items||{}).length)+"টি স্থানীয় দর। নিচের সারাংশ ও ঝুড়ির ইতিহাস শুধু ঢাকার; বিভাগীয় ইতিহাস নেই।")+" • মোট "+BN(sc.count)+"টি পণ্য: "+BN(sc.market)+"টি বাজার দর ও "+BN(sc.shop)+"টি সুপারশপ দর • "+bnDate(D.data_date);
  if(division==="dhaka"){note.textContent="";sub.textContent="ঢাকা মহানগর বাজার • সর্বশেষ আপডেট • আনুমানিক — বাজারে ভিন্ন হতে পারে";
   document.getElementById("sourceLine").textContent=`সূত্র: TCB, DAM ও সুপারশপ (Chaldal/Agora/Shwapno/Meena/Unimart/Daily Shopping) • ডেটা তারিখ: ${D.data_date} • আনুমানিক — বাজারে ভিন্ন হতে পারে`;return}
  const n=Object.keys(d.items||{}).length;
@@ -29,8 +31,8 @@ function renderDivInfo(){const d=curDiv(),note=document.getElementById("divNote"
  sub.textContent=`${d.name_bn} বিভাগের বাজার • আনুমানিক — বাজারে ভিন্ন হতে পারে`;
  document.getElementById("sourceLine").textContent=`সূত্র: ${d.source} • ডেটা তারিখ: ${d.data_date||"পাওয়া যায়নি"} • আনুমানিক — বাজারে ভিন্ন হতে পারে`}
 function badge(i){const c=i.change_percent;if(c==null)return"";
- if(c>0)return`<span class="badge up">▲ +${BN(c)}%</span>`;
- if(c<0)return`<span class="badge down">▼ ${BN(c)}%</span>`;
+ if(c>0)return`<span class="badge up" title="তালিকাভুক্ত মাঝদরের পরিবর্তন">▲ +${BN(c)}%</span>`;
+ if(c<0)return`<span class="badge down" title="তালিকাভুক্ত মাঝদরের পরিবর্তন">▼ ${BN(c)}%</span>`;
  return`<span class="badge flat">— অপরিবর্তিত</span>`}
 function priceTxt(i){return i.price_low===i.price_high?`৳${BN(i.price_low)}`:`৳${BN(i.price_low)} - ${BN(i.price_high)}`}
 function rangeTxt(p){return p.price_low===p.price_high?`৳${BN(p.price_low)}`:`৳${BN(p.price_low)} - ${BN(p.price_high)}`}
@@ -64,8 +66,8 @@ function shopLine(i){
  const su={"kg":"/কেজি","litre":"/লিটার","hali (4 pieces)":"/হালি","piece":"/পিস"}[(list[0]&&list[0].unit)||i.unit]||"";
  const ALL=["Shwapno","Agora","Meena Bazar","Daily Shopping","Unimart"];
  const by={};list.forEach(s=>{if(!by[s.shop])by[s.shop]=s});
- const parts=ALL.map(name=>by[name]?`${list.length>1&&list[0].shop===name?"✅ ":""}${name} <b>${rangeTxt(by[name])}</b>`:`<span class="shopna">${name} —</span>`).join(" • ");
- return`<div class="meta shop">🏪 ${parts}${su}</div>`}
+ const parts=ALL.map(name=>by[name]?`${name} <b>${rangeTxt(by[name])}</b> (${unitBn(by[name].unit||i.unit)})`:`<span class="shopna">${name} —</span>`).join(" • ");
+ return`<div class="meta shop">🏪 ${parts}<br>তালিকাভুক্ত দর; গ্রেড/প্যাক এক কিনা নিশ্চিত নয়</div>`}
 function hl(s){return q&&window.BDSearch?BDSearch.highlight(s,q):s}
 function cardHtml(i){
  const dp=divPrice(i),d=curDiv();
@@ -288,7 +290,7 @@ const up=items.filter(i=>i.change_percent>0).length,down=items.filter(i=>i.chang
  flat=items.filter(i=>i.change_percent===0).length,
  nocmp=items.filter(i=>i.change_percent==null).length;
 document.getElementById("summaryLine").textContent=
- `মোট ${BN(items.length)}টি পণ্য • দাম কমেছে ${BN(down)}টি, বেড়েছে ${BN(up)}টি, অপরিবর্তিত ${BN(flat)}টি`+
+ `ঢাকা • বাজার ও সুপারশপের তালিকাভুক্ত মাঝামাঝি দর: কমেছে ${BN(down)}টি, বেড়েছে ${BN(up)}টি, অপরিবর্তিত ${BN(flat)}টি`+
  (nocmp?`, আগের দরের তুলনা নেই ${BN(nocmp)}টি`:"");
 const dt=new Date(D.data_date+"T12:00:00+06:00");
 const dateLabel=dt.toLocaleDateString("bn-BD",{day:"numeric",month:"long",year:"numeric",timeZone:"Asia/Dhaka"});
@@ -394,26 +396,9 @@ if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js").catch(
 /* ---- সাপ্তাহিক রিপোর্ট টিজার (history snapshot থেকে, /weekly/ পেজের একই হিসাব) ---- */
 (function renderWeeklyTeaser(){
  const el=document.getElementById("weeklyTeaser");if(!el)return;
- const snaps=(D.history||[]).filter(h=>h&&h.date).sort((a,b)=>a.date<b.date?-1:1);
- if(snaps.length<2)return;
- const last=snaps[snaps.length-1],lastT=new Date(last.date+"T12:00:00+06:00").getTime();
- const win=snaps.filter(h=>new Date(h.date+"T12:00:00+06:00").getTime()>=lastT-6*864e5);
- const first=win[0],rows=[];
- for(const i of items){
-  if(i.price_kind==="supershop")continue;
-  const a=first.items&&first.items[i.slug],b=last.items&&last.items[i.slug];
-  if(!a||!b)continue;
-  const ma=(a[0]+a[1])/2,mb=(b[0]+b[1])/2;
-  if(ma)rows.push({i,pct:(mb-ma)/ma*100})}
- if(!rows.length)return;
- const up=rows.filter(r=>r.pct>0).sort((x,y)=>y.pct-x.pct),
-       down=rows.filter(r=>r.pct<0).sort((x,y)=>x.pct-y.pct),
-       flat=rows.length-up.length-down.length;
- const pct=v=>(v>0?"+":v<0?"−":"")+BN(Math.abs(v).toFixed(1))+"%";
- const spanDays=Math.round((lastT-new Date(first.date+"T12:00:00+06:00").getTime())/864e5);
- el.textContent=`${bnDate(first.date)} → ${bnDate(last.date)}${spanDays<6?" (যত দিনের তথ্য আছে)":""} • তুলনা ${BN(rows.length)}টি পণ্য: দাম কমেছে ${BN(down.length)}টি, বেড়েছে ${BN(up.length)}টি, অপরিবর্তিত ${BN(flat)}টি।`+
-  (down.length?` সবচেয়ে বেশি কমেছে ${down[0].i.name_bn} (${pct(down[0].pct)})।`:"")+
-  (up.length?` সবচেয়ে বেশি বেড়েছে ${up[0].i.name_bn} (${pct(up[0].pct)})।`:" কোনো পণ্যের দাম বাড়েনি।");
+ const win=BDAnalytics.windowFor(D.history,null,7);if(win.length<2)return;
+ const r=BDAnalytics.compare(items,D.history,win[0].date,win.at(-1).date);
+ el.textContent=`ঢাকা • ${bnDate(win[0].date)} → ${bnDate(win.at(-1).date)} • ${BN(r.rows.length)}/${BN(r.market)}টি বাজার দর তুলনায়; ${BN(r.signals["range-change"])}টির প্রকাশিত পরিসর বদলেছে। মাঝামাঝি দরের গড় ${r.avg==null?"—":BN(r.avg.toFixed(1))+"%"} (মুদ্রাস্ফীতি নয়)।`;
 })();
 
 /* Bazar Stories: stat cards + sidebar nav sync (real counts from data) */
@@ -423,9 +408,9 @@ if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js").catch(
   const ups=items.filter(i=>i.change_percent>0),downs=items.filter(i=>i.change_percent<0),flats=items.filter(i=>i.change_percent===0);
   const pct=v=>BN(v.toFixed(1))+"%";
   el.innerHTML=
-   `<div class="statcard up"><small>↑ ${BN(ups.length)}টি পণ্যের দাম বেড়েছে</small><b>+${pct(avg(ups))}</b><small>গড়ে, আগের দরের তুলনায়</small></div>`+
-   `<div class="statcard down"><small>↓ ${BN(downs.length)}টি পণ্যের দাম কমেছে</small><b>−${pct(avg(downs))}</b><small>গড়ে, আগের দরের তুলনায়</small></div>`+
-   `<div class="statcard flat"><small>= ${BN(flats.length)}টি পণ্যের দাম অপরিবর্তিত</small><b>০.০%</b><small>মোট ${BN(items.length)}টি পণ্য</small></div>`+
+   `<div class="statcard up"><small>↑ ${BN(ups.length)}টি পণ্যের তালিকাভুক্ত মাঝদর বেড়েছে</small><b>+${pct(avg(ups))}</b><small>গড়ে, আগের দরের তুলনায়</small></div>`+
+   `<div class="statcard down"><small>↓ ${BN(downs.length)}টি পণ্যের তালিকাভুক্ত মাঝদর কমেছে</small><b>−${pct(avg(downs))}</b><small>গড়ে, আগের দরের তুলনায়</small></div>`+
+   `<div class="statcard flat"><small>= ${BN(flats.length)}টি পণ্যের তালিকাভুক্ত মাঝদর অপরিবর্তিত</small><b>০.০%</b><small>মোট ${BN(items.length)}টি পণ্য</small></div>`+
    `<div class="statcard unknown"><small>◇ আগের দরের তুলনা নেই</small><b>${BN(items.filter(i=>i.change_percent==null).length)}টি</b><small>পরিবর্তন অজানা</small></div>`}
  document.querySelectorAll(".sidenav button[data-view]").forEach(b=>b.onclick=()=>show(b.dataset.view));
  const origShow=show;
@@ -448,29 +433,13 @@ if("serviceWorker"in navigator)navigator.serviceWorker.register("/sw.js").catch(
    <div class="essprice">${rangeTxt(p)} <small>${unitShort(p.unit||i.unit)}</small></div>
    ${dp?`<span class="badge flat">${curDiv().name_bn} বাজার</span>`:division!=="dhaka"?`<span class="badge flat">ঢাকার দর</span>`:badge(i)||`<span class="badge flat">তুলনা নেই</span>`}</div></a>`}).join("");}
  window.renderEssentials=renderEssentials;renderEssentials();
- /* chart from history snapshots: average mid price, last 7 snapshots */
  const chart=document.getElementById("priceChart");
  if(chart){
-  const snaps=(D.history||[]).filter(h=>h&&h.date&&h.items).sort((a,b)=>a.date<b.date?-1:1).slice(-7);
-  const CHART_SLUGS=["fine-rice-miniket","onion-local","potato","farm-eggs","broiler-chicken","soybean-oil-loose","red-lentils-medium-grain","iodised-salt-packaged","sugar","garlic-local"];
-  const pts=snaps.map(h=>{const vals=CHART_SLUGS.map(k=>h.items[k]).filter(Boolean).map(v=>(v[0]+v[1])/2).filter(v=>v>0);
-   return{date:h.date,avg:vals.reduce((a,b)=>a+b,0)/vals.length,n:vals.length}}).filter(p=>p.n>=9);
-  if(pts.length>=2){
-   const W=560,H=210,padL=44,padR=54,padT=18,padB=30;
-   let min=Math.min(...pts.map(p=>p.avg)),max=Math.max(...pts.map(p=>p.avg));const padD=((max-min)||1)*.55;min-=padD;max+=padD;const span=max-min;
-   const X=i=>padL+i*(W-padL-padR)/(pts.length-1),Y=v=>padT+(max-v)/span*(H-padT-padB);
-   const line=pts.map((p,i)=>`${X(i)},${Y(p.avg)}`).join(" ");
-   const months=["জানু","ফেব্রু","মার্চ","এপ্রি","মে","জুন","জুলাই","আগস্ট","সেপ্টে","অক্টো","নভে","ডিসে"];
-   const dlabel=s=>{const d=new Date(s+"T12:00:00+06:00");return BN(d.getDate())+" "+months[d.getMonth()]};
-   chart.innerHTML=`<svg viewBox="0 0 ${W} ${H}" class="chartsvg" role="img" aria-label="গত ${BN(pts.length)} দিনের গড় দামের গ্রাফ">
-    ${[0,.5,1].map(f=>{const v=min+span*f,y=Y(v);return `<line x1="${padL}" y1="${y}" x2="${W-padR+18}" y2="${y}" class="gridline"/><text x="${padL-6}" y="${y+4}" text-anchor="end" class="axis">৳${BN(Math.round(v))}</text>`}).join("")}
-    <polyline points="${line}" class="chartline"/>
-    ${pts.map((p,i)=>`<circle cx="${X(i)}" cy="${Y(p.avg)}" r="4.5" class="chartdot"/><text x="${X(i)}" y="${H-8}" text-anchor="middle" class="axis">${dlabel(p.date)}</text>`).join("")}
-    <g transform="translate(${X(pts.length-1)-66},${Math.max(2,Y(pts[pts.length-1].avg)-44)})"><rect width="72" height="36" rx="9" class="charttag"/><text x="36" y="16" text-anchor="middle" class="charttagtext">৳${BN(pts[pts.length-1].avg.toFixed(1))}</text><text x="36" y="30" text-anchor="middle" class="charttagtext small">(সর্বশেষ)</text></g>
-   </svg>`;
-   const sub=document.getElementById("chartSub");
-   if(sub)sub.textContent=`নিত্যপ্রয়োজনীয় ${BN(pts[pts.length-1].n)}টি পণ্যের গড় দাম (টাকা)`;
-  }else chart.innerHTML=`<p class="sub">ইতিহাস জমলে এখানে দামের গ্রাফ দেখাবে।</p>`;
+  const win=BDAnalytics.windowFor(D.history,null,7);
+  if(win.length){const end=win.at(-1).date,start=new Date((BDAnalytics.dayNum(end)-6)*86400000).toISOString().slice(0,10);
+   chart.innerHTML=BDAnalytics.basketChart(BDAnalytics.basketSeries(items,D.history,start,end));
+  }else chart.textContent="ইতিহাস জমলে ঝুড়ির খরচ দেখাবে।";
+  document.getElementById("chartSub").textContent="ঢাকা • ৫ কেজি ব্রি ধান২৮ চাল + ১ কেজি মাঝারি মসুর ডাল • আগের গ্রেড/উৎস যাচাই নেই";
  }
  function renderBasketSummary(){
   const el=document.getElementById("basketSummary");if(!el||!window.BDList)return;

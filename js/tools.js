@@ -78,14 +78,7 @@ function groupAreaReports(rows,areaKey){
 /* Supershop price is per shop.unit; convert to per item-unit.
    kg(packet) vs kg and N-litre bottle vs per-litre are convertible,
    anything else returns null (listed as not comparable, never guessed). */
-function shopFactor(item,shop){
-  if(!item||!shop)return null;
-  const su=shop.unit||item.unit;
-  if(su===item.unit)return 1;
-  if(item.unit==="kg (packet)"&&su==="kg")return 1;
-  const m=String(item.unit).match(/^(\d+)-litre bottle$/);
-  if(m&&su==="litre")return +m[1];
-  return null}
+function shopFactor(item,shop){return BDAnalytics.offerComparable(item,shop).factor}
 /* All recorded shop prices for an item (Chaldal/Agora/Shwapno/Meena
    Bazar/Unimart/Daily Shopping), cheapest first. */
 function shopsOf(item){
@@ -99,11 +92,12 @@ function shopsOf(item){
    Totals use midpoints over the comparable subset only. */
 function compareList(data,entries){
   const bySlug={};(data.items||[]).forEach(i=>bySlug[i.slug]=i);
-  const rows=[],noShop=[],noBazar=[],unitMismatch=[];
+  const rows=[],noShop=[],noBazar=[],unitMismatch=[],gradeMismatch=[];
   (entries||[]).forEach(({slug,qty})=>{
     const item=bySlug[slug];if(!item)return;
     const hasBazar=item.price_kind!=="supershop";
-    const all=shopsOf(item).map(s=>({shop:s,factor:shopFactor(item,s)}))
+    const candidates=shopsOf(item).map(s=>({shop:s,...BDAnalytics.offerComparable(item,s)}));
+    const all=candidates
       .filter(x=>x.factor!=null)
       .map(x=>({...x,low:x.shop.price_low*x.factor,high:x.shop.price_high*x.factor,
         mid:(x.shop.price_low+x.shop.price_high)/2*x.factor}))
@@ -111,7 +105,7 @@ function compareList(data,entries){
     const shop=all.length?all[0].shop:(item.supershop||null);
     if(!hasBazar){noBazar.push({slug,item,qty,shop});return}
     if(!shopsOf(item).length){noShop.push({slug,item,qty});return}
-    if(!all.length){unitMismatch.push({slug,item,qty,shop});return}
+    if(!all.length){(candidates.some(x=>x.status.startsWith("grade"))?gradeMismatch:unitMismatch).push({slug,item,qty,shop});return}
     const f=all[0].factor;
     const bazarMid=(item.price_low+item.price_high)/2;
     const shopLow=all[0].low,shopHigh=all[0].high,shopMid=all[0].mid;
@@ -131,7 +125,7 @@ function compareList(data,entries){
     s.count++;s.bazarTotal+=r.bazarLine;s.shopTotal+=x.mid*r.qty}));
   Object.values(shops).forEach(s=>s.save=s.bazarTotal-s.shopTotal);
   const listCount=(entries||[]).filter(e=>bySlug[e.slug]).length;
-  return {rows,noShop,noBazar,unitMismatch,listCount,
+  return {rows,noShop,noBazar,unitMismatch,gradeMismatch,listCount,
     comparable:rows.length,bazarTotal,shopTotal,
     save:bazarTotal-shopTotal,bestMix,
     shops:Object.values(shops).sort((a,b)=>b.count-a.count)}}
@@ -141,11 +135,10 @@ function compareShareText(data,entries){
     `তুলনা করা গেছে ${BN(c.comparable)}/${BN(c.listCount)}টি পণ্য (ঢাকার বাজার দর বনাম সুপারশপ দর, তারিখ ${BN(data.data_date||"")})`,""];
   c.rows.forEach(r=>lines.push(
     `• ${r.item.name_bn} — বাজার ≈ ${money(r.bazarLine)} / ${r.shop.shop} ≈ ${money(r.shopLine)} — `+
-    (r.cheapest==="bazar"?"বাজারে সস্তা":r.cheapest==="shop"?"সুপারশপে সস্তা":"সমান")));
-  lines.push("",`বাজার মোট ≈ ${money(c.bazarTotal)} • সুপারশপ মোট ≈ ${money(c.shopTotal)}`,
-    c.save>0?`সুপারশপে কিনলে সাশ্রয় ≈ ${money(c.save)}`:
-    c.save<0?`বাজারে কিনলে সাশ্রয় ≈ ${money(-c.save)}`:"দুই জায়গায় প্রায় সমান",
-    "দাম আনুমানিক — আউটলেট/বাজারভেদে ভিন্ন হতে পারে।","bazardam.zerostudio.tech");
+    (r.cheapest==="bazar"?"বাজারের তালিকায় কম":r.cheapest==="shop"?"সুপারশপের তালিকায় কম":"সমান")));
+  if(c.comparable)lines.push("",`বাজার মোট ≈ ${money(c.bazarTotal)} • সুপারশপ মোট ≈ ${money(c.shopTotal)} • তালিকাভুক্ত দরের পার্থক্য ≈ ${money(Math.abs(c.save))}`);
+  else lines.push("সমমান যাচাইযোগ্য বা একই এককের যথেষ্ট দর নেই; মোট দেখানো হয়নি।");
+  lines.push("সমমান/গ্রেড নিশ্চিত নয়; এটি নিশ্চিত সাশ্রয় নয়। মাছ-মাংস ও অস্পষ্ট প্যাক বাদ।","bazardam.zerostudio.tech");
   return lines.join("\n")}
 
 /* ---------------- 3. মাসিক বাজেট ---------------- */
@@ -287,37 +280,29 @@ function renderCompare(){
       <button class="primary" type="button" data-goto="bazarlist">🧾 বাজার লিস্ট বানান</button></div>`;
     return}
   const c=compareList(D(),entries);
-  const saveLine=c.save>0
-    ?`🏪 সুপারশপে কিনলে সাশ্রয় ≈ <b>${money(c.save)}</b>`
-    :c.save<0?`🧺 বাজারে কিনলে সাশ্রয় ≈ <b>${money(-c.save)}</b>`
-    :`দুই জায়গায় মোট প্রায় সমান`;
   let h=`<div class="panel totalpanel">
-    <div class="meta">তুলনা করা গেছে ${BN(c.comparable)}/${BN(c.listCount)}টি পণ্য • ঢাকার বাজার দর বনাম সুপারশপ দর • তারিখ ${bnDate(D().data_date)}</div>
-    <div class="comparegrid">
-      <div class="stat"><b>${money(c.bazarTotal)}</b><span>🧺 বাজারে মোট (আনুমানিক)</span></div>
-      <div class="stat"><b>${money(c.shopTotal)}</b><span>🏪 সুপারশপে মোট (আনুমানিক)</span></div>
-    </div>
-    <p class="savelines">${saveLine}</p>
-    <p class="sub" style="margin:2px 0">প্রতি পণ্যে যেখানে সস্তা সেখান থেকে কিনলে মোট ≈ <b>${money(c.bestMix)}</b> (মিশিয়ে কেনা)। হিসাব দরের মাঝামাঝি মান ধরে; সুপারশপ দর ঢাকার আউটলেটের অনলাইন দর — অফার/আউটলেটভেদে বদলাতে পারে, বাজারের দর নয়।</p></div>`;
+    <div class="meta">তুলনা ${BN(c.comparable)}/${BN(c.listCount)}টি • ঢাকা • দর ${bnDate(D().data_date)}</div>
+    ${c.comparable?`<div class="comparegrid"><div class="stat"><b>${money(c.bazarTotal)}</b><span>বাজার (মাঝদর)</span></div><div class="stat"><b>${money(c.shopTotal)}</b><span>সুপারশপ (মাঝদর)</span></div></div><p class="savelines">তালিকাভুক্ত দরের পার্থক্য ≈ <b>${money(Math.abs(c.save))}</b></p>`:"<p>তুলনার জন্য যথেষ্ট সমমান/এককের দর নেই। মোট হিসাব দেখানো হচ্ছে না।</p>"}
+    <p class="sub">একক মিললেও গ্রেড ও আউটলেটভেদে পার্থক্য থাকতে পারে। নিশ্চিত সাশ্রয় নয়; মাছ-মাংস ও অস্পষ্ট প্যাকের দর সমমান যাচাই ছাড়া বাদ।</p></div>`;
   if(c.shops.length)h+=`<div class="panel"><h3>🏪 সুপারশপ অনুযায়ী</h3>
     <p class="sub">প্রতিটি দোকানের হিসাব শুধু সেই দোকানের দর থাকা পণ্যগুলোর উপর (পণ্যের সংখ্যা দেখানো আছে) — তাই দোকানভেদে মোট সরাসরি তুলনীয় নয়, বাজারের মোটের সঙ্গে পার্থক্য দেখুন।</p>
     <table class="divtable"><tr><th>সুপারশপ</th><th>পণ্য</th><th>বাজার ≈</th><th>সুপারশপ ≈</th><th>পার্থক্য</th></tr>`+
     c.shops.map(s=>`<tr><td><b>${esc(s.shop)}</b></td><td>${BN(s.count)}টি</td>
       <td class="dp">${money(s.bazarTotal)}</td><td class="dp">${money(s.shopTotal)}</td>
-      <td>${s.save>0?"সুপারশপে "+money(s.save)+" সাশ্রয়":s.save<0?"বাজারে "+money(-s.save)+" সাশ্রয়":"সমান"}</td></tr>`).join("")+
+      <td>${s.save>0?"সুপারশপে "+money(s.save)+" পার্থক্য":s.save<0?"বাজারে "+money(-s.save)+" পার্থক্য":"সমান"}</td></tr>`).join("")+
     `</table></div>`;
-  if(c.rows.length)h+=`<div class="sec"><h2>পণ্য অনুযায়ী কোথায় সস্তা</h2></div>`+
+  if(c.rows.length)h+=`<div class="sec"><h2>পণ্য অনুযায়ী তালিকাভুক্ত দরের পার্থক্য</h2></div>`+
     c.rows.map(r=>`<div class="card listcard"><div class="cardmain">
       <div class="thumb"><img src="/assets/items/${esc(r.slug)}.svg" alt="${esc(r.item.name_bn)}" loading="lazy"></div>
       <div><h3>${esc(r.item.name_bn)}</h3>
         <div class="meta">${window.BDList?BDList.qtyText(r.qty,r.item.unit):BN(r.qty)} • বাজার ${rangeMoney(r.bazarLow,r.bazarHigh)} ${unitBn(r.item.unit)}</div>
-        <div class="meta shop">🏪 ${r.allShops.map((x,n)=>(n===0&&r.allShops.length>1?"✅ ":"")+esc(x.shop.shop)+": "+rangeMoney(x.low,x.high)).join(" • ")} ${unitBn(r.item.unit)}</div>
-        <span class="badge ${r.cheapest==="shop"?"down":r.cheapest==="bazar"?"flat":"flat"}">${r.cheapest==="shop"?"🏪 সুপারশপে সস্তা":r.cheapest==="bazar"?"🧺 বাজারে সস্তা":"সমান দাম"}${r.saveLine?" • পার্থক্য ≈ "+money(Math.abs(r.saveLine)):""}</span></div>
-      <div class="price"><b>${money(Math.min(r.bazarLine,r.shopLine))}</b><div class="meta">সস্তা জায়গায়</div></div>
+        <div class="meta shop">🏪 ${r.allShops.map((x,n)=>esc(x.shop.shop)+": "+rangeMoney(x.low,x.high)).join(" • ")} ${unitBn(r.item.unit)}</div>
+        <span class="badge ${r.cheapest==="shop"?"down":r.cheapest==="bazar"?"flat":"flat"}">${r.cheapest==="shop"?"🏪 সুপারশপের তালিকায় কম":r.cheapest==="bazar"?"🧺 বাজারের তালিকায় কম":"সমান দাম"}${r.saveLine?" • পার্থক্য ≈ "+money(Math.abs(r.saveLine)):""}</span></div>
+      <div class="price"><b>${money(Math.min(r.bazarLine,r.shopLine))}</b><div class="meta">কম তালিকাভুক্ত দর</div></div>
       </div></div>`).join("");
   const missing=[...c.noShop.map(r=>({...r,why:"সুপারশপ দর নেই"})),
                  ...c.noBazar.map(r=>({...r,why:"ঢাকার বাজার দর নেই (শুধু সুপারশপ দর)"})),
-                 ...c.unitMismatch.map(r=>({...r,why:"একক মেলে না, তুলনা করা যায়নি"}))];
+                 ...c.unitMismatch.map(r=>({...r,why:"একক মেলে না, তুলনা করা যায়নি"})),...c.gradeMismatch.map(r=>({...r,why:"গ্রেড বা প্যাকের সমমান নিশ্চিত নয়"}))];
   if(missing.length)h+=`<div class="panel"><h3>তুলনায় আসেনি (${BN(missing.length)}টি)</h3>
     <p class="sub">এগুলোর দর বানিয়ে ধরা হয়নি — মোট হিসাবের বাইরে রাখা হয়েছে।</p>`+
     missing.map(r=>`<div class="meta" style="margin:6px 0">• <b>${esc(r.item.name_bn)}</b> — ${esc(r.why)}</div>`).join("")+`</div>`;
@@ -518,7 +503,9 @@ function recipeShareText(data,key,servings,qtyOverrides){
    shown (a low price alone is not an offer). Expiry is shown ONLY when the
    source stated one (supershop.offer_expires); otherwise no expiry line.
    The check date is always labelled so a stale offer reads as stale. */
-function extractOffers(data){
+function dhakaToday(){const p=Object.fromEntries(new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Dhaka",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).map(x=>[x.type,x.value]));return p.year+"-"+p.month+"-"+p.day}
+function offerLabel(o){return {recent:"সাম্প্রতিক তালিকা",stale:"পুরোনো তালিকা — পুনরায় যাচাই দরকার",expired:"মেয়াদ শেষ",unknown:"যাচাইয়ের তারিখ অজানা"}[o.status]+(!o.expires?" • মেয়াদ অজানা":"")}
+function extractOffers(data,today=dhakaToday()){
   const out=[];
   (data.items||[]).forEach(i=>shopsOf(i).forEach(s=>{
     const regular=+s.regular_price||0;
@@ -530,13 +517,13 @@ function extractOffers(data){
       save:regular-offerMid,
       discountPct:(regular-offerMid)/regular*100,
       sourceDate:s.source_date||null,
-      expires:s.offer_expires||null})}));
+      expires:s.offer_expires||null,status:BDAnalytics.offerState(s.source_date,s.offer_expires,today)})}));
   return out.sort((a,b)=>b.discountPct-a.discountPct)}
 function offersShareText(data){
   const offers=extractOffers(data);
-  const lines=["🏷️ আজকের অফার (বাজারদর) — সুপারশপ অফার দর",""];
+  const lines=["🏷️ সর্বশেষ তালিকাভুক্ত অফার (বাজারদর) — বর্তমান কিনা নিশ্চিত নয়",""];
   offers.forEach(o=>lines.push(
-    `• ${o.item.name_bn} (${o.shop}) — অফার ${rangeMoney(o.offerLow,o.offerHigh)}, নিয়মিত ${money(o.regular)} — ${BN(Math.round(o.discountPct))}% ছাড় (সাশ্রয় ≈ ${money(o.save)})${o.sourceDate?" • যাচাই "+BN(o.sourceDate):""}${o.expires?" • মেয়াদ "+BN(o.expires):""}`));
+    `• ${o.item.name_bn} (${o.shop}) — অফার ${rangeMoney(o.offerLow,o.offerHigh)}, নিয়মিত ${money(o.regular)} — ${BN(Math.round(o.discountPct))}% ছাড় (সাশ্রয় ≈ ${money(o.save)})${o.sourceDate?" • যাচাই "+BN(o.sourceDate):""}${o.expires?" • মেয়াদ "+BN(o.expires):""} • ${offerLabel(o)}`));
   lines.push("","অফার বদলে যেতে পারে — কেনার আগে দোকানে/ওয়েবসাইটে যাচাই করুন।",
     "bazardam.zerostudio.tech/#offers");
   return lines.join("\n")}
@@ -703,22 +690,22 @@ function renderOffers(){
   offersRendered=true;
   if(!offers.length){
     box.innerHTML=`<div class="emptybox"><div class="big">🏷️</div>
-      <h3>আজ কোনো যাচাই করা অফার নেই</h3>
+      <h3>কোনো তালিকাভুক্ত অফার নেই</h3>
       <p>শুধু সুপারশপের তালিকায় নিয়মিত দাম ও অফার দাম দুটোই থাকলেই এখানে অফার দেখাই — ছাড় বানিয়ে দেখাই না। প্রতিদিনের আপডেটে নতুন অফার এলে এখানে আসবে।</p></div>`;
     return}
   const dates=[...new Set(offers.map(o=>o.sourceDate).filter(Boolean))].sort();
   const latest=dates[dates.length-1];
   box.innerHTML=`
    <div class="panel totalpanel">
-     <div class="meta">🏷️ সুপারশপ অফার • ${BN(offers.length)}টি পণ্য${latest?" • সর্বশেষ যাচাই: "+bnDate(latest):""}</div>
-     <p class="sub" style="margin:4px 0">অফার দাম সুপারশপের অনলাইন তালিকা থেকে যাচাই করা; বাজারের দর নয়। অফার যেকোনো সময় বদলে/শেষ হয়ে যেতে পারে — কেনার আগে দোকানে বা ওয়েবসাইটে যাচাই করুন। যেসব অফারের মেয়াদ সূত্রে উল্লেখ ছিল না, সেগুলোর মেয়াদ দেখানো হয়নি।</p>
+     <div class="meta">🏷️ সংরক্ষিত সুপারশপ অফার • ${BN(offers.length)}টি • সাম্প্রতিক ${BN(offers.filter(o=>o.status==="recent").length)}টি${latest?" • সর্বশেষ যাচাই: "+bnDate(latest):""}</div>
+     <p class="sub" style="margin:4px 0">দর পূর্বে সুপারশপের অনলাইন তালিকায় দেখা গেছে; বাজারের দর নয়। অফার যেকোনো সময় বদলে/শেষ হয়ে যেতে পারে — কেনার আগে দোকানে বা ওয়েবসাইটে যাচাই করুন। পুরোনো, মেয়াদোত্তীর্ণ বা অজানা অফার ইতিহাস হিসেবে দেখানো হচ্ছে; সচল অফার হিসেবে নয়।</p>
    </div>`+
    offers.map(o=>`<div class="card listcard"><div class="cardmain">
      <div class="thumb"><img src="/assets/items/${esc(o.slug)}.svg" alt="${esc(o.item.name_bn)}" loading="lazy"></div>
      <div><h3>${esc(o.item.name_bn)}</h3>
        <div class="meta">🏪 ${esc(o.shop)} • ${unitBn(o.unit)}${o.sourceDate?" • যাচাই: "+bnDate(o.sourceDate):""}</div>
        <div class="meta">নিয়মিত দাম: <s>${money(o.regular)}</s>${o.expires?" • মেয়াদ: "+bnDate(o.expires):""}</div>
-       <span class="badge down">${BN(Math.round(o.discountPct))}% ছাড় • সাশ্রয় ≈ ${money(o.save)}</span></div>
+       <span class="badge flat">${offerLabel(o)}</span><br><span class="badge flat">${BN(Math.round(o.discountPct))}% তালিকাভুক্ত ছাড় • সাশ্রয় ≈ ${money(o.save)}</span></div>
      <div class="price"><b>${rangeMoney(o.offerLow,o.offerHigh)}</b>
        <div class="meta">অফার দাম</div></div>
      </div></div>`).join("")+`
@@ -727,7 +714,7 @@ function renderOffers(){
      <button type="button" id="offersCopyBtn">📋 কপি করুন</button>
    </div>`;
   document.getElementById("offersShareBtn").onclick=()=>
-    shareText(offersShareText(D()),"আজকের অফার — বাজারদর");
+    shareText(offersShareText(D()),"তালিকাভুক্ত অফার — বাজারদর");
   document.getElementById("offersCopyBtn").onclick=async()=>
     toast(await copyText(offersShareText(D()))
       ?"📋 অফার কপি হয়েছে":"কপি করা যায়নি")}

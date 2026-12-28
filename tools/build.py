@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """BazarDam build: data/prices.json -> js/data.js, item pages, sitemap, manifest, sw."""
-import json, pathlib, html, shutil, datetime
+import json, pathlib, html, shutil, datetime, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 data = json.loads((ROOT/"data/prices.json").read_text())
 hist = json.loads((ROOT/"data/history.json").read_text()) if (ROOT/"data/history.json").exists() else []
@@ -9,8 +9,9 @@ divdata = json.loads((ROOT/"data/divisions.json").read_text()) if (ROOT/"data/di
 data["divisions"] = divdata.get("divisions", [])
 data["history"] = hist
 try:
-    import make_item_art; make_item_art.main()
-    import make_heritage_icons
+    if "--analytics-only" not in sys.argv:
+        import make_item_art; make_item_art.main()
+        import make_heritage_icons
 except Exception as e:
     print("item art generation skipped:", e)
 BN = lambda n: str(n).translate(str.maketrans("0123456789","০১২৩৪৫৬৭৮৯"))
@@ -100,21 +101,21 @@ def build_weekly():
         snapchips="".join(f"<span class='snapchip'>📅 {bn_date(h['date'])} • {BN(len(h.get('items',{})))}টি পণ্যের দর</span>" for h in wd["window"])
         stats=(f"<div class='statgrid'>"
           f"<div class='stat'><b>{BN(len(rows))}টি</b><span>তুলনা করা পণ্য</span></div>"
-          f"<div class='stat up'><b>{BN(len(up))}টি</b><span>দাম বেড়েছে ▲</span></div>"
-          f"<div class='stat down'><b>{BN(len(down))}টি</b><span>দাম কমেছে ▼</span></div>"
+          f"<div class='stat up'><b>{BN(len(up))}টি</b><span>মাঝদর বেড়েছে ▲</span></div>"
+          f"<div class='stat down'><b>{BN(len(down))}টি</b><span>মাঝদর কমেছে ▼</span></div>"
           f"<div class='stat'><b>{BN(len(flat))}টি</b><span>অপরিবর্তিত</span></div>"
-          f"<div class='stat'><b>{bn_pct(avg)}</b><span>গড় পরিবর্তন</span></div></div>")
+          f"<div class='stat'><b>{bn_pct(avg)}</b><span>মাঝদরের গড় পরিবর্তন</span></div></div>")
         movers=(up[:5]+down[:5]); movers.sort(key=lambda r:-r["pct"])
         if movers:
             maxabs=max(abs(r["pct"]) for r in movers) or 1
             chart="".join(bar_row(f"<a href='/item/{r['item']['slug']}/'>{html.escape(r['item']['name_bn'])}</a>",r["pct"],maxabs) for r in movers)
             chart_html=(f"<div class='panel'><h3>📊 সবচেয়ে বেশি নড়াচড়া (শতাংশে)</h3><div class='barchart'>{chart}</div>"
-              f"<p class='chartnote'>মাঝের দাগ = অপরিবর্তিত। ডানে লাল = দাম বেড়েছে, বাঁয়ে সবুজ = দাম কমেছে। শতাংশ দরের মাঝামাঝি মান ধরে হিসাব করা।</p></div>")
+              f"<p class='chartnote'>মাঝের দাগ = অপরিবর্তিত। ডানে লাল = মাঝদর বেড়েছে, বাঁয়ে সবুজ = মাঝদর কমেছে। শতাংশ দরের মাঝামাঝি মান ধরে হিসাব করা।</p></div>")
         else:
             chart_html=("<div class='panel'><h3>📊 সবচেয়ে বেশি নড়াচড়া</h3>"
               "<p class='sub'>এই সময়ে তুলনা করা কোনো পণ্যেরই দাম বদলায়নি — সব অপরিবর্তিত।</p></div>")
         risers=("".join(mover_card(r) for r in up[:5]) if up else
-          f"<div class='emptybox'><div class='big'>🎉</div><h3>কোনো পণ্যের দাম বাড়েনি</h3><p>তুলনা করা {BN(len(rows))}টি পণ্যের একটারও দাম এই সময়ে বাড়েনি।</p></div>")
+          f"<div class='emptybox'><div class='big'>🎉</div><h3>কোনো পণ্যের মাঝদর বাড়েনি</h3><p>তুলনা করা {BN(len(rows))}টি পণ্যের একটারও দাম এই সময়ে বাড়েনি।</p></div>")
         fallers=("".join(mover_card(r) for r in down[:5]) if down else
           f"<div class='emptybox'><div class='big'>📈</div><h3>কোনো পণ্যের দাম কমেনি</h3><p>তুলনা করা {BN(len(rows))}টি পণ্যের একটারও দাম এই সময়ে কমেনি।</p></div>")
         catrows=[]
@@ -136,7 +137,7 @@ def build_weekly():
           f"<tr><td><b>{ICON[k]} {name}</b></td><td class='dp'>{bn_pct(cavg) if cavg is not None else '—'}</td>"
           f"<td class='src'>তুলনা {BN(n)}/{BN(total)}টি • বেড়েছে {BN(cu)}টি • কমেছে {BN(cd)}টি</td></tr>"
           for k,name,cavg,n,total,cu,cd in catrows)
-        cat_html=(f"<div class='panel'><h3>🗂️ ক্যাটাগরি অনুযায়ী গড় পরিবর্তন</h3><div class='barchart'>{catchart}</div>"
+        cat_html=(f"<div class='panel'><h3>🗂️ ক্যাটাগরি অনুযায়ী মাঝদরের গড় পরিবর্তন</h3><div class='barchart'>{catchart}</div>"
           f"<table class='divtable'><tr><th>ক্যাটাগরি</th><th>গড়</th><th>বিবরণ</th></tr>{cattable}</table>"
           f"<p class='chartnote'>গড় = ওই ক্যাটাগরির তুলনা করা পণ্যগুলোর শতাংশ পরিবর্তনের সরল গড়।</p></div>")
         excl=wd["excl_shop"]+wd["excl_missing"]
@@ -147,12 +148,12 @@ def build_weekly():
           f"আর {BN(wd['excl_missing'])}টি পণ্যের শুরুর দিনের দর সংরক্ষিত তথ্যে নেই (নতুন যোগ হওয়া পণ্য)। "
           f"দর রেঞ্জ হলে মাঝামাঝি মান ধরে শতাংশ হিসাব করা। দাম আনুমানিক — বাজারে ভিন্ন হতে পারে।</p></div>")
         body=(f"{honest}<div class='snaptimeline'>{snapchips}</div>{stats}{chart_html}"
-          f"<div class='sec'><h2>🔺 সবচেয়ে বেশি বেড়েছে</h2></div>{risers}"
-          f"<div class='sec'><h2>🔻 সবচেয়ে বেশি কমেছে</h2></div>{fallers}"
+          f"<div class='sec'><h2>🔺 মাঝদর সবচেয়ে বেশি বেড়েছে</h2></div>{risers}"
+          f"<div class='sec'><h2>🔻 মাঝদর সবচেয়ে বেশি কমেছে</h2></div>{fallers}"
           f"{cat_html}{method}")
-        top_down=f"সবচেয়ে বেশি কমেছে {down[0]['item']['name_bn']} {bn_pct(down[0]['pct'])}। " if down else ""
-        top_up=f"সবচেয়ে বেশি বেড়েছে {up[0]['item']['name_bn']} {bn_pct(up[0]['pct'])}। " if up else "কোনো পণ্যের দাম বাড়েনি। "
-        desc=(f"সাপ্তাহিক বাজার রিপোর্ট ({period}): {BN(len(rows))}টি পণ্যের তুলনায় দাম কমেছে {BN(len(down))}টির, "
+        top_down=f"মাঝদর সবচেয়ে বেশি কমেছে {down[0]['item']['name_bn']} {bn_pct(down[0]['pct'])}। " if down else ""
+        top_up=f"মাঝদর সবচেয়ে বেশি বেড়েছে {up[0]['item']['name_bn']} {bn_pct(up[0]['pct'])}। " if up else "কোনো পণ্যের মাঝদর বাড়েনি। "
+        desc=(f"সাপ্তাহিক বাজার রিপোর্ট ({period}): {BN(len(rows))}টি পণ্যের তুলনায় মাঝদর কমেছে {BN(len(down))}টির, "
               f"বেড়েছে {BN(len(up))}টির, অপরিবর্তিত {BN(len(flat))}টি। {top_up}{top_down}আনুমানিক দর।")
     page=f"""<!doctype html><html lang="bn"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -172,10 +173,10 @@ def build_weekly():
 <div class="logo">📊</div><div class="brand"><h1 style="font-size:24px">সাপ্তাহিক বাজার রিপোর্ট</h1>
 <small>BazarDam • {period}</small></div></header>
 <p class="sub">ঢাকার বাজার দর • {period} • আনুমানিক — বাজারে ভিন্ন হতে পারে</p>
-<div id="weeklyApp"></div>{body}
+<div id="weeklyApp"></div><div id="weeklyFallback"><p class="note">ঢাকার দরের মাঝামাঝি মানের পরিবর্তন; এটি মুদ্রাস্ফীতি নয়। পুরোনো দরগুলোর উৎস ও গ্রেডের সমমান নিশ্চিত নয়।</p>{body}</div>
 <p class="source"><a href="/">← বাজারদর হোম</a> • সূত্র: TCB ও DAM-এর দৈনিক দর (সংরক্ষিত snapshot)</p>{ZC_FOOTER}</div>
 {bottom_nav("reports")}
-<script src="/js/data.js"></script><script src="/js/data2.js"></script><script src="/js/data3.js"></script><script src="/js/data4.js"></script><script src="/js/watch.js"></script><script src="/js/list.js"></script>
+<script src="/js/data.js"></script><script src="/js/data2.js"></script><script src="/js/data3.js"></script><script src="/js/data4.js"></script><script src="/js/watch.js"></script><script src="/js/list.js"></script><script src="/js/search.js"></script><script src="/js/analytics.js"></script><script src="/js/weekly.js"></script>
 </body></html>"""
     (d/"index.html").write_text(page)
     return wd
@@ -188,13 +189,13 @@ PREV=_prev[-1] if _prev else (_sorted_hist[-2] if len(_sorted_hist)>1 else None)
 import copy
 web=copy.deepcopy(data)
 for i in web["items"]:
-    for k in ("note","previous_price","previous_date","source_url","source_date"): i.pop(k,None)
+    for k in ("note","previous_price","previous_date","source_url"): i.pop(k,None)
     i["source"]="DAM" if "DAM" in i.get("source","") else ("SHOP" if i.get("price_kind")=="supershop" else "TCB")
     # shops[] = every recorded supershop/online price for this item
     # (Chaldal/Agora/Shwapno/Meena Bazar/Unimart/Daily Shopping), cheapest
     # first. supershop stays as the cheapest entry for older code paths.
     def compact_shop(src):
-        out={k:src[k] for k in ("price_low","price_high","unit","shop") if k in src}
+        out={k:src[k] for k in ("price_low","price_high","unit","shop","source_item","comparison_key") if k in src}
         # offer fields: regular_price (an offer only when above the offer
         # price), its check date, expiry ONLY if the source stated one
         if src.get("regular_price"): out["regular_price"]=src["regular_price"]
@@ -216,6 +217,9 @@ web["items"]=_chunks[0]
 (ROOT/"js/data.js").write_text("window.BD_DATA="+json.dumps(web,ensure_ascii=False,separators=(",",":"))+";")
 for _n,_chunk in enumerate(_chunks[1:],2):
     (ROOT/f"js/data{_n}.js").write_text("window.BD_DATA.items.push(..."+json.dumps(_chunk,ensure_ascii=False,separators=(",",":"))+");")
+if "--analytics-only" in sys.argv:
+    build_weekly()
+    raise SystemExit(0)
 itemdir = ROOT/"item"
 if itemdir.exists(): shutil.rmtree(itemdir)
 urls=["https://bazardam.zerostudio.tech/"]
@@ -249,7 +253,6 @@ for i in items:
                      key=lambda s:(s["price_low"]+s["price_high"])/2)
     by_shop={}
     for s in shop_list: by_shop.setdefault(s["shop"],s)
-    cheapest=shop_list[0]["shop"] if len(shop_list)>1 else None
     bazar_row=(f"<tr class='bazarrow'><td><b>🧺 বাজার দর (ঢাকা)</b></td><td class='dp'>{price(i)}</td><td class='src'>{html.escape(i['source'])} • {i['source_date']}</td></tr>"
                if i.get("price_kind")!="supershop" else
                "<tr class='bazarrow'><td><b>🧺 বাজার দর (ঢাকা)</b></td><td class='src' colspan='2'>আজ পাওয়া যায়নি (TCB/DAM তালিকায় নেই)</td></tr>")
@@ -257,8 +260,7 @@ for i in items:
     for name in SHOPS:
         s=by_shop.get(name)
         if s:
-            cheap=" <span class='cheapbadge'>✅ সবচেয়ে কম</span>" if name==cheapest else ""
-            shop_rows+=(f"<tr class='{'cheapest' if name==cheapest else ''}'><td><b>🏪 {html.escape(name)}</b>{cheap}</td><td class='dp'>{rng(s)}</td>"
+            shop_rows+=(f"<tr><td><b>🏪 {html.escape(name)}</b></td><td class='dp'>{rng(s)}</td>"
               f"<td class='src'>{html.escape(s.get('source_item',''))} • {html.escape(s.get('unit',''))}"
               + (f" • প্যাক: {html.escape(s['pack'])}" if s.get("pack") else "")
               + (f" • নিয়মিত ৳{BN(s['regular_price'])}" if s.get("regular_price") else "")
@@ -268,7 +270,7 @@ for i in items:
             shop_rows+=(f"<tr class='shopmissing'><td><b>🏪 {html.escape(name)}</b></td>"
               f"<td class='src' colspan='2'>এই শপে পাওয়া যায়নি / দাম যাচাই বাকি</td></tr>")
     found=sum(1 for n in SHOPS if n in by_shop)
-    shoppanel=(f"<div class=\"panel shopcompare\"><h3>🏪 কোথায় কত দাম? শপ তুলনা</h3>"
+    shoppanel=(f"<div class=\"panel shopcompare\"><h3>🏪 তালিকাভুক্ত শপ দর (গ্রেড/প্যাক যাচাই বাকি)</h3>"
       f"<p class='sub'>Shwapno, Agora, Meena Bazar, Daily Shopping, Unimart — {BN(found)}/{BN(len(SHOPS))} শপের যাচাই করা দর আছে।</p>"
       f"<table class='divtable shoptable'><tr><th>কোথায়</th><th>দর</th><th>সূত্র ও তারিখ</th></tr>{bazar_row}{shop_rows}</table>"
       f"<p class='sub'>সুপারশপ/অনলাইন দর ঢাকার আউটলেটের তালিকাভুক্ত দর — বাজারের দর থেকে আলাদা, আউটলেটভেদে ভিন্ন হতে পারে। যে শপের দর যাচাই করা যায়নি, সেখানে দাম বানিয়ে ধরা হয় না। অফার থাকলে বদলাতে পারে, কেনার আগে যাচাই করুন।</p></div>")
@@ -419,8 +421,8 @@ urls.append("https://bazardam.zerostudio.tech/weekly/")
  "display":"standalone","background_color":"#F7EBD5","theme_color":"#064653","lang":"bn",
  "icons":[{"src":"/assets/icon.svg","sizes":"any","type":"image/svg+xml"}]},ensure_ascii=False))
 (ROOT/"assets/icon.svg").write_text("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='#064653'/><text x='50' y='68' font-size='52' text-anchor='middle'>🧺</text></svg>")
-precache=["/","/weekly/","/ajker-bazar-dam/","/css/style.css","/js/app.js","/js/search.js","/js/data.js","/js/data2.js","/js/data3.js","/js/data4.js","/js/config.js","/js/watch.js","/js/list.js","/js/tools.js","/js/account.js","/js/voice.js","/manifest.webmanifest","/assets/icon.svg"] + ["/assets/art/"+p.name for p in sorted((ROOT/"assets/art").glob("*")) if p.suffix in (".webp",".svg")]
-(ROOT/"sw.js").write_text("const C='bazardam-art-themes-v1',P="+json.dumps(precache)+
+precache=["/","/weekly/","/ajker-bazar-dam/","/css/style.css","/js/app.js","/js/search.js","/js/data.js","/js/data2.js","/js/data3.js","/js/data4.js","/js/config.js","/js/watch.js","/js/list.js","/js/tools.js","/js/analytics.js","/js/weekly.js","/js/account.js","/js/voice.js","/manifest.webmanifest","/assets/icon.svg"] + ["/assets/art/"+p.name for p in sorted((ROOT/"assets/art").glob("*")) if p.suffix in (".webp",".svg")]
+(ROOT/"sw.js").write_text("const C='bazardam-analytics-v6',P="+json.dumps(precache)+
  ";self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(P)).then(()=>self.skipWaiting())));"
  "self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('bazardam-')&&k!==C).map(k=>caches.delete(k)))).then(()=>clients.claim())));"
  "self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;"
