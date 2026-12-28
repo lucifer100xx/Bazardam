@@ -1,3 +1,29 @@
+/* Shared local appearance: loaded on every existing static route. No financial data
+   or account preferences are written by theme changes. */
+(function(){
+ "use strict";
+ const KEY="bd_theme", themes={
+  village:{label:"01 · Village Haat",art:"/assets/art/hero-village-haat.webp",color:"#f7eedc"},
+  intelligence:{label:"04 · Fresh Market Intelligence",art:"/assets/art/hero-market-intelligence.webp",color:"#174634"}
+ };
+ function current(){try{const v=localStorage.getItem(KEY);return Object.hasOwn(themes,v)?v:"village"}catch(_){return "village"}}
+ function apply(v,save=false){v=Object.hasOwn(themes,v)?v:"village";const t=themes[v];document.documentElement.dataset.theme=v;
+  const hero=document.querySelector(".theme-hero .heroimg-art");if(hero&&hero.getAttribute("src")!==t.art)hero.src=t.art;
+  const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=t.color;
+  const sel=document.getElementById("themeSelect");if(sel)sel.value=v;
+  if(save)try{localStorage.setItem(KEY,v)}catch(_){}
+ }
+ apply(current());
+ function mount(){const head=document.querySelector("header.top");if(!head||document.getElementById("themeSelect"))return;
+  const row=document.createElement("div");row.className="themebar noprint";
+  const label=document.createElement("label");label.htmlFor="themeSelect";label.textContent="থিম";
+  const select=document.createElement("select");select.id="themeSelect";select.setAttribute("aria-label","থিম নির্বাচন");
+  Object.entries(themes).forEach(([key,t])=>select.add(new Option(t.label,key)));
+  row.append(label,select);head.after(row);select.addEventListener("change",()=>apply(select.value,true));apply(current());
+ }
+ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",mount,{once:true});else mount();
+ addEventListener("storage",e=>{if(e.key===KEY||e.key===null)apply(current())});
+})();
 /* BazarDam watchlist + price alerts.
    Watchlist lives in localStorage only (bd_watchlist) — there is no account
    system yet, so it does not sync between devices.

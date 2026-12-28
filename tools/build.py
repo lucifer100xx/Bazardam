@@ -175,7 +175,7 @@ def build_weekly():
 <div id="weeklyApp"></div>{body}
 <p class="source"><a href="/">← বাজারদর হোম</a> • সূত্র: TCB ও DAM-এর দৈনিক দর (সংরক্ষিত snapshot)</p>{ZC_FOOTER}</div>
 {bottom_nav("reports")}
-<script src="/js/data.js"></script><script src="/js/data2.js"></script><script src="/js/data3.js"></script><script src="/js/data4.js"></script><script src="/js/weekly.js"></script><script src="/js/watch.js"></script><script src="/js/list.js"></script>
+<script src="/js/data.js"></script><script src="/js/data2.js"></script><script src="/js/data3.js"></script><script src="/js/data4.js"></script><script src="/js/watch.js"></script><script src="/js/list.js"></script>
 </body></html>"""
     (d/"index.html").write_text(page)
     return wd
@@ -419,13 +419,13 @@ urls.append("https://bazardam.zerostudio.tech/weekly/")
  "display":"standalone","background_color":"#F7EBD5","theme_color":"#064653","lang":"bn",
  "icons":[{"src":"/assets/icon.svg","sizes":"any","type":"image/svg+xml"}]},ensure_ascii=False))
 (ROOT/"assets/icon.svg").write_text("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='#064653'/><text x='50' y='68' font-size='52' text-anchor='middle'>🧺</text></svg>")
-precache=["/","/weekly/","/ajker-bazar-dam/","/css/style.css","/js/app.js","/js/search.js","/js/data.js","/js/data2.js","/js/data3.js","/js/data4.js","/js/config.js","/js/watch.js","/js/list.js","/js/tools.js","/js/account.js","/js/voice.js","/js/weekly.js","/manifest.webmanifest","/assets/icon.svg"] + ["/assets/art/"+p.name for p in sorted((ROOT/"assets/art").glob("*")) if p.suffix in (".webp",".svg")]
-(ROOT/"sw.js").write_text("const C='bazardam-v3-review',P="+json.dumps(precache)+
+precache=["/","/weekly/","/ajker-bazar-dam/","/css/style.css","/js/app.js","/js/search.js","/js/data.js","/js/data2.js","/js/data3.js","/js/data4.js","/js/config.js","/js/watch.js","/js/list.js","/js/tools.js","/js/account.js","/js/voice.js","/manifest.webmanifest","/assets/icon.svg"] + ["/assets/art/"+p.name for p in sorted((ROOT/"assets/art").glob("*")) if p.suffix in (".webp",".svg")]
+(ROOT/"sw.js").write_text("const C='bazardam-art-themes-v1',P="+json.dumps(precache)+
  ";self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(P)).then(()=>self.skipWaiting())));"
- "self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==C).map(k=>caches.delete(k)))).then(()=>clients.claim())));"
- "self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;"
- "e.respondWith(fetch(e.request).then(r=>{const cp=r.clone();caches.open(C).then(c=>c.put(e.request,cp));return r})"
- ".catch(()=>caches.match(e.request)))});"
+ "self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('bazardam-')&&k!==C).map(k=>caches.delete(k)))).then(()=>clients.claim())));"
+ "self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;"
+ "e.respondWith(fetch(e.request).then(r=>{if(r.ok){const cp=r.clone();caches.open(C).then(c=>c.put(e.request,cp))}return r})"
+ ".catch(async()=>await caches.match(e.request)||new Response('Offline',{status:503})))});"
  "self.addEventListener('notificationclick',e=>{e.notification.close();"
  "e.waitUntil(clients.matchAll({type:'window',includeUncontrolled:true}).then(cs=>{"
  "for(const c of cs){if('focus'in c){c.navigate('/#watch');return c.focus()}}"
