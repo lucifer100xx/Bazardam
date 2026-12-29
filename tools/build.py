@@ -29,7 +29,7 @@ def bottom_nav(active=""):
     ic=lambda p:f'<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{p}</svg></span>'
     return ('<nav class="bottom" aria-label="প্রধান নেভিগেশন">'
       f'<a{cls("home")} href="/">{ic("<path d=\'M4 11 12 4l8 7v9h-5v-6H9v6H4z\'/>")}হোম</a>'
-      f'<a{cls("reports")} href="/weekly/">{ic("<path d=\'M5 20V10M12 20V4M19 20v-8\'/>")}প্রতিবেদন</a>'
+      f'<a{cls("reports")} href="/weekly/#daily-report">{ic("<path d=\'M5 20V10M12 20V4M19 20v-8\'/>")}প্রতিবেদন</a>'
       f'<a{cls("basket")} href="/#bazarlist"><span class="navicon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 10h14l-1.6 9h-10.8Z"/><path d="M8.5 10 12 4l3.5 6M9 14v3M12 14v3M15 14v3"/></svg><i class="navbadge listbadge" hidden></i></span>ঝুড়ি</a>'
       f'<a{cls("favorites")} href="/#watch">{ic("<path d=\'M12 20s-7-4.6-9-9C1.6 7.6 4 4.5 7.3 4.5c2 0 3.7 1.1 4.7 2.7 1-1.6 2.7-2.7 4.7-2.7C20 4.5 22.4 7.6 21 11c-2 4.4-9 9-9 9Z\'/>")}পছন্দ</a>'
       f'<a{cls("more")} href="/#profile">{ic("<rect x=\'4\' y=\'4\' width=\'7\' height=\'7\' rx=\'1.5\'/><rect x=\'13\' y=\'4\' width=\'7\' height=\'7\' rx=\'1.5\'/><rect x=\'4\' y=\'13\' width=\'7\' height=\'7\' rx=\'1.5\'/><rect x=\'13\' y=\'13\' width=\'7\' height=\'7\' rx=\'1.5\'/>")}আরও</a></nav>')
@@ -93,12 +93,12 @@ def mover_card(r):
       f"<div class='price'><span class='badge {cls}'>{arrow} {bn_pct(r['pct'])}</span></div>"
       f"<button type='button' class='watchbtn' data-watch='{i['slug']}' aria-label='{html.escape(i['name_bn'])} ওয়াচলিস্টে রাখুন/সরান' aria-pressed='false'><span class='wstar'>☆</span></button></div>"
       f"<div class='cardfoot'><span data-listctl='{i['slug']}' data-unit='{html.escape(i['unit'])}' data-variant='card'></span></div></a>")
-def division_daily_html():
+def division_daily_rows():
     f=ROOT/"data/divisions-history.json"
-    if not f.exists(): return ""
+    if not f.exists(): return []
     try: entries=json.loads(f.read_text())
-    except Exception: return ""
-    if len(entries)<2: return ""
+    except Exception: return []
+    if len(entries)<2: return []
     by_slug={i["slug"]:i for i in items}; out=[]
     # latest state per division vs previous different-date state
     states={}
@@ -127,12 +127,70 @@ def division_daily_html():
             i,a,b,pct=r
             return (f"<li><a href='/item/{i['slug']}/'>{html.escape(i['name_bn'])}</a> "
                     f"{range_txt(a)} → <b>{range_txt(b)}</b> ({bn_pct(pct)})</li>")
-        out.append(f"<p class='sub'><b>{html.escape(names.get(key,key))}</b> "
-          f"({bn_date(old['data_date'])} → {bn_date(new['data_date'])}, DAM): "
+        out.append({"key":key,"name":names.get(key,key),
+                    "old_date":old["data_date"],"new_date":new["data_date"],
+                    "up":up,"down":down})
+    return out
+def division_daily_html():
+    out=[]
+    for d in division_daily_rows():
+        up,down=d["up"],d["down"]
+        def line(r):
+            i,a,b,pct=r
+            return (f"<li><a href='/item/{i['slug']}/'>{html.escape(i['name_bn'])}</a> "
+                    f"{range_txt(a)} → <b>{range_txt(b)}</b> ({bn_pct(pct)})</li>")
+        out.append(f"<p class='sub'><b>{html.escape(d['name'])}</b> "
+          f"({bn_date(d['old_date'])} → {bn_date(d['new_date'])}, DAM): "
           f"বাড়লো {BN(len(up))}টি, কমলো {BN(len(down))}টি।</p>"
           + (f"<ul>{''.join(line(r) for r in up[:4])}</ul>" if up else "")
           + (f"<ul>{''.join(line(r) for r in down[:4])}</ul>" if down else ""))
     return "".join(out)
+def daily_dhaka():
+    """Last two Dhaka snapshots diff — single source for weekly + homepage."""
+    snaps=sorted(hist,key=lambda h:str(h.get("date","")))
+    if len(snaps)<2: return None
+    pa,pb=snaps[-2],snaps[-1]; drows=[]
+    for i in items:
+        if i.get("price_kind")=="supershop": continue
+        a=pa.get("items",{}).get(i["slug"]); b=pb.get("items",{}).get(i["slug"])
+        if not a or not b: continue
+        ma,mb=(a[0]+a[1])/2,(b[0]+b[1])/2
+        if ma and mb!=ma: drows.append((i,a,b,(mb-ma)/ma*100))
+    return {"old_date":pa["date"],"new_date":pb["date"],
+            "up":sorted([r for r in drows if r[3]>0],key=lambda r:-r[3]),
+            "down":sorted([r for r in drows if r[3]<0],key=lambda r:r[3])}
+def _daily_line(r):
+    i,a,b,pct=r
+    return (f"<li><a href='/item/{i['slug']}/'>{html.escape(i['name_bn'])}</a> "
+            f"{range_txt(a)} → <b>{range_txt(b)}</b> ({bn_pct(pct)})</li>")
+def homepage_daily_html():
+    d=daily_dhaka()
+    if not d: return ""
+    divs=division_daily_rows()
+    divline=""
+    if divs:
+        latest=max(str(x["new_date"]) for x in divs)
+        parts=[f"{html.escape(x['name'])} বাড়লো {BN(len(x['up']))}টি/কমলো {BN(len(x['down']))}টি"
+               for x in divs]
+        divline=(f"<p class='sub'>বিভাগে (DAM, সর্বশেষ {bn_date(latest)}): "
+                 + " • ".join(parts) + "</p>")
+    return (f"<section class='panel dailyreport homeextra' id='daily-report' aria-label='আজকের দাম বাড়লো কমলো রিপোর্ট'>"
+      f"<div class='dailyhead'><h2>📈 আজকের দাম বাড়লো / কমলো</h2>"
+      f"<a class='go' href='/weekly/#daily-report'>পুরো প্রতিবেদন দেখুন →</a></div>"
+      f"<p class='sub'>ঢাকার বাজার দর, {bn_date(d['old_date'])} → {bn_date(d['new_date'])}: "
+      f"বাড়লো <b>{BN(len(d['up']))}টি</b>, কমলো <b>{BN(len(d['down']))}টি</b> (মাঝদর ধরে, আনুমানিক)।</p>"
+      f"<div class='dailycols'>"
+      + (f"<div><p><b>🔺 বাড়লো</b></p><ul>{''.join(_daily_line(r) for r in d['up'][:5])}</ul></div>" if d['up'] else "")
+      + (f"<div><p><b>🔻 কমলো</b></p><ul>{''.join(_daily_line(r) for r in d['down'][:5])}</ul></div>" if d['down'] else "")
+      + f"</div>{divline}</section>")
+def inject_home_daily():
+    """Homepage daily report generated from same data as weekly (cron-safe)."""
+    f=ROOT/"index.html"; page=f.read_text()
+    start="<!--DAILY-REPORT-START-->"; end="<!--DAILY-REPORT-END-->"
+    if start not in page or end not in page:
+        print("daily report markers missing in index.html"); return
+    pre,rest=page.split(start,1); _,post=rest.split(end,1)
+    f.write_text(pre+start+homepage_daily_html()+end+post)
 def build_weekly():
     wd=weekly_data(); d=ROOT/"weekly"; d.mkdir(exist_ok=True)
     if not wd or not wd["rows"]:
@@ -199,29 +257,17 @@ def build_weekly():
           f"দর রেঞ্জ হলে মাঝামাঝি মান ধরে শতাংশ হিসাব করা। দাম আনুমানিক — বাজারে ভিন্ন হতে পারে।</p></div>")
         # Daily report FIRST (user rule 28 Dec): last two Dhaka snapshots
         # + latest division diffs from divisions-history.json when present.
-        snaps=sorted(hist,key=lambda h:str(h.get("date","")))
+        _dd=daily_dhaka()
         daily_html=""
-        if len(snaps)>=2:
-            pa,pb=snaps[-2],snaps[-1]; drows=[]
-            for i in items:
-                if i.get("price_kind")=="supershop": continue
-                a=pa.get("items",{}).get(i["slug"]); b=pb.get("items",{}).get(i["slug"])
-                if not a or not b: continue
-                ma,mb=(a[0]+a[1])/2,(b[0]+b[1])/2
-                if ma and mb!=ma: drows.append((i,a,b,(mb-ma)/ma*100))
-            dup=sorted([r for r in drows if r[3]>0],key=lambda r:-r[3])
-            ddown=sorted([r for r in drows if r[3]<0],key=lambda r:r[3])
-            def dline(r):
-                i,a,b,pct=r
-                return (f"<li><a href='/item/{i['slug']}/'>{html.escape(i['name_bn'])}</a> "
-                        f"{range_txt(a)} → <b>{range_txt(b)}</b> ({bn_pct(pct)})</li>")
-            daily_html=(f"<div class='panel'><h3>📈 আজকের দাম বাড়লো / কমলো</h3>"
-              f"<p class='sub'>ঢাকার বাজার দর, {bn_date(pa['date'])} → {bn_date(pb['date'])}: "
+        if _dd:
+            dup,ddown=_dd["up"],_dd["down"]; dline=_daily_line
+            daily_html=(f"<div class='panel' id='daily-report'><h3>📈 আজকের দাম বাড়লো / কমলো</h3>"
+              f"<p class='sub'>ঢাকার বাজার দর, {bn_date(_dd['old_date'])} → {bn_date(_dd['new_date'])}: "
               f"বাড়লো <b>{BN(len(dup))}টি</b>, কমলো <b>{BN(len(ddown))}টি</b> (মাঝদর ধরে)।</p>"
               + (f"<p><b>🔺 বাড়লো</b></p><ul>{''.join(dline(r) for r in dup[:11])}</ul>" if dup else "")
               + (f"<p><b>🔻 কমলো</b></p><ul>{''.join(dline(r) for r in ddown[:11])}</ul>" if ddown else "")
               + division_daily_html() + "</div>")
-        body=(f"{daily_html}{honest}<div class='snaptimeline'>{snapchips}</div>{stats}{chart_html}"
+        body=(f"{daily_html}<div class='sec'><h2>📊 সাপ্তাহিক রিপোর্ট</h2></div>{honest}<div class='snaptimeline'>{snapchips}</div>{stats}{chart_html}"
           f"<div class='sec'><h2>🔺 মাঝদর সবচেয়ে বেশি বেড়েছে</h2></div>{risers}"
           f"<div class='sec'><h2>🔻 মাঝদর সবচেয়ে বেশি কমেছে</h2></div>{fallers}"
           f"{cat_html}{method}")
@@ -231,20 +277,20 @@ def build_weekly():
               f"বেড়েছে {BN(len(up))}টির, অপরিবর্তিত {BN(len(flat))}টি। {top_up}{top_down}আনুমানিক দর।")
     page=f"""<!doctype html><html lang="bn"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>সাপ্তাহিক বাজার রিপোর্ট — বাজারদর (BazarDam)</title>
+<title>বাজার প্রতিবেদন — আজকের দাম বাড়লো / কমলো — বাজারদর (BazarDam)</title>
 <meta name="description" content="{html.escape(desc)}">
 <link rel="canonical" href="https://bazardam.zerostudio.tech/weekly/">
-<meta property="og:title" content="সাপ্তাহিক বাজার রিপোর্ট — বাজারদর">
+<meta property="og:title" content="বাজার প্রতিবেদন — আজকের দাম বাড়লো / কমলো — বাজারদর">
 <meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:type" content="website"><meta property="og:url" content="https://bazardam.zerostudio.tech/weekly/">
 <meta name="theme-color" content="#064653"><link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/style.css">
-<script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebPage","name":"সাপ্তাহিক বাজার রিপোর্ট","url":"https://bazardam.zerostudio.tech/weekly/","inLanguage":"bn","description":"{html.escape(desc)}"}}</script>
+<script type="application/ld+json">{{"@context":"https://schema.org","@type":"WebPage","name":"বাজার প্রতিবেদন","url":"https://bazardam.zerostudio.tech/weekly/","inLanguage":"bn","description":"{html.escape(desc)}"}}</script>
 </head><body><div class="wrap">
 <header class="top"><a class="iconbtn" href="/" style="display:grid;place-items:center">←</a>
-<div class="logo">📊</div><div class="brand"><h1 style="font-size:24px">সাপ্তাহিক বাজার রিপোর্ট</h1>
+<div class="logo">📊</div><div class="brand"><h1 style="font-size:24px">বাজার প্রতিবেদন</h1>
 <small>BazarDam • {period}</small></div></header>
 <p class="sub">ঢাকার বাজার দর • {period} • আনুমানিক — বাজারে ভিন্ন হতে পারে</p>
 <div id="weeklyApp"></div><div id="weeklyFallback"><p class="note">ঢাকার দরের মাঝামাঝি মানের পরিবর্তন; এটি মুদ্রাস্ফীতি নয়। পুরোনো দরগুলোর উৎস ও গ্রেডের সমমান নিশ্চিত নয়।</p>{body}</div>
@@ -298,7 +344,7 @@ for _n,_chunk in enumerate(_chunks[1:],2):
   "window.BD_DATA.divisions="+json.dumps(_divisions,ensure_ascii=False,separators=(",",":"))+";"
   "window.BD_DATA.history="+json.dumps(_history,ensure_ascii=False,separators=(",",":"))+";")
 if "--analytics-only" in sys.argv:
-    build_weekly()
+    build_weekly(); inject_home_daily()
     raise SystemExit(0)
 itemdir = ROOT/"item"
 if itemdir.exists(): shutil.rmtree(itemdir)
@@ -490,7 +536,7 @@ def build_today():
 </body></html>"""
     (d/"index.html").write_text(page)
 
-build_weekly()
+build_weekly(); inject_home_daily()
 build_today()
 urls.append("https://bazardam.zerostudio.tech/ajker-bazar-dam/")
 urls.append("https://bazardam.zerostudio.tech/weekly/")
