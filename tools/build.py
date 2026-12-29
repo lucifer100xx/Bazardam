@@ -250,7 +250,7 @@ def build_weekly():
 <div id="weeklyApp"></div><div id="weeklyFallback"><p class="note">ঢাকার দরের মাঝামাঝি মানের পরিবর্তন; এটি মুদ্রাস্ফীতি নয়। পুরোনো দরগুলোর উৎস ও গ্রেডের সমমান নিশ্চিত নয়।</p>{body}</div>
 <p class="source"><a href="/">← বাজারদর হোম</a> • সূত্র: TCB ও DAM-এর দৈনিক দর (সংরক্ষিত snapshot)</p>{ZC_FOOTER}</div>
 {bottom_nav("reports")}
-<script src="/js/data.js"></script><script src="/js/data2.js"></script><script src="/js/data3.js"></script><script src="/js/data4.js"></script><script src="/js/watch.js"></script><script src="/js/list.js"></script><script src="/js/search.js"></script><script src="/js/analytics.js"></script><script src="/js/weekly.js"></script>
+<script src="/js/data.js"></script><script src="/js/data2.js"></script><script src="/js/data3.js"></script><script src="/js/data4.js"></script><script src="/js/data5.js"></script><script src="/js/watch.js"></script><script src="/js/list.js"></script><script src="/js/search.js"></script><script src="/js/analytics.js"></script><script src="/js/weekly.js"></script>
 </body></html>"""
     (d/"index.html").write_text(page)
     return wd
@@ -288,9 +288,15 @@ for i in web["items"]:
 # CLI argument, so each chunk must stay well under the arg-length limit
 _chunks=[web["items"][k::4] for k in range(4)]
 web["items"]=_chunks[0]
+_divisions=web.pop("divisions",[]); _history=web.pop("history",[])
 (ROOT/"js/data.js").write_text("window.BD_DATA="+json.dumps(web,ensure_ascii=False,separators=(",",":"))+";")
 for _n,_chunk in enumerate(_chunks[1:],2):
     (ROOT/f"js/data{_n}.js").write_text("window.BD_DATA.items.push(..."+json.dumps(_chunk,ensure_ascii=False,separators=(",",":"))+");")
+# divisions+history in their own chunk: keeps every js/data*.js small
+# enough for the manual deploy upload argument limit.
+(ROOT/"js/data5.js").write_text(
+  "window.BD_DATA.divisions="+json.dumps(_divisions,ensure_ascii=False,separators=(",",":"))+";"
+  "window.BD_DATA.history="+json.dumps(_history,ensure_ascii=False,separators=(",",":"))+";")
 if "--analytics-only" in sys.argv:
     build_weekly()
     raise SystemExit(0)
@@ -495,7 +501,7 @@ urls.append("https://bazardam.zerostudio.tech/weekly/")
  "display":"standalone","background_color":"#F7EBD5","theme_color":"#064653","lang":"bn",
  "icons":[{"src":"/assets/icon.svg","sizes":"any","type":"image/svg+xml"}]},ensure_ascii=False))
 (ROOT/"assets/icon.svg").write_text("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='#064653'/><text x='50' y='68' font-size='52' text-anchor='middle'>🧺</text></svg>")
-precache=["/","/weekly/","/ajker-bazar-dam/","/css/style.css","/js/app.js","/js/search.js","/js/data.js","/js/data2.js","/js/data3.js","/js/data4.js","/js/config.js","/js/watch.js","/js/list.js","/js/tools.js","/js/analytics.js","/js/weekly.js","/js/account.js","/js/voice.js","/manifest.webmanifest","/assets/icon.svg"] + ["/assets/art/"+p.name for p in sorted((ROOT/"assets/art").glob("*")) if p.suffix in (".webp",".svg")]
+precache=["/","/weekly/","/ajker-bazar-dam/","/css/style.css","/js/app.js","/js/search.js","/js/data.js","/js/data2.js","/js/data3.js","/js/data4.js","/js/data5.js","/js/config.js","/js/watch.js","/js/list.js","/js/tools.js","/js/analytics.js","/js/weekly.js","/js/account.js","/js/voice.js","/manifest.webmanifest","/assets/icon.svg"] + ["/assets/art/"+p.name for p in sorted((ROOT/"assets/art").glob("*")) if p.suffix in (".webp",".svg")]
 (ROOT/"sw.js").write_text("const C='bazardam-analytics-v7',P="+json.dumps(precache)+
  ";self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(P)).then(()=>self.skipWaiting())));"
  "self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('bazardam-')&&k!==C).map(k=>caches.delete(k)))).then(()=>clients.claim())));"

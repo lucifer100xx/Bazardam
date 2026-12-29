@@ -22,7 +22,13 @@ def upload(p):
     return {"file": str(p.relative_to(ROOT)), "sha": sha, "size": len(data)}
 seen = {}
 def upload_once(p):
-    sha = hashlib.sha1(p.read_bytes()).hexdigest()
+    data = p.read_bytes()
+    sha = hashlib.sha1(data).hexdigest()
+    if len(data) > 90000:
+        # Too large to pass as a CLI argument; unchanged large assets
+        # (hero webp) already exist in Vercel from previous deployments
+        # and are referenced by sha in create_deployment.
+        return {"file": str(p.relative_to(ROOT)), "sha": sha, "size": len(data)}
     if sha in seen:
         return {"file": str(p.relative_to(ROOT)), "sha": sha, "size": p.stat().st_size}
     seen[sha] = True
