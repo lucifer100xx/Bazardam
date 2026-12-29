@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-27T15:43:04+06:00",
- "source": "TCB (tcb.gov.bd, 2026-12-27 list) + DAM + supershop (Shwapno/Meena Bazar/Unimart/Daily Shopping, Agora)",
+ "updated_at": "2026-12-29T16:20:00+06:00",
+ "source": "TCB (tcb.gov.bd, 2026-12-29 list) + DAM + supershop (Shwapno/Meena Bazar/Unimart/Daily Shopping, Agora)",
  "source_url": "https://tcb.gov.bd/pages/daily-rmps",
- "data_date": "2026-12-27",
+ "data_date": "2026-12-29",
  "items": [
   {
    "slug": "aromatic-polao-rice-loose",
@@ -17,7 +17,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -33,7 +33,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 140,
@@ -84,7 +84,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 98,
@@ -123,7 +123,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 60,
@@ -173,7 +173,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -189,7 +189,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -205,7 +205,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -221,7 +221,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 52,
@@ -259,7 +259,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 52,
@@ -309,7 +309,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 71,
@@ -347,7 +347,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 71,
@@ -397,7 +397,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -413,7 +413,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "shops": [
     {
@@ -448,12 +448,12 @@
    "unit": "2-litre bottle",
    "price_low": 414,
    "price_high": 414,
-   "change_percent": -2.4,
+   "change_percent": 0.0,
    "previous_price": 424,
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -469,7 +469,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 189,
@@ -520,7 +520,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -536,7 +536,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -552,7 +552,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 220,
@@ -583,14 +583,14 @@
    "name_en": "Red lentils (bold grain)",
    "category": "chal-dal",
    "unit": "kg",
-   "price_low": 90,
+   "price_low": 85,
    "price_high": 100,
-   "change_percent": 0.0,
+   "change_percent": -2.6,
    "previous_price": 90,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-27",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -606,7 +606,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "shops": [
     {
@@ -646,7 +646,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -662,7 +662,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 185,
@@ -701,7 +701,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 100,
@@ -740,7 +740,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 114,
@@ -779,7 +779,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "TCB তালিকায় পুরাতন আলু ৳৩০/কেজি; নতুন আলুর দর বিভাগীয়/DAM তালিকায় আলাদা",
    "supershop": {
     "price_low": 30,
@@ -822,14 +822,14 @@
    "name_en": "Onion (local)",
    "category": "sobji",
    "unit": "kg",
-   "price_low": 40,
+   "price_low": 45,
    "price_high": 60,
-   "change_percent": -20.0,
-   "previous_price": 50,
-   "previous_date": "2026-12-24",
+   "change_percent": 5.0,
+   "previous_price": 40,
+   "previous_date": "2026-12-27",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 45,
@@ -889,7 +889,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 150,
@@ -949,7 +949,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -965,7 +965,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -981,7 +981,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -997,7 +997,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -1013,7 +1013,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -1023,13 +1023,13 @@
    "category": "mosla",
    "unit": "kg",
    "price_low": 140,
-   "price_high": 160,
-   "change_percent": 0.0,
+   "price_high": 150,
+   "change_percent": -3.3,
    "previous_price": 140,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-27",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "shops": [
     {
@@ -1078,7 +1078,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -1094,7 +1094,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -1110,7 +1110,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 900,
@@ -1149,7 +1149,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 2700,
@@ -1191,14 +1191,14 @@
    "name_en": "Green cardamom (small)",
    "category": "mosla",
    "unit": "kg",
-   "price_low": 5000,
+   "price_low": 4800,
    "price_high": 5600,
-   "change_percent": 0.0,
+   "change_percent": -1.9,
    "previous_price": 5000,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-27",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 7480,
@@ -1237,7 +1237,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -1253,7 +1253,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -1269,7 +1269,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 330,
@@ -1320,7 +1320,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 2375,
@@ -1369,7 +1369,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 820,
@@ -1420,7 +1420,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "shops": [
     {
@@ -1460,7 +1460,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 250,
@@ -1511,7 +1511,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)"
   },
   {
@@ -1522,12 +1522,12 @@
    "unit": "kg",
    "price_low": 105,
    "price_high": 110,
-   "change_percent": -4.5,
+   "change_percent": 0.0,
    "previous_price": 110,
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 85,
@@ -1578,7 +1578,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "TCB তালিকায় খেজুর (আজোয়া/ভিআইপি/নূর/বরই) ৳৩৫০–৫৫০/কেজি",
    "supershop": {
     "price_low": 550,
@@ -1629,7 +1629,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 37,
@@ -1679,7 +1679,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 40,
@@ -1723,13 +1723,13 @@
    "category": "sobji",
    "unit": "kg",
    "price_low": 100,
-   "price_high": 140,
-   "change_percent": 0.0,
+   "price_high": 160,
+   "change_percent": 8.3,
    "previous_price": 100,
-   "previous_date": "2026-12-24",
+   "previous_date": "2026-12-27",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 100,
@@ -1779,7 +1779,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 100,
@@ -1830,7 +1830,7 @@
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 68,
@@ -1875,12 +1875,12 @@
    "unit": "hali (4 pieces)",
    "price_low": 42,
    "price_high": 48,
-   "change_percent": 5.0,
+   "change_percent": 0.0,
    "previous_price": 40,
    "previous_date": "2026-12-24",
    "source": "TCB daily retail price list (tcb.gov.bd)",
    "source_url": "https://tcb.gov.bd/pages/daily-rmps",
-   "source_date": "2026-12-27",
+   "source_date": "2026-12-29",
    "note": "ঢাকা মহানগরীর খুচরা বাজারদর, সর্বনিম্ন–সর্বোচ্চ (TCB দৈনিক তালিকা)",
    "supershop": {
     "price_low": 44,
