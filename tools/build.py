@@ -146,7 +146,7 @@ def division_daily_html():
           + (f"<ul>{''.join(line(r) for r in down[:4])}</ul>" if down else ""))
     return "".join(out)
 def daily_dhaka():
-    """Last two Dhaka snapshots diff — single source for weekly + homepage."""
+    """Last two Dhaka snapshots diff — daily report inside প্রতিবেদন (/weekly/) only."""
     snaps=sorted(hist,key=lambda h:str(h.get("date","")))
     if len(snaps)<2: return None
     pa,pb=snaps[-2],snaps[-1]; drows=[]
@@ -163,34 +163,6 @@ def _daily_line(r):
     i,a,b,pct=r
     return (f"<li><a href='/item/{i['slug']}/'>{html.escape(i['name_bn'])}</a> "
             f"{range_txt(a)} → <b>{range_txt(b)}</b> ({bn_pct(pct)})</li>")
-def homepage_daily_html():
-    d=daily_dhaka()
-    if not d: return ""
-    divs=division_daily_rows()
-    divline=""
-    if divs:
-        latest=max(str(x["new_date"]) for x in divs)
-        parts=[f"{html.escape(x['name'])} বাড়লো {BN(len(x['up']))}টি/কমলো {BN(len(x['down']))}টি"
-               for x in divs]
-        divline=(f"<p class='sub'>বিভাগে (DAM, সর্বশেষ {bn_date(latest)}): "
-                 + " • ".join(parts) + "</p>")
-    return (f"<section class='panel dailyreport homeextra' id='daily-report' aria-label='আজকের দাম বাড়লো কমলো রিপোর্ট'>"
-      f"<div class='dailyhead'><h2>📈 আজকের দাম বাড়লো / কমলো</h2>"
-      f"<a class='go' href='/weekly/#daily-report'>পুরো প্রতিবেদন দেখুন →</a></div>"
-      f"<p class='sub'>ঢাকার বাজার দর, {bn_date(d['old_date'])} → {bn_date(d['new_date'])}: "
-      f"বাড়লো <b>{BN(len(d['up']))}টি</b>, কমলো <b>{BN(len(d['down']))}টি</b> (মাঝদর ধরে, আনুমানিক)।</p>"
-      f"<div class='dailycols'>"
-      + (f"<div><p><b>🔺 বাড়লো</b></p><ul>{''.join(_daily_line(r) for r in d['up'][:5])}</ul></div>" if d['up'] else "")
-      + (f"<div><p><b>🔻 কমলো</b></p><ul>{''.join(_daily_line(r) for r in d['down'][:5])}</ul></div>" if d['down'] else "")
-      + f"</div>{divline}</section>")
-def inject_home_daily():
-    """Homepage daily report generated from same data as weekly (cron-safe)."""
-    f=ROOT/"index.html"; page=f.read_text()
-    start="<!--DAILY-REPORT-START-->"; end="<!--DAILY-REPORT-END-->"
-    if start not in page or end not in page:
-        print("daily report markers missing in index.html"); return
-    pre,rest=page.split(start,1); _,post=rest.split(end,1)
-    f.write_text(pre+start+homepage_daily_html()+end+post)
 def build_weekly():
     wd=weekly_data(); d=ROOT/"weekly"; d.mkdir(exist_ok=True)
     if not wd or not wd["rows"]:
@@ -344,7 +316,7 @@ for _n,_chunk in enumerate(_chunks[1:],2):
   "window.BD_DATA.divisions="+json.dumps(_divisions,ensure_ascii=False,separators=(",",":"))+";"
   "window.BD_DATA.history="+json.dumps(_history,ensure_ascii=False,separators=(",",":"))+";")
 if "--analytics-only" in sys.argv:
-    build_weekly(); inject_home_daily()
+    build_weekly()
     raise SystemExit(0)
 itemdir = ROOT/"item"
 if itemdir.exists(): shutil.rmtree(itemdir)
@@ -536,7 +508,7 @@ def build_today():
 </body></html>"""
     (d/"index.html").write_text(page)
 
-build_weekly(); inject_home_daily()
+build_weekly()
 build_today()
 urls.append("https://bazardam.zerostudio.tech/ajker-bazar-dam/")
 urls.append("https://bazardam.zerostudio.tech/weekly/")
