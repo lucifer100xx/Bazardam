@@ -6,7 +6,7 @@
 
 ## Features
 - **২২৩টি পণ্য** (21 Dec 2026 scale-up): বাজার দর + সুপারশপ-মূল পণ্য (প্যাকেটজাত খাবার, ঘরোয়া পণ্য, দুধ, ফল, মাছ ইত্যাদি; `price_kind: supershop`, কার্ডে 🏪 চিহ্নিত — বাজারের দর বলে চালানো হয় না)
-- **সুপারশপ রেফারেন্স দর** ১৯৬টি পণ্যে (`supershop` field: Shwapno ৭২টি / Meena Bazar / Unimart / Daily Shopping, shop + date label সহ); ঘরোয়া পণ্যের দর Shwapno official online listing থেকে, বাকি সুপারশপ দর BazarPlan পুনঃপ্রকাশ থেকে (estimate নেওয়া হয় না)
+- **সুপারশপ রেফারেন্স দর** ১৯৬টি পণ্যে (`supershop` field: Shwapno ৭২টি / Meena Bazar / Unimart / Daily Shopping, shop + date label সহ); ঘরোয়া পণ্যের দর Shwapno official online listing থেকে, বাকি সুপারশপ দর অফিসিয়াল সুপারশপ সাইটের তালিকা থেকে (estimate নেওয়া হয় না)
 - **বিভাগভিত্তিক দর** — ৮ বিভাগ (ময়মনসিংহ: DAM মেছুয়া বাজার ২৯ নভে ২০২৬, Smart Bazar BD পুনঃপ্রকাশ, ১৪টি পণ্য, পুরনো তারিখ label সহ); যে পণ্যের বিভাগীয় দর নেই সেটা ঢাকার দর বলে label করা থাকে, কখনো বিভাগীয় দর বলে চালানো হয় না
 - **দর বাড়া/কমা alert**, **বাজার তালিকা + মোট খরচ**, **সাপ্তাহিক রিপোর্ট chart** (`weekly/`)
 - Search, category filter, প্রতি পণ্যের আলাদা SEO page (`item/<slug>/`), দরের history chart
@@ -26,7 +26,7 @@
 ## Data sources
 - **TCB** (Trading Corporation of Bangladesh) ও **DAM** (Department of Agricultural Marketing) — মূল বাজার দর
 - বিভাগীয় দর: DAM জেলা/বিভাগীয় অফিসের daily ticker (`dam.<district>.gov.bd` / `dam.<division>div.gov.bd`); Chattogram CTG Seba-র DAM পুনঃপ্রকাশ থেকে
-- সুপারশপ দর: BazarPlan (https://bazarplan.vercel.app/en/prices/) পুনঃপ্রকাশ থেকে — BazarPlan-এর estimate কখনো নেওয়া হয় না, শুধু shop-listed দর
+- সুপারশপ দর: অফিসিয়াল সুপারশপ সাইট থেকে (Shwapno shwapno.com, Agora agorasuperstores.com, Meena Bazar meenabazaronline.com, Daily Shopping dailyshoppingbd.com, Unimart unimart.online) — তৃতীয় পক্ষের aggregator-এর নাম/লিংক সাইটে থাকে না, estimate কখনো নেওয়া হয় না, শুধু shop-listed দর
 - তেলাপিয়া যোগ হয়নি: 21 Dec-এ ঢাকার সরকারি/সুপারশপ দর listed source-এ ছিল না (শুধু estimate ছিল)
 
 সব দরই আনুমানিক — বাজারে দর জায়গা ও সময় অনুযায়ী বদলায়। প্রতিটি দরের পাশে source ও তারিখ দেওয়া থাকে।
@@ -46,7 +46,7 @@
 - `vercel.json` — `cleanUrls` + `trailingSlash`
 
 ## Daily update
-1. সর্বশেষ TCB/DAM দর + BazarPlan সুপারশপ রেফারেন্স + Shwapno official household/packaged দর `data/prices.json`-এ বসাও (`price_kind`/`supershop` label সৎ রাখো); বিভাগীয় দর `data/divisions.json`-এ refresh করো
+1. সর্বশেষ TCB/DAM দর + অফিসিয়াল সুপারশপ রেফারেন্স + Shwapno official household/packaged দর `data/prices.json`-এ বসাও (`price_kind`/`supershop` label সৎ রাখো); বিভাগীয় দর `data/divisions.json`-এ refresh করো
 1a. **বিভাগীয় দর refresh (প্রতিদিনের cron-এর কাজ):** DAM বিভাগীয় ticker থেকে `data/divisions.json` আপডেট করো (প্রতি বিভাগের source + data_date সৎ রাখো; ময়মনসিংহের মতো পুরনো হলে পুরনো তারিখই থাকবে, নতুন দর না পেলে বানাবে না)
 1b. **অফার refresh (প্রতিদিনের cron-এর কাজ):** Shwapno (ও অন্য সুপারশপ) official listing-এ যেসব পণ্যে নিয়মিত দাম ও অফার দাম দুটোই দেখা যায়, শুধু সেগুলোর `supershop.regular_price` + `supershop.source_date` (যাচাইয়ের তারিখ) বসাও; অফার শেষ হলে `regular_price` সরিয়ে দাও। মেয়াদ শুধু listing-এ স্পষ্ট লেখা থাকলেই `supershop.offer_expires`-এ বসাবে — কখনো অনুমান করে মেয়াদ/ছাড় বানাবে না। যাচাই করা না গেলে পুরনো অফার পুরনো তারিখ label নিয়েই থাকবে
 2. `data/history.json`-এ আজকের snapshot যোগ করো

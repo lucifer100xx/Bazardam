@@ -143,6 +143,22 @@ def main():
         else:
             print(key, "MoA", used_date, "older than stored",
                   d["data_date"], "; kept stored")
+    # Preserve division snapshots so the daily বাড়লো/কমলো report can
+    # diff the last two states per division (never rewrite history).
+    hist_file = ROOT / "data/divisions-history.json"
+    try:
+        entries = json.loads(hist_file.read_text())
+    except Exception:
+        entries = []
+    state = {"recorded_at": datetime.datetime.now(
+        datetime.timezone(datetime.timedelta(hours=6))).isoformat(timespec="seconds"),
+        "divisions": [{"key": d["key"], "data_date": d.get("data_date"),
+                       "items": d.get("items", {})} for d in dv["divisions"]]}
+    sig = json.dumps(state["divisions"], sort_keys=True, ensure_ascii=False)
+    if not entries or json.dumps(entries[-1].get("divisions"), sort_keys=True,
+                                 ensure_ascii=False) != sig:
+        entries.append(state)
+        hist_file.write_text(json.dumps(entries, ensure_ascii=False, indent=1))
     dv["updated_at"] = datetime.datetime.now(
         datetime.timezone(datetime.timedelta(hours=6))).isoformat(timespec="seconds")
     (ROOT / "data/divisions.json").write_text(

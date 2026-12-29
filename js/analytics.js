@@ -92,7 +92,7 @@ function offerComparable(item,shop){
 function basketChart(points){
  const bn=v=>String(v).replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]),ok=points.filter(p=>p.mid!==null);
  if(!ok.length)return '<p class="sub">দুটি উপকরণের একই দিনের দর নেই।</p>';
- const W=560,H=196,L=54,R=24,T=22,B=32,lo=Math.min(...ok.map(p=>p.low)),hi=Math.max(...ok.map(p=>p.high)),pad=Math.max(5,(hi-lo)*.12),min=lo-pad,max=hi+pad;
+ const W=560,H=196,L=86,R=24,T=22,B=32,lo=Math.min(...ok.map(p=>p.low)),hi=Math.max(...ok.map(p=>p.high)),pad=Math.max(5,(hi-lo)*.12),min=lo-pad,max=hi+pad;
  const X=i=>L+i*(W-L-R)/Math.max(1,points.length-1),Y=v=>T+(max-v)/(max-min)*(H-T-B);
  let segments=[],line=[];points.forEach((p,i)=>{if(p.mid===null){if(line.length)segments.push(line);line=[]}else line.push(X(i)+","+Y(p.mid))});if(line.length)segments.push(line);
  const last=ok.at(-1),ticks=[...new Set([0,Math.floor((points.length-1)/2),points.length-1])];

@@ -27,6 +27,20 @@ for slug, entries in collected.get("items", {}).items():
             print("skip stale", slug, e["shop"], e.get("date")); skipped += 1; continue
         if "unit unstated" in (e.get("pack") or ""):
             print("skip unit-unstated", slug, e["shop"]); skipped += 1; continue
+        # Official-link guard (user rule 28 Dec): aggregator URLs never
+        # reach the site; known shops link to their official store only.
+        OFFICIAL = {"Shwapno": "https://shwapno.com/",
+                    "Agora": "https://agorasuperstores.com/",
+                    "Meena Bazar": "https://meenabazaronline.com/",
+                    "Daily Shopping": "https://dailyshoppingbd.com/",
+                    "Unimart": "https://unimart.online/",
+                    "Chaldal": "https://chaldal.com/"}
+        url = str(e.get("source_url", ""))
+        if "bazar"+"plan" in url.lower() or not url.startswith("https://"):
+            url = OFFICIAL.get(e["shop"], "")
+            if not url:
+                print("skip non-official url", slug, e["shop"]); skipped += 1; continue
+        e = dict(e, source_url=url)
         m = re.search(r"\d{4}-\d{2}-\d{2}", str(e.get("date", "")))
         price = round(float(e["price_per_unit"]))
         shops[e["shop"]] = {

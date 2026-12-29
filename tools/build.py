@@ -5,6 +5,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 data = json.loads((ROOT/"data/prices.json").read_text())
 hist = json.loads((ROOT/"data/history.json").read_text()) if (ROOT/"data/history.json").exists() else []
 items = data["items"]
+# Regression guard (user rule 28 Dec 2026): no third-party aggregator
+# name/link anywhere in published data; supershop links official only.
+_blob=json.dumps(data,ensure_ascii=False).lower()
+assert "bazar"+"plan" not in _blob, "aggregator name/link in prices.json - fix data before build"
 divdata = json.loads((ROOT/"data/divisions.json").read_text()) if (ROOT/"data/divisions.json").exists() else {"divisions":[]}
 data["divisions"] = divdata.get("divisions", [])
 data["history"] = hist
@@ -34,11 +38,17 @@ def chart(slug):
     pts=[(h["date"],h["items"][slug]) for h in hist if slug in h.get("items",{})]
     if len(pts)<2: return "<p class='sub'>ইতিহাস তৈরি হচ্ছে — প্রতিদিনের আপডেটে চার্ট বড় হবে।</p>"
     vals=[(a+b)/2 for _,(a,b) in pts]; lo,hi=min(vals),max(vals); rng=(hi-lo) or 1
-    W,H=320,110; xy=[(20+k*(W-40)/(len(vals)-1), H-15-(v-lo)/rng*(H-35)) for k,v in enumerate(vals)]
+    W,H,L,R,T,B=360,120,64,12,10,18
+    xy=[(L+k*(W-L-R)/(len(vals)-1), T+(hi-v)/rng*(H-T-B)) for k,v in enumerate(vals)]
     line=" ".join(f"{x:.0f},{y:.0f}" for x,y in xy)
     dots="".join(f"<circle cx='{x:.0f}' cy='{y:.0f}' r='4' fill='#064653'/>" for x,y in xy)
-    labels="".join(f"<text x='{x:.0f}' y='{H-1}' font-size='9' text-anchor='middle' fill='#63796a'>{d[5:]}</text>" for (d,_),(x,y) in zip(pts,xy))
-    return f"<p class='sub'>সর্বনিম্ন মাঝামাঝি {range_txt((min(vals),min(vals)))} • সর্বোচ্চ {range_txt((max(vals),max(vals)))} • {BN(len(pts))}টি snapshot (অনুপস্থিত দিন বানানো হয়নি)</p><svg role='img' aria-label='দামের ইতিহাস চার্ট' viewBox='0 0 {W} {H}' width='100%'><polyline points='{line}' fill='none' stroke='#064653' stroke-width='3'/>{dots}{labels}</svg>"
+    labels="".join(f"<text x='{x:.0f}' y='{H-2}' font-size='9' text-anchor='middle' fill='#63796a'>{BN(d[5:])}</text>" for (d,_),(x,y) in zip(pts,xy))
+    axis=""
+    for v in sorted({hi,(hi+lo)/2,lo},reverse=True):
+        y=T+(hi-v)/rng*(H-T-B)
+        axis+=(f"<line x1='{L}' x2='{W-R}' y1='{y:.0f}' y2='{y:.0f}' stroke='#d8e2d5'/>"
+               f"<text x='{L-4}' y='{y+3:.0f}' font-size='9' text-anchor='end' fill='#63796a'>৳{BN(round(v))}</text>")
+    return f"<p class='sub'>সর্বনিম্ন মাঝামাঝি {range_txt((min(vals),min(vals)))} • সর্বোচ্চ {range_txt((max(vals),max(vals)))} • {BN(len(pts))}টি snapshot (অনুপস্থিত দিন বানানো হয়নি)</p><svg role='img' aria-label='দামের ইতিহাস চার্ট' viewBox='0 0 {W} {H}' width='100%'>{axis}<polyline points='{line}' fill='none' stroke='#064653' stroke-width='3'/>{dots}{labels}</svg>"
 # ---- weekly report (সাপ্তাহিক বাজার রিপোর্ট) from history.json snapshots only ----
 BN_MONTHS=["জানুয়ারি","ফেব্রুয়ারি","মার্চ","এপ্রিল","মে","জুন","জুলাই","আগস্ট","সেপ্টেম্বর","অক্টোবর","নভেম্বর","ডিসেম্বর"]
 def bn_date(s):
@@ -83,6 +93,46 @@ def mover_card(r):
       f"<div class='price'><span class='badge {cls}'>{arrow} {bn_pct(r['pct'])}</span></div>"
       f"<button type='button' class='watchbtn' data-watch='{i['slug']}' aria-label='{html.escape(i['name_bn'])} ওয়াচলিস্টে রাখুন/সরান' aria-pressed='false'><span class='wstar'>☆</span></button></div>"
       f"<div class='cardfoot'><span data-listctl='{i['slug']}' data-unit='{html.escape(i['unit'])}' data-variant='card'></span></div></a>")
+def division_daily_html():
+    f=ROOT/"data/divisions-history.json"
+    if not f.exists(): return ""
+    try: entries=json.loads(f.read_text())
+    except Exception: return ""
+    if len(entries)<2: return ""
+    by_slug={i["slug"]:i for i in items}; out=[]
+    # latest state per division vs previous different-date state
+    states={}
+    for e in entries:
+        for d in e.get("divisions",[]):
+            states.setdefault(d["key"],[]).append(d)
+    names={d["key"]:d.get("name_bn",d["key"]) for d in data["divisions"]}
+    for key,ds in states.items():
+        if key=="dhaka" or len(ds)<2: continue
+        new=ds[-1]; old=None
+        for d in reversed(ds[:-1]):
+            if str(d.get("data_date"))<str(new.get("data_date")): old=d; break
+        if not old: continue
+        rows=[]
+        for slug,p in (new.get("items") or {}).items():
+            q=(old.get("items") or {}).get(slug)
+            if not q: continue
+            a=[q["price_low"],q["price_high"]]; b=[p["price_low"],p["price_high"]]
+            ma,mb=(a[0]+a[1])/2,(b[0]+b[1])/2
+            if ma and mb!=ma and slug in by_slug:
+                rows.append((by_slug[slug],a,b,(mb-ma)/ma*100))
+        if not rows: continue
+        up=sorted([r for r in rows if r[3]>0],key=lambda r:-r[3])
+        down=sorted([r for r in rows if r[3]<0],key=lambda r:r[3])
+        def line(r):
+            i,a,b,pct=r
+            return (f"<li><a href='/item/{i['slug']}/'>{html.escape(i['name_bn'])}</a> "
+                    f"{range_txt(a)} → <b>{range_txt(b)}</b> ({bn_pct(pct)})</li>")
+        out.append(f"<p class='sub'><b>{html.escape(names.get(key,key))}</b> "
+          f"({bn_date(old['data_date'])} → {bn_date(new['data_date'])}, DAM): "
+          f"বাড়লো {BN(len(up))}টি, কমলো {BN(len(down))}টি।</p>"
+          + (f"<ul>{''.join(line(r) for r in up[:4])}</ul>" if up else "")
+          + (f"<ul>{''.join(line(r) for r in down[:4])}</ul>" if down else ""))
+    return "".join(out)
 def build_weekly():
     wd=weekly_data(); d=ROOT/"weekly"; d.mkdir(exist_ok=True)
     if not wd or not wd["rows"]:
@@ -147,7 +197,31 @@ def build_weekly():
           f"<b>{BN(excl)}টি বাদ</b> দেওয়া হয়েছে — {BN(wd['excl_shop'])}টি সুপারশপ-দরের পণ্য (বাজার দর নয় বলে সাপ্তাহিক তুলনায় রাখা হয়নি) "
           f"আর {BN(wd['excl_missing'])}টি পণ্যের শুরুর দিনের দর সংরক্ষিত তথ্যে নেই (নতুন যোগ হওয়া পণ্য)। "
           f"দর রেঞ্জ হলে মাঝামাঝি মান ধরে শতাংশ হিসাব করা। দাম আনুমানিক — বাজারে ভিন্ন হতে পারে।</p></div>")
-        body=(f"{honest}<div class='snaptimeline'>{snapchips}</div>{stats}{chart_html}"
+        # Daily report FIRST (user rule 28 Dec): last two Dhaka snapshots
+        # + latest division diffs from divisions-history.json when present.
+        snaps=sorted(hist,key=lambda h:str(h.get("date","")))
+        daily_html=""
+        if len(snaps)>=2:
+            pa,pb=snaps[-2],snaps[-1]; drows=[]
+            for i in items:
+                if i.get("price_kind")=="supershop": continue
+                a=pa.get("items",{}).get(i["slug"]); b=pb.get("items",{}).get(i["slug"])
+                if not a or not b: continue
+                ma,mb=(a[0]+a[1])/2,(b[0]+b[1])/2
+                if ma and mb!=ma: drows.append((i,a,b,(mb-ma)/ma*100))
+            dup=sorted([r for r in drows if r[3]>0],key=lambda r:-r[3])
+            ddown=sorted([r for r in drows if r[3]<0],key=lambda r:r[3])
+            def dline(r):
+                i,a,b,pct=r
+                return (f"<li><a href='/item/{i['slug']}/'>{html.escape(i['name_bn'])}</a> "
+                        f"{range_txt(a)} → <b>{range_txt(b)}</b> ({bn_pct(pct)})</li>")
+            daily_html=(f"<div class='panel'><h3>📈 আজকের দাম বাড়লো / কমলো</h3>"
+              f"<p class='sub'>ঢাকার বাজার দর, {bn_date(pa['date'])} → {bn_date(pb['date'])}: "
+              f"বাড়লো <b>{BN(len(dup))}টি</b>, কমলো <b>{BN(len(ddown))}টি</b> (মাঝদর ধরে)।</p>"
+              + (f"<p><b>🔺 বাড়লো</b></p><ul>{''.join(dline(r) for r in dup[:11])}</ul>" if dup else "")
+              + (f"<p><b>🔻 কমলো</b></p><ul>{''.join(dline(r) for r in ddown[:11])}</ul>" if ddown else "")
+              + division_daily_html() + "</div>")
+        body=(f"{daily_html}{honest}<div class='snaptimeline'>{snapchips}</div>{stats}{chart_html}"
           f"<div class='sec'><h2>🔺 মাঝদর সবচেয়ে বেশি বেড়েছে</h2></div>{risers}"
           f"<div class='sec'><h2>🔻 মাঝদর সবচেয়ে বেশি কমেছে</h2></div>{fallers}"
           f"{cat_html}{method}")
@@ -422,7 +496,7 @@ urls.append("https://bazardam.zerostudio.tech/weekly/")
  "icons":[{"src":"/assets/icon.svg","sizes":"any","type":"image/svg+xml"}]},ensure_ascii=False))
 (ROOT/"assets/icon.svg").write_text("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='#064653'/><text x='50' y='68' font-size='52' text-anchor='middle'>🧺</text></svg>")
 precache=["/","/weekly/","/ajker-bazar-dam/","/css/style.css","/js/app.js","/js/search.js","/js/data.js","/js/data2.js","/js/data3.js","/js/data4.js","/js/config.js","/js/watch.js","/js/list.js","/js/tools.js","/js/analytics.js","/js/weekly.js","/js/account.js","/js/voice.js","/manifest.webmanifest","/assets/icon.svg"] + ["/assets/art/"+p.name for p in sorted((ROOT/"assets/art").glob("*")) if p.suffix in (".webp",".svg")]
-(ROOT/"sw.js").write_text("const C='bazardam-analytics-v6',P="+json.dumps(precache)+
+(ROOT/"sw.js").write_text("const C='bazardam-analytics-v7',P="+json.dumps(precache)+
  ";self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(P)).then(()=>self.skipWaiting())));"
  "self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('bazardam-')&&k!==C).map(k=>caches.delete(k)))).then(()=>clients.claim())));"
  "self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;"

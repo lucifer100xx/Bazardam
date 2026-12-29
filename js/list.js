@@ -11,12 +11,14 @@
 "use strict";
 const KEY="bd_bazar_list";
 const BN=n=>String(n).replace(/\d/g,d=>"০১২৩৪৫৬৭৮৯"[d]);
-/* Unit-aware quantity rules: kg/litre step by 0.5 (আধা কেজি/লিটার is normal
-   at the bazar); hali/piece/bottle are whole units. */
+/* Unit-aware quantity rules (user rule 28 Dec): kg/litre step by 0.25
+   (250 গ্রাম/মিলি থেকে, ১-এর নিচে গ্রাম/মিলি label); kg packet, hali,
+   piece and bottle are whole units. */
 function unitInfo(unit){
   const u=String(unit||"");
-  if(u.startsWith("kg"))return{step:0.5,min:0.5,def:1,label:"কেজি",per:"প্রতি কেজি"};
-  if(u==="litre")return{step:0.5,min:0.5,def:1,label:"লিটার",per:"প্রতি লিটার"};
+  if(u==="kg")return{step:0.25,min:0.25,def:1,label:"কেজি",per:"প্রতি কেজি",sub:"গ্রাম"};
+  if(u==="litre")return{step:0.25,min:0.25,def:1,label:"লিটার",per:"প্রতি লিটার",sub:"মিলি"};
+  if(u.startsWith("kg"))return{step:1,min:1,def:1,label:"প্যাকেট",per:"প্রতি প্যাকেট"};
   if(u.startsWith("hali"))return{step:1,min:1,def:1,label:"হালি",per:"প্রতি হালি (৪টি)"};
   if(u==="piece")return{step:1,min:1,def:1,label:"পিস",per:"প্রতি পিস"};
   const m=u.match(/^(\d+)-litre bottle$/);
@@ -24,6 +26,7 @@ function unitInfo(unit){
   return{step:1,min:1,def:1,label:u,per:"প্রতি "+u}}
 function qtyText(qty,unit){
   const ui=unitInfo(unit);
+  if(ui.sub&&qty<1)return BN(Math.round(qty*1000))+" "+ui.sub;
   const n=Number.isInteger(qty)?String(qty):String(qty).replace(".",",");
   return BN(n).replace(",",".")+" "+ui.label}
 function money(n){return "৳"+BN(Math.round(n))}

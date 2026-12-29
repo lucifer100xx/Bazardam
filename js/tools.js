@@ -479,10 +479,11 @@ function qtyHuman(qty,unit){
   if(unit==="piece")return BN(round2(qty))+" পিস";
   return BN(round2(qty))+" "+unit}
 function qtyInputSpec(unit){ /* editable input unit + factor to catalogue unit */
-  if(unit==="kg"||unit==="kg (packet)")return {label:"গ্রাম",factor:1000,step:10};
-  if(unit==="litre")return {label:"মিলি",factor:1000,step:10};
+  if(unit==="kg")return {label:"গ্রাম",factor:1000,step:250};
+  if(unit==="litre")return {label:"মিলি",factor:1000,step:250};
+  if(unit==="kg (packet)")return {label:"প্যাকেট",factor:1,step:1};
   if(unit==="hali (4 pieces)")return {label:"টি",factor:4,step:1};
-  return {label:"পিস",factor:1,step:0.5}}
+  return {label:"পিস",factor:1,step:1}}
 function recipeShareText(data,key,servings,qtyOverrides){
   const c=recipeCalc(data,key,servings,qtyOverrides);
   const lines=[`${c.recipe.icon} ${c.recipe.name_bn} — ${BN(c.servings)} জনের খরচ (বাজারদর)`,
