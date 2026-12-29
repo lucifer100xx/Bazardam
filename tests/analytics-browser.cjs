@@ -20,6 +20,12 @@ try{
  await p.evaluate(()=>show("profile"));await p.locator("#authEmail").fill("qa@example.invalid");await p.locator("#authPw").fill("1234567");await p.locator("#signUpBtn").click();assert.match(await p.locator("#accountMsg").innerText(),/৮ অক্ষর/);assert.equal(authRequests.length,0);
  assert.equal(await p.evaluate(async()=>{try{await BDAuth.signUp("qa@example.invalid","short");return false}catch(e){return e.message.includes("৮")}}),true);
  await p.goto(url+"/weekly/");await p.locator("#weeklyStart").waitFor();assert.equal(await p.locator("#weeklyFallback").isVisible(),false);
+ assert.equal(await p.locator('[data-days="1"]').getAttribute("aria-pressed"),"true");
+ assert.equal(await p.locator("#daily-report").isVisible(),true);
+ assert.match(await p.locator("#daily-report").innerText(),/আজকের দাম বাড়লো \/ কমলো/);
+ assert.match(await p.locator("#weeklySummary").innerText(),/দাম বাড়লো/);
+ assert.equal(await p.locator("#weeklyStart").inputValue(),"2026-12-26");assert.equal(await p.locator("#weeklyEnd").inputValue(),"2026-12-27");
+ await p.locator('[data-days="7"]').click();assert.equal(await p.locator("#daily-report").isVisible(),false);
  assert.match(await p.locator("#weeklySummary").innerText(),/৬৮\/৬৯/);assert.match(await p.locator("#weeklySummary").innerText(),/১০.৩%/);
  await p.locator('[data-days="90"]').click();assert.match(await p.locator("#weeklyPeriod").innerText(),/পূর্ণ ৯০/);assert.match(await p.locator("#weeklyBasket").innerText(),/৯০ দিনের দর/);
  await p.locator('[data-days="7"]').click();await p.locator("#weeklySearch").fill("alu");assert.match(await p.locator("#weeklyRows").innerText(),/আলু/);

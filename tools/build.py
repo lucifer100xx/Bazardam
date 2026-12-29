@@ -168,7 +168,7 @@ def build_weekly():
     if not wd or not wd["rows"]:
         body=("<div class='emptybox'><div class='big'>📊</div><h3>এখনো যথেষ্ট তথ্য জমেনি</h3>"
               "<p>প্রতিদিনের দর আপডেট জমলে এখানে সাপ্তাহিক রিপোর্ট তৈরি হবে।</p></div>")
-        period="তথ্য জমছে"; desc="বাজারদরের সাপ্তাহিক বাজার রিপোর্ট — তথ্য জমছে।"
+        period="তথ্য জমছে"; desc="বাজারদরের সাপ্তাহিক বাজার রিপোর্ট — তথ্য জমছে।"; daily_html=""
     else:
         rows=wd["rows"]; first,last=wd["first"],wd["last"]
         up=sorted([r for r in rows if r["pct"]>0],key=lambda r:-r["pct"])
@@ -239,7 +239,7 @@ def build_weekly():
               + (f"<p><b>🔺 বাড়লো</b></p><ul>{''.join(dline(r) for r in dup[:11])}</ul>" if dup else "")
               + (f"<p><b>🔻 কমলো</b></p><ul>{''.join(dline(r) for r in ddown[:11])}</ul>" if ddown else "")
               + division_daily_html() + "</div>")
-        body=(f"{daily_html}<div class='sec'><h2>📊 সাপ্তাহিক রিপোর্ট</h2></div>{honest}<div class='snaptimeline'>{snapchips}</div>{stats}{chart_html}"
+        body=(f"<div class='sec'><h2>📊 সাপ্তাহিক রিপোর্ট</h2></div>{honest}<div class='snaptimeline'>{snapchips}</div>{stats}{chart_html}"
           f"<div class='sec'><h2>🔺 মাঝদর সবচেয়ে বেশি বেড়েছে</h2></div>{risers}"
           f"<div class='sec'><h2>🔻 মাঝদর সবচেয়ে বেশি কমেছে</h2></div>{fallers}"
           f"{cat_html}{method}")
@@ -265,7 +265,7 @@ def build_weekly():
 <div class="logo">📊</div><div class="brand"><h1 style="font-size:24px">বাজার প্রতিবেদন</h1>
 <small>BazarDam • {period}</small></div></header>
 <p class="sub">ঢাকার বাজার দর • {period} • আনুমানিক — বাজারে ভিন্ন হতে পারে</p>
-<div id="weeklyApp"></div><div id="weeklyFallback"><p class="note">ঢাকার দরের মাঝামাঝি মানের পরিবর্তন; এটি মুদ্রাস্ফীতি নয়। পুরোনো দরগুলোর উৎস ও গ্রেডের সমমান নিশ্চিত নয়।</p>{body}</div>
+<div id="weeklyApp"></div>{daily_html}<div id="weeklyFallback"><p class="note">ঢাকার দরের মাঝামাঝি মানের পরিবর্তন; এটি মুদ্রাস্ফীতি নয়। পুরোনো দরগুলোর উৎস ও গ্রেডের সমমান নিশ্চিত নয়।</p>{body}</div>
 <p class="source"><a href="/">← বাজারদর হোম</a> • সূত্র: TCB ও DAM-এর দৈনিক দর (সংরক্ষিত snapshot)</p>{ZC_FOOTER}</div>
 {bottom_nav("reports")}
 <script src="/js/data.js"></script><script src="/js/data2.js"></script><script src="/js/data3.js"></script><script src="/js/data4.js"></script><script src="/js/data5.js"></script><script src="/js/watch.js"></script><script src="/js/list.js"></script><script src="/js/search.js"></script><script src="/js/analytics.js"></script><script src="/js/weekly.js"></script>
