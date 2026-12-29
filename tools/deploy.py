@@ -25,9 +25,24 @@ def upload_once(p):
     data = p.read_bytes()
     sha = hashlib.sha1(data).hexdigest()
     if len(data) > 90000:
-        # Too large to pass as a CLI argument; unchanged large assets
-        # (hero webp) already exist in Vercel from previous deployments
-        # and are referenced by sha in create_deployment.
+        # Too large to pass as a CLI argument: compress webp in memory
+        # (repo file untouched) so its sha exists in Vercel storage.
+        if p.suffix.lower() == ".webp":
+            import io
+            from PIL import Image
+            img = Image.open(io.BytesIO(data)).convert("RGB")
+            if img.width > 1200: img = img.resize((1200, round(img.height*1200/img.width)))
+            for q in (72, 60, 48, 36):
+                buf = io.BytesIO(); img.save(buf, "WEBP", quality=q)
+                if buf.tell() <= 55000: break
+            data = buf.getvalue(); sha = hashlib.sha1(data).hexdigest()
+            if sha in seen:
+                return {"file": str(p.relative_to(ROOT)), "sha": sha, "size": len(data)}
+            seen[sha] = True
+            call("upload_file", {"teamId": TEAM, "xVercelDigest": sha,
+                                 "contentLength": len(data),
+                                 "requestBody": base64.b64encode(data).decode()})
+            return {"file": str(p.relative_to(ROOT)), "sha": sha, "size": len(data)}
         return {"file": str(p.relative_to(ROOT)), "sha": sha, "size": len(data)}
     if sha in seen:
         return {"file": str(p.relative_to(ROOT)), "sha": sha, "size": p.stat().st_size}
