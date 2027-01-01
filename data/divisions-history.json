@@ -8948,5 +8948,1212 @@
     }
    }
   ]
+ },
+ {
+  "recorded_at": "2027-01-01T10:08:24+06:00",
+  "divisions": [
+   {
+    "key": "dhaka",
+    "data_date": "2026-12-25",
+    "items": {}
+   },
+   {
+    "key": "chattogram",
+    "data_date": "2026-12-31",
+    "items": {
+     "potato": {
+      "price_low": 18,
+      "price_high": 20,
+      "source_item": "আলু (হল্যান্ড) - সাদা"
+     },
+     "onion-local": {
+      "price_low": 43,
+      "price_high": 55,
+      "source_item": "পেঁয়াজ- দেশীয়"
+     },
+     "fine-rice-miniket": {
+      "price_low": 75,
+      "price_high": 85,
+      "source_item": "চাল -আমন - সরু"
+     },
+     "medium-rice-paijam": {
+      "price_low": 63,
+      "price_high": 90,
+      "source_item": "চাল -আমন - মাঝারী"
+     },
+     "medium-rice-brri-dhan28": {
+      "price_low": 63,
+      "price_high": 90,
+      "source_item": "চাল -আমন - মাঝারী"
+     },
+     "coarse-rice-swarna-china-irri": {
+      "price_low": 46,
+      "price_high": 50,
+      "source_item": "চাল -আমন - মোটা"
+     },
+     "aromatic-polao-rice-loose": {
+      "price_low": 190,
+      "price_high": 200,
+      "source_item": "চিনিগুড়া চাল"
+     },
+     "farm-eggs": {
+      "price_low": 44,
+      "price_high": 45,
+      "source_item": "ডিম ফার্ম- লাল"
+     },
+     "broiler-chicken": {
+      "price_low": 165,
+      "price_high": 170,
+      "source_item": "ব্রয়লার মুরগী"
+     },
+     "sonali-chicken": {
+      "price_low": 290,
+      "price_high": 320,
+      "source_item": "সোনালি মুরগি"
+     },
+     "green-chilli": {
+      "price_low": 55,
+      "price_high": 70,
+      "source_item": "কাঁচা মরিচ (দেশীয়)"
+     },
+     "turmeric-local": {
+      "price_low": 230,
+      "price_high": 260,
+      "source_item": "হলুদ (দেশীয়) - লম্বা (উচ্চমান সম্পন্ন)"
+     },
+     "tomato": {
+      "price_low": 60,
+      "price_high": 68,
+      "source_item": "টমেটো"
+     },
+     "brinjal-aubergine": {
+      "price_low": 55,
+      "price_high": 60,
+      "source_item": "বেগুন- সাধারণ মানসম্পন্ন"
+     },
+     "cucumber": {
+      "price_low": 55,
+      "price_high": 60,
+      "source_item": "শসা-দেশি"
+     },
+     "cabbage": {
+      "price_low": 40,
+      "price_high": 45,
+      "source_item": "বাঁধাকপি",
+      "unit": "kg"
+     },
+     "cauliflower": {
+      "price_low": 53,
+      "price_high": 60,
+      "source_item": "ফুলকপি",
+      "unit": "kg"
+     },
+     "carrot": {
+      "price_low": 43,
+      "price_high": 50,
+      "source_item": "গাজর"
+     },
+     "pointed-gourd-potol": {
+      "price_low": 80,
+      "price_high": 90,
+      "source_item": "পটল"
+     },
+     "bottle-gourd-lau": {
+      "price_low": 50,
+      "price_high": 63,
+      "source_item": "লাউ",
+      "unit": "kg"
+     },
+     "yardlong-bean-borboti": {
+      "price_low": 83,
+      "price_high": 90,
+      "source_item": "বরবটি"
+     },
+     "radish-mula": {
+      "price_low": 38,
+      "price_high": 43,
+      "source_item": "মুলা (দেশীয়)"
+     },
+     "green-papaya": {
+      "price_low": 30,
+      "price_high": 40,
+      "source_item": "কাঁচা পেঁপে"
+     },
+     "sweet-pumpkin": {
+      "price_low": 45,
+      "price_high": 50,
+      "source_item": "মিষ্টি কুমড়া"
+     },
+     "taro-stolon-kochur-loti": {
+      "price_low": 80,
+      "price_high": 85,
+      "source_item": "কচুরলতি"
+     },
+     "beef": {
+      "price_low": 800,
+      "price_high": 850,
+      "source_item": "মাংস- গরু"
+     },
+     "mutton-goat-meat": {
+      "price_low": 1250,
+      "price_high": 1350,
+      "source_item": "মাংস (খাসী)"
+     },
+     "pangas-fish": {
+      "price_low": 160,
+      "price_high": 180,
+      "source_item": "পাংগাস- ছোট"
+     },
+     "mung-dal": {
+      "price_low": 140,
+      "price_high": 145,
+      "source_item": "মুগ ডাল (আমদানিকৃত)"
+     },
+     "soybean-oil-loose": {
+      "price_low": 190,
+      "price_high": 193,
+      "source_item": "তৈল- সয়াবিন(খোলা)"
+     },
+     "mustard-oil": {
+      "price_low": 230,
+      "price_high": 250,
+      "source_item": "তৈল- সরিষা-দেশীয় -সাধারণ"
+     },
+     "maida-refined-flour-loose": {
+      "price_low": 57,
+      "price_high": 64,
+      "source_item": "ময়দা (লুজ)"
+     },
+     "iodised-salt-packaged": {
+      "price_low": 36,
+      "price_high": 42,
+      "source_item": "আয়োডিনযুক্ত লবণ (প্যাকেটজাত)",
+      "unit": "kg"
+     },
+     "green-banana-kacha-kola": {
+      "price_low": 25,
+      "price_high": 30,
+      "source_item": "সবুজ কলা"
+     }
+    }
+   },
+   {
+    "key": "khulna",
+    "data_date": "2026-12-30",
+    "items": {
+     "potato": {
+      "price_low": 25,
+      "price_high": 28,
+      "source_item": "আলু (হল্যান্ড) - সাদা"
+     },
+     "onion-local": {
+      "price_low": 40,
+      "price_high": 45,
+      "source_item": "পেঁয়াজ- দেশীয়"
+     },
+     "fine-rice-miniket": {
+      "price_low": 70,
+      "price_high": 80,
+      "source_item": "চাল -বোরো - সরু"
+     },
+     "medium-rice-paijam": {
+      "price_low": 50,
+      "price_high": 58,
+      "source_item": "চাল -বোরো - মাঝারি"
+     },
+     "medium-rice-brri-dhan28": {
+      "price_low": 50,
+      "price_high": 58,
+      "source_item": "চাল -বোরো - মাঝারি"
+     },
+     "coarse-rice-swarna-china-irri": {
+      "price_low": 42,
+      "price_high": 46,
+      "source_item": "চাল-বোরো -মোটা"
+     },
+     "aromatic-polao-rice-loose": {
+      "price_low": 188,
+      "price_high": 200,
+      "source_item": "চিনিগুড়া চাল"
+     },
+     "farm-eggs": {
+      "price_low": 43,
+      "price_high": 47,
+      "source_item": "ডিম ফার্ম- লাল"
+     },
+     "sonali-chicken": {
+      "price_low": 260,
+      "price_high": 270,
+      "source_item": "সোনালি মুরগি"
+     },
+     "garlic-local": {
+      "price_low": 120,
+      "price_high": 140,
+      "source_item": "রসুন (দেশীয়) -বড়"
+     },
+     "green-chilli": {
+      "price_low": 90,
+      "price_high": 125,
+      "source_item": "কাঁচা মরিচ (দেশীয়)"
+     },
+     "turmeric-local": {
+      "price_low": 240,
+      "price_high": 260,
+      "source_item": "হলুদ (দেশীয়) - লম্বা (সাধারণ সম্পন্ন)"
+     },
+     "tomato": {
+      "price_low": 68,
+      "price_high": 78,
+      "source_item": "টমেটো"
+     },
+     "brinjal-aubergine": {
+      "price_low": 70,
+      "price_high": 85,
+      "source_item": "বেগুন- সাধারণ মানসম্পন্ন"
+     },
+     "cucumber": {
+      "price_low": 55,
+      "price_high": 65,
+      "source_item": "শসা-হাইব্রিড"
+     },
+     "cabbage": {
+      "price_low": 40,
+      "price_high": 50,
+      "source_item": "বাঁধাকপি",
+      "unit": "kg"
+     },
+     "cauliflower": {
+      "price_low": 55,
+      "price_high": 65,
+      "source_item": "ফুলকপি",
+      "unit": "kg"
+     },
+     "carrot": {
+      "price_low": 60,
+      "price_high": 70,
+      "source_item": "গাজর"
+     },
+     "bitter-gourd-korola": {
+      "price_low": 100,
+      "price_high": 120,
+      "source_item": "উচ্ছে"
+     },
+     "bottle-gourd-lau": {
+      "price_low": 48,
+      "price_high": 53,
+      "source_item": "লাউ"
+     },
+     "radish-mula": {
+      "price_low": 35,
+      "price_high": 40,
+      "source_item": "মূলা (চায়না)"
+     },
+     "green-papaya": {
+      "price_low": 28,
+      "price_high": 33,
+      "source_item": "কাঁচা পেঁপে"
+     },
+     "sweet-pumpkin": {
+      "price_low": 60,
+      "price_high": 70,
+      "source_item": "মিষ্টি কুমড়া"
+     },
+     "beef": {
+      "price_low": 750,
+      "price_high": 770,
+      "source_item": "মাংস- গরু"
+     },
+     "mutton-goat-meat": {
+      "price_low": 1125,
+      "price_high": 1175,
+      "source_item": "মাংস (খাসী)"
+     },
+     "pangas-fish": {
+      "price_low": 180,
+      "price_high": 200,
+      "source_item": "পাংগাস- ছোট"
+     },
+     "mung-dal": {
+      "price_low": 162,
+      "price_high": 165,
+      "source_item": "মুগ ডাল (দেশি)"
+     },
+     "sugar": {
+      "price_low": 120,
+      "price_high": 125,
+      "source_item": "চিনি- দেশী"
+     },
+     "soybean-oil-loose": {
+      "price_low": 191,
+      "price_high": 194,
+      "source_item": "তৈল- সয়াবিন(খোলা)"
+     },
+     "mustard-oil": {
+      "price_low": 213,
+      "price_high": 218,
+      "source_item": "তৈল- সরিষা-দেশীয় -সাধারণ"
+     },
+     "liquid-milk": {
+      "price_low": 70,
+      "price_high": 80,
+      "source_item": "গরুর দুধ (তরল)"
+     },
+     "maida-refined-flour-loose": {
+      "price_low": 70,
+      "price_high": 75,
+      "source_item": "ময়দা (লুজ)"
+     },
+     "iodised-salt-packaged": {
+      "price_low": 40,
+      "price_high": 42,
+      "source_item": "আয়োডিনযুক্ত লবণ (প্যাকেটজাত)",
+      "unit": "kg"
+     },
+     "green-banana-kacha-kola": {
+      "price_low": 6,
+      "price_high": 8,
+      "source_item": "সবুজ কলা"
+     }
+    }
+   },
+   {
+    "key": "rajshahi",
+    "data_date": "2026-12-31",
+    "items": {
+     "potato": {
+      "price_low": 21,
+      "price_high": 23,
+      "source_item": "আলু (হল্যান্ড) - লাল"
+     },
+     "onion-local": {
+      "price_low": 30,
+      "price_high": 45,
+      "source_item": "পেঁয়াজ- দেশীয়"
+     },
+     "fine-rice-miniket": {
+      "price_low": 75,
+      "price_high": 80,
+      "source_item": "চাল -আমন - সরু"
+     },
+     "medium-rice-paijam": {
+      "price_low": 56,
+      "price_high": 66,
+      "source_item": "চাল -আমন - মাঝারী"
+     },
+     "medium-rice-brri-dhan28": {
+      "price_low": 56,
+      "price_high": 66,
+      "source_item": "চাল -আমন - মাঝারী"
+     },
+     "coarse-rice-swarna-china-irri": {
+      "price_low": 53,
+      "price_high": 60,
+      "source_item": "চাল -আমন - মোটা"
+     },
+     "aromatic-polao-rice-loose": {
+      "price_low": 150,
+      "price_high": 200,
+      "source_item": "চিনিগুড়া চাল"
+     },
+     "farm-eggs": {
+      "price_low": 42,
+      "price_high": 44,
+      "source_item": "ডিম ফার্ম- লাল"
+     },
+     "broiler-chicken": {
+      "price_low": 150,
+      "price_high": 160,
+      "source_item": "ব্রয়লার মুরগী"
+     },
+     "sonali-chicken": {
+      "price_low": 280,
+      "price_high": 320,
+      "source_item": "সোনালি মুরগি"
+     },
+     "garlic-local": {
+      "price_low": 120,
+      "price_high": 160,
+      "source_item": "রসুন (দেশীয়) -বড়"
+     },
+     "green-chilli": {
+      "price_low": 60,
+      "price_high": 80,
+      "source_item": "কাঁচা মরিচ (দেশীয়)"
+     },
+     "turmeric-local": {
+      "price_low": 200,
+      "price_high": 240,
+      "source_item": "হলুদ (দেশীয়) - লম্বা (সাধারণ সম্পন্ন)"
+     },
+     "tomato": {
+      "price_low": 53,
+      "price_high": 73,
+      "source_item": "টমেটো"
+     },
+     "brinjal-aubergine": {
+      "price_low": 50,
+      "price_high": 60,
+      "source_item": "বেগুন- সাধারণ মানসম্পন্ন"
+     },
+     "cucumber": {
+      "price_low": 47,
+      "price_high": 67,
+      "source_item": "শসা-দেশি"
+     },
+     "cabbage": {
+      "price_low": 33,
+      "price_high": 38,
+      "source_item": "বাঁধাকপি",
+      "unit": "kg"
+     },
+     "cauliflower": {
+      "price_low": 42,
+      "price_high": 47,
+      "source_item": "ফুলকপি",
+      "unit": "kg"
+     },
+     "carrot": {
+      "price_low": 50,
+      "price_high": 70,
+      "source_item": "গাজর"
+     },
+     "bitter-gourd-korola": {
+      "price_low": 100,
+      "price_high": 120,
+      "source_item": "উচ্ছে"
+     },
+     "pointed-gourd-potol": {
+      "price_low": 50,
+      "price_high": 60,
+      "source_item": "পটল"
+     },
+     "bottle-gourd-lau": {
+      "price_low": 40,
+      "price_high": 50,
+      "source_item": "লাউ"
+     },
+     "yardlong-bean-borboti": {
+      "price_low": 65,
+      "price_high": 75,
+      "source_item": "বরবটি"
+     },
+     "radish-mula": {
+      "price_low": 33,
+      "price_high": 40,
+      "source_item": "মুলা (দেশীয়)"
+     },
+     "green-papaya": {
+      "price_low": 20,
+      "price_high": 25,
+      "source_item": "কাঁচা পেঁপে"
+     },
+     "sweet-pumpkin": {
+      "price_low": 45,
+      "price_high": 50,
+      "source_item": "মিষ্টি কুমড়া"
+     },
+     "taro-stolon-kochur-loti": {
+      "price_low": 80,
+      "price_high": 90,
+      "source_item": "কচুরলতি"
+     },
+     "pineapple": {
+      "price_low": 60,
+      "price_high": 80,
+      "source_item": "আনারস- দেশীয়"
+     },
+     "guava": {
+      "price_low": 60,
+      "price_high": 80,
+      "source_item": "পেঁয়ারা"
+     },
+     "ripe-papaya": {
+      "price_low": 40,
+      "price_high": 60,
+      "source_item": "পাঁকা পেঁপে(বড়)"
+     },
+     "beef": {
+      "price_low": 747,
+      "price_high": 770,
+      "source_item": "মাংস- গরু"
+     },
+     "mutton-goat-meat": {
+      "price_low": 1200,
+      "price_high": 1250,
+      "source_item": "মাংস (খাসী)"
+     },
+     "pangas-fish": {
+      "price_low": 175,
+      "price_high": 200,
+      "source_item": "পাংগাস- ছোট"
+     },
+     "red-lentils-medium-grain": {
+      "price_low": 90,
+      "price_high": 100,
+      "source_item": "মসুর ডাল -দেশি-ভাঙ্গা"
+     },
+     "mung-dal": {
+      "price_low": 140,
+      "price_high": 180,
+      "source_item": "মুগ ডাল (দেশি)"
+     },
+     "sugar": {
+      "price_low": 120,
+      "price_high": 125,
+      "source_item": "চিনি- দেশী"
+     },
+     "soybean-oil-loose": {
+      "price_low": 188,
+      "price_high": 190,
+      "source_item": "তৈল- সয়াবিন(খোলা)"
+     },
+     "mustard-oil": {
+      "price_low": 223,
+      "price_high": 247,
+      "source_item": "তৈল- সরিষা-দেশীয় -সাধারণ"
+     },
+     "maida-refined-flour-loose": {
+      "price_low": 55,
+      "price_high": 58,
+      "source_item": "ময়দা (লুজ)"
+     },
+     "iodised-salt-packaged": {
+      "price_low": 38,
+      "price_high": 40,
+      "source_item": "আয়োডিনযুক্ত লবণ (প্যাকেটজাত)",
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "key": "barishal",
+    "data_date": "2026-12-31",
+    "items": {
+     "onion-local": {
+      "price_low": 40,
+      "price_high": 45,
+      "source_item": "পেঁয়াজ- দেশীয়"
+     },
+     "medium-rice-paijam": {
+      "price_low": 63,
+      "price_high": 65,
+      "source_item": "চাল -আমন - মাঝারী"
+     },
+     "medium-rice-brri-dhan28": {
+      "price_low": 63,
+      "price_high": 65,
+      "source_item": "চাল -আমন - মাঝারী"
+     },
+     "coarse-rice-swarna-china-irri": {
+      "price_low": 56,
+      "price_high": 58,
+      "source_item": "চাল -আমন - মোটা"
+     },
+     "aromatic-polao-rice-loose": {
+      "price_low": 180,
+      "price_high": 220,
+      "source_item": "চিনিগুড়া চাল"
+     },
+     "farm-eggs": {
+      "price_low": 42,
+      "price_high": 44,
+      "source_item": "ডিম ফার্ম- লাল"
+     },
+     "garlic-local": {
+      "price_low": 60,
+      "price_high": 70,
+      "source_item": "রসুন (দেশীয়) -বড়"
+     },
+     "green-chilli": {
+      "price_low": 70,
+      "price_high": 80,
+      "source_item": "কাঁচা মরিচ (দেশীয়)"
+     },
+     "tomato": {
+      "price_low": 120,
+      "price_high": 140,
+      "source_item": "টমেটো"
+     },
+     "brinjal-aubergine": {
+      "price_low": 60,
+      "price_high": 70,
+      "source_item": "বেগুন - উচ্চ মানসম্পন্ন"
+     },
+     "cucumber": {
+      "price_low": 30,
+      "price_high": 40,
+      "source_item": "শসা-হাইব্রিড"
+     },
+     "pointed-gourd-potol": {
+      "price_low": 30,
+      "price_high": 40,
+      "source_item": "পটল"
+     },
+     "bottle-gourd-lau": {
+      "price_low": 40,
+      "price_high": 50,
+      "source_item": "লাউ",
+      "unit": "kg"
+     },
+     "green-papaya": {
+      "price_low": 30,
+      "price_high": 35,
+      "source_item": "কাঁচা পেঁপে"
+     },
+     "sweet-pumpkin": {
+      "price_low": 30,
+      "price_high": 35,
+      "source_item": "মিষ্টি কুমড়া"
+     },
+     "beef": {
+      "price_low": 750,
+      "price_high": 780,
+      "source_item": "মাংস- গরু"
+     },
+     "pangas-fish": {
+      "price_low": 200,
+      "price_high": 230,
+      "source_item": "পাংগাস- বড়"
+     },
+     "sugar": {
+      "price_low": 115,
+      "price_high": 120,
+      "source_item": "চিনি- আমদানীকৃত"
+     },
+     "soybean-oil-loose": {
+      "price_low": 183,
+      "price_high": 184,
+      "source_item": "তৈল- সয়াবিন(খোলা)"
+     },
+     "mustard-oil": {
+      "price_low": 235,
+      "price_high": 245,
+      "source_item": "তৈল- সরিষা-দেশীয় -সাধারণ"
+     },
+     "maida-refined-flour-loose": {
+      "price_low": 65,
+      "price_high": 70,
+      "source_item": "ময়দা (লুজ)"
+     },
+     "iodised-salt-packaged": {
+      "price_low": 38,
+      "price_high": 40,
+      "source_item": "আয়োডিনযুক্ত লবণ (প্যাকেটজাত)",
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "key": "sylhet",
+    "data_date": "2026-12-31",
+    "items": {
+     "potato": {
+      "price_low": 20,
+      "price_high": 25,
+      "source_item": "আলু (হল্যান্ড) - সাদা"
+     },
+     "onion-local": {
+      "price_low": 50,
+      "price_high": 62,
+      "source_item": "পেঁয়াজ- দেশীয়"
+     },
+     "fine-rice-miniket": {
+      "price_low": 70,
+      "price_high": 90,
+      "source_item": "চাল -আমন - সরু"
+     },
+     "medium-rice-paijam": {
+      "price_low": 60,
+      "price_high": 70,
+      "source_item": "চাল -আমন - মাঝারী"
+     },
+     "medium-rice-brri-dhan28": {
+      "price_low": 60,
+      "price_high": 70,
+      "source_item": "চাল -আমন - মাঝারী"
+     },
+     "coarse-rice-swarna-china-irri": {
+      "price_low": 40,
+      "price_high": 55,
+      "source_item": "চাল -আমন - মোটা"
+     },
+     "aromatic-polao-rice-loose": {
+      "price_low": 150,
+      "price_high": 220,
+      "source_item": "চিনিগুড়া চাল"
+     },
+     "farm-eggs": {
+      "price_low": 48,
+      "price_high": 51,
+      "source_item": "ডিম ফার্ম- লাল"
+     },
+     "broiler-chicken": {
+      "price_low": 173,
+      "price_high": 182,
+      "source_item": "ব্রয়লার মুরগী"
+     },
+     "sonali-chicken": {
+      "price_low": 317,
+      "price_high": 333,
+      "source_item": "সোনালি মুরগি"
+     },
+     "garlic-local": {
+      "price_low": 95,
+      "price_high": 115,
+      "source_item": "রসুন (দেশীয়) -বড়"
+     },
+     "green-chilli": {
+      "price_low": 87,
+      "price_high": 113,
+      "source_item": "কাঁচা মরিচ (দেশীয়)"
+     },
+     "tomato": {
+      "price_low": 83,
+      "price_high": 107,
+      "source_item": "টমেটো"
+     },
+     "brinjal-aubergine": {
+      "price_low": 63,
+      "price_high": 83,
+      "source_item": "বেগুন- সাধারণ মানসম্পন্ন"
+     },
+     "cucumber": {
+      "price_low": 50,
+      "price_high": 70,
+      "source_item": "শসা-দেশি"
+     },
+     "cabbage": {
+      "price_low": 35,
+      "price_high": 50,
+      "source_item": "বাঁধাকপি",
+      "unit": "kg"
+     },
+     "cauliflower": {
+      "price_low": 63,
+      "price_high": 83,
+      "source_item": "ফুলকপি",
+      "unit": "kg"
+     },
+     "carrot": {
+      "price_low": 73,
+      "price_high": 100,
+      "source_item": "গাজর"
+     },
+     "bitter-gourd-korola": {
+      "price_low": 60,
+      "price_high": 80,
+      "source_item": "উচ্ছে"
+     },
+     "pointed-gourd-potol": {
+      "price_low": 50,
+      "price_high": 60,
+      "source_item": "পটল"
+     },
+     "bottle-gourd-lau": {
+      "price_low": 42,
+      "price_high": 53,
+      "source_item": "লাউ",
+      "unit": "kg"
+     },
+     "yardlong-bean-borboti": {
+      "price_low": 80,
+      "price_high": 97,
+      "source_item": "বরবটি"
+     },
+     "radish-mula": {
+      "price_low": 40,
+      "price_high": 50,
+      "source_item": "মুলা (দেশীয়)"
+     },
+     "green-papaya": {
+      "price_low": 33,
+      "price_high": 43,
+      "source_item": "কাঁচা পেঁপে"
+     },
+     "sweet-pumpkin": {
+      "price_low": 40,
+      "price_high": 55,
+      "source_item": "মিষ্টি কুমড়া"
+     },
+     "pineapple": {
+      "price_low": 35,
+      "price_high": 80,
+      "source_item": "আনারস- দেশীয়"
+     },
+     "guava": {
+      "price_low": 80,
+      "price_high": 110,
+      "source_item": "পেঁয়ারা"
+     },
+     "ripe-papaya": {
+      "price_low": 110,
+      "price_high": 150,
+      "source_item": "পাঁকা পেঁপে(বড়)"
+     },
+     "beef": {
+      "price_low": 750,
+      "price_high": 777,
+      "source_item": "মাংস- গরু"
+     },
+     "mutton-goat-meat": {
+      "price_low": 1100,
+      "price_high": 1150,
+      "source_item": "মাংস (খাসী)"
+     },
+     "pangas-fish": {
+      "price_low": 160,
+      "price_high": 193,
+      "source_item": "পাংগাস- ছোট"
+     },
+     "hilsa": {
+      "price_low": 1000,
+      "price_high": 2400,
+      "source_item": "ইলিশ (৫০০-৯০০) গ্রাম"
+     },
+     "mung-dal": {
+      "price_low": 150,
+      "price_high": 170,
+      "source_item": "মুগ ডাল (দেশি)"
+     },
+     "chickpeas": {
+      "price_low": 88,
+      "price_high": 98,
+      "source_item": "ছোলা (আমদানীকৃত)"
+     },
+     "sugar": {
+      "price_low": 109,
+      "price_high": 115,
+      "source_item": "চিনি- আমদানীকৃত"
+     },
+     "soybean-oil-loose": {
+      "price_low": 188,
+      "price_high": 195,
+      "source_item": "তৈল- সয়াবিন(খোলা)"
+     },
+     "mustard-oil": {
+      "price_low": 315,
+      "price_high": 335,
+      "source_item": "তৈল- সরিষা-দেশীয় -সাধারণ"
+     },
+     "maida-refined-flour-loose": {
+      "price_low": 58,
+      "price_high": 65,
+      "source_item": "ময়দা (লুজ)"
+     },
+     "green-banana-kacha-kola": {
+      "price_low": 10,
+      "price_high": 15,
+      "source_item": "সবুজ কলা"
+     },
+     "turnip-shalgom": {
+      "price_low": 50,
+      "price_high": 60,
+      "source_item": "শালগম"
+     }
+    }
+   },
+   {
+    "key": "rangpur",
+    "data_date": "2026-12-31",
+    "items": {
+     "potato": {
+      "price_low": 35,
+      "price_high": 40,
+      "source_item": "আলু (হল্যান্ড) - লাল"
+     },
+     "onion-local": {
+      "price_low": 42,
+      "price_high": 45,
+      "source_item": "পেঁয়াজ- দেশীয়"
+     },
+     "medium-rice-paijam": {
+      "price_low": 52,
+      "price_high": 54,
+      "source_item": "চাল -আমন - মাঝারী"
+     },
+     "medium-rice-brri-dhan28": {
+      "price_low": 52,
+      "price_high": 54,
+      "source_item": "চাল -আমন - মাঝারী"
+     },
+     "coarse-rice-swarna-china-irri": {
+      "price_low": 46,
+      "price_high": 48,
+      "source_item": "চাল -আমন - মোটা"
+     },
+     "farm-eggs": {
+      "price_low": 44,
+      "price_high": 46,
+      "source_item": "ডিম ফার্ম- লাল"
+     },
+     "broiler-chicken": {
+      "price_low": 155,
+      "price_high": 160,
+      "source_item": "ব্রয়লার মুরগী"
+     },
+     "sonali-chicken": {
+      "price_low": 290,
+      "price_high": 305,
+      "source_item": "সোনালি মুরগি"
+     },
+     "garlic-local": {
+      "price_low": 120,
+      "price_high": 133,
+      "source_item": "রসুন (দেশীয়) -বড়"
+     },
+     "ginger-local": {
+      "price_low": 125,
+      "price_high": 135,
+      "source_item": "আদা (দেশীয়)"
+     },
+     "green-chilli": {
+      "price_low": 55,
+      "price_high": 68,
+      "source_item": "কাঁচা মরিচ (দেশীয়)"
+     },
+     "tomato": {
+      "price_low": 50,
+      "price_high": 60,
+      "source_item": "টমেটো"
+     },
+     "brinjal-aubergine": {
+      "price_low": 40,
+      "price_high": 45,
+      "source_item": "বেগুন- সাধারণ মানসম্পন্ন"
+     },
+     "cucumber": {
+      "price_low": 50,
+      "price_high": 58,
+      "source_item": "শসা-হাইব্রিড"
+     },
+     "cabbage": {
+      "price_low": 25,
+      "price_high": 30,
+      "source_item": "বাঁধাকপি",
+      "unit": "kg"
+     },
+     "cauliflower": {
+      "price_low": 50,
+      "price_high": 55,
+      "source_item": "ফুলকপি",
+      "unit": "kg"
+     },
+     "carrot": {
+      "price_low": 50,
+      "price_high": 60,
+      "source_item": "গাজর"
+     },
+     "bottle-gourd-lau": {
+      "price_low": 60,
+      "price_high": 70,
+      "source_item": "লাউ"
+     },
+     "yardlong-bean-borboti": {
+      "price_low": 78,
+      "price_high": 85,
+      "source_item": "বরবটি"
+     },
+     "radish-mula": {
+      "price_low": 25,
+      "price_high": 30,
+      "source_item": "মুলা (দেশীয়)"
+     },
+     "green-papaya": {
+      "price_low": 23,
+      "price_high": 28,
+      "source_item": "কাঁচা পেঁপে"
+     },
+     "sweet-pumpkin": {
+      "price_low": 45,
+      "price_high": 50,
+      "source_item": "মিষ্টি কুমড়া"
+     },
+     "beef": {
+      "price_low": 745,
+      "price_high": 775,
+      "source_item": "মাংস- গরু"
+     },
+     "pangas-fish": {
+      "price_low": 170,
+      "price_high": 195,
+      "source_item": "পাংগাস- ছোট"
+     },
+     "sugar": {
+      "price_low": 110,
+      "price_high": 115,
+      "source_item": "চিনি- দেশী"
+     },
+     "soybean-oil-loose": {
+      "price_low": 194,
+      "price_high": 198,
+      "source_item": "তৈল- সয়াবিন(খোলা)"
+     },
+     "maida-refined-flour-loose": {
+      "price_low": 53,
+      "price_high": 58,
+      "source_item": "ময়দা (লুজ)"
+     },
+     "iodised-salt-packaged": {
+      "price_low": 30,
+      "price_high": 40,
+      "source_item": "আয়োডিনযুক্ত লবণ (প্যাকেটজাত)",
+      "unit": "kg"
+     }
+    }
+   },
+   {
+    "key": "mymensingh",
+    "data_date": "2026-12-31",
+    "items": {
+     "potato": {
+      "price_low": 20,
+      "price_high": 22,
+      "source_item": "আলু (হল্যান্ড) - সাদা"
+     },
+     "onion-local": {
+      "price_low": 42,
+      "price_high": 45,
+      "source_item": "পেঁয়াজ- দেশীয়"
+     },
+     "fine-rice-miniket": {
+      "price_low": 76,
+      "price_high": 78,
+      "source_item": "চাল -বোরো - সরু"
+     },
+     "medium-rice-paijam": {
+      "price_low": 56,
+      "price_high": 58,
+      "source_item": "চাল -বোরো - মাঝারি"
+     },
+     "medium-rice-brri-dhan28": {
+      "price_low": 56,
+      "price_high": 58,
+      "source_item": "চাল -বোরো - মাঝারি"
+     },
+     "coarse-rice-swarna-china-irri": {
+      "price_low": 46,
+      "price_high": 48,
+      "source_item": "চাল-বোরো -মোটা"
+     },
+     "aromatic-polao-rice-loose": {
+      "price_low": 170,
+      "price_high": 185,
+      "source_item": "চিনিগুড়া চাল"
+     },
+     "farm-eggs": {
+      "price_low": 44,
+      "price_high": 45,
+      "source_item": "ডিম ফার্ম- লাল"
+     },
+     "broiler-chicken": {
+      "price_low": 165,
+      "price_high": 170,
+      "source_item": "ব্রয়লার মুরগী"
+     },
+     "sonali-chicken": {
+      "price_low": 300,
+      "price_high": 310,
+      "source_item": "সোনালি মুরগি"
+     },
+     "garlic-local": {
+      "price_low": 90,
+      "price_high": 100,
+      "source_item": "রসুন (দেশীয়) -বড়"
+     },
+     "green-chilli": {
+      "price_low": 50,
+      "price_high": 60,
+      "source_item": "কাঁচা মরিচ (দেশীয়)"
+     },
+     "tomato": {
+      "price_low": 60,
+      "price_high": 70,
+      "source_item": "টমেটো"
+     },
+     "brinjal-aubergine": {
+      "price_low": 55,
+      "price_high": 65,
+      "source_item": "বেগুন- সাধারণ মানসম্পন্ন"
+     },
+     "cucumber": {
+      "price_low": 40,
+      "price_high": 50,
+      "source_item": "শসা-দেশি"
+     },
+     "cabbage": {
+      "price_low": 30,
+      "price_high": 40,
+      "source_item": "বাঁধাকপি",
+      "unit": "kg"
+     },
+     "cauliflower": {
+      "price_low": 40,
+      "price_high": 50,
+      "source_item": "ফুলকপি",
+      "unit": "kg"
+     },
+     "carrot": {
+      "price_low": 45,
+      "price_high": 55,
+      "source_item": "গাজর"
+     },
+     "pointed-gourd-potol": {
+      "price_low": 70,
+      "price_high": 80,
+      "source_item": "পটল"
+     },
+     "bottle-gourd-lau": {
+      "price_low": 60,
+      "price_high": 80,
+      "source_item": "লাউ"
+     },
+     "yardlong-bean-borboti": {
+      "price_low": 100,
+      "price_high": 115,
+      "source_item": "বরবটি"
+     },
+     "radish-mula": {
+      "price_low": 25,
+      "price_high": 30,
+      "source_item": "মুলা (দেশীয়)"
+     },
+     "green-papaya": {
+      "price_low": 20,
+      "price_high": 25,
+      "source_item": "কাঁচা পেঁপে"
+     },
+     "sweet-pumpkin": {
+      "price_low": 28,
+      "price_high": 35,
+      "source_item": "মিষ্টি কুমড়া"
+     },
+     "beef": {
+      "price_low": 780,
+      "price_high": 800,
+      "source_item": "মাংস- গরু"
+     },
+     "pangas-fish": {
+      "price_low": 165,
+      "price_high": 185,
+      "source_item": "পাংগাস- ছোট"
+     },
+     "mung-dal": {
+      "price_low": 165,
+      "price_high": 170,
+      "source_item": "মুগ ডাল (দেশি)"
+     },
+     "sugar": {
+      "price_low": 105,
+      "price_high": 108,
+      "source_item": "চিনি- দেশী"
+     },
+     "soybean-oil-loose": {
+      "price_low": 193,
+      "price_high": 194,
+      "source_item": "তৈল- সয়াবিন(খোলা)"
+     }
+    }
+   }
+  ]
  }
 ]

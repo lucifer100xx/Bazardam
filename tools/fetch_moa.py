@@ -62,10 +62,20 @@ PATTERNS = {
  "duck-meat": ["duck meat"],
 }
 def req(path, payload=None):
-    r = urllib.request.Request(BASE + path,
-        data=json.dumps(payload).encode() if payload else None, headers=UA)
-    with urllib.request.urlopen(r, timeout=30) as resp:
-        return json.loads(resp.read().decode())
+    # MoA server intermittently truncates chunked responses
+    # (IncompleteRead, seen 2027-01-01); retry the same request
+    # instead of treating a truncated read as "no data that date".
+    last = None
+    for attempt in range(5):
+        r = urllib.request.Request(BASE + path,
+            data=json.dumps(payload).encode() if payload else None, headers=UA)
+        try:
+            with urllib.request.urlopen(r, timeout=30) as resp:
+                return json.loads(resp.read().decode())
+        except Exception as e:
+            last = e
+            time.sleep(2 * (attempt + 1))
+    raise last
 def main():
     drop = req("/common-all-dropdowns")["data"]
     commodities = {c["value"]: c for c in drop["commodityNameList"]}
